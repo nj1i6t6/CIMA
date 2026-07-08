@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cima.nj1i6t6.com/sitemap.xml

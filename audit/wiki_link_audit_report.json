@@ -1,0 +1,31 @@
+{
+  "total_unique_names": 3026,
+  "total_feature_occurrences": 10202,
+  "legacy_wikiTitle_entries": 62,
+  "wikiLinks_entries": 759,
+  "wikiRules_names": 47,
+  "wikiRules_total_rules": 101,
+  "unique_names_with_any_link": 568,
+  "unique_names_without_link": 2458,
+  "feature_occurrences_with_link": 3310,
+  "feature_occurrences_without_link": 6892,
+  "linked_language_by_feature_occurrence": {
+    "en": 719,
+    "zh": 2591
+  },
+  "link_source_by_feature_occurrence": {
+    "none": 6892,
+    "link": 2750,
+    "rule": 431,
+    "link-zh-key": 129
+  },
+  "policy": "Use wikiRules first; then explicit wikiLinks; then legacy curated wikiTitle. No automatic Wikipedia URL is generated for unmapped names.",
+  "important_fixed_examples": {
+    "France@1279": "法蘭西王國 / Kingdom of France",
+    "France@1880": "法蘭西第三共和國 / French Third Republic",
+    "Germany@1880": "德意志帝國 / German Empire",
+    "Germany@1938": "納粹德國 / Nazi Germany",
+    "China@1945": "中華民國大陸時期 / Republic of China (1912–1949)",
+    "India@1900": "英屬印度 / British Raj"
+  }
+}

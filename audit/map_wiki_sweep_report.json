@@ -1,0 +1,31 @@
+{
+  "note": "Second-pass sweep of historical map wiki links. Added only curated or high-confidence known Wikipedia article titles; generic hunter-gatherer/farming labels and many fine-grained Australian Aboriginal group labels remain intentionally unlinked unless a stable direct article was identified.",
+  "unique_nonempty_names": 3026,
+  "wiki_link_names_before": 759,
+  "wiki_rule_entries_before": 101,
+  "wiki_link_names_after": 1052,
+  "wiki_rule_entries_after": 111,
+  "new_direct_links_added": 293,
+  "names_with_any_wiki_after": 858,
+  "names_without_wiki_after": 2168,
+  "example_fixed": {
+    "Ryazan": {
+      "zh": "梁赞大公国",
+      "en": "Grand Duchy of Ryazan",
+      "confidence": "sweep-curated"
+    },
+    "Ryazan_rules": [
+      {
+        "from": 1279,
+        "to": 1500,
+        "zh": "梁赞大公国",
+        "en": "Grand Duchy of Ryazan",
+        "note": "中世紀羅斯公國，不連現代梁贊城市頁"
+      }
+    ]
+  },
+  "second_batch_new_direct_links_added": 207,
+  "wiki_link_names_after_second_batch": 1259,
+  "names_with_any_wiki_after_second_batch": 1062,
+  "names_without_wiki_after_second_batch": 1964
+}

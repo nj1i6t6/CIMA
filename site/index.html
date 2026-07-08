@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>CIMA｜文明與神話並行圖鑑</title>
+<meta name="description" content="CIMA 是一份整合人類深時間、文明並行史、世界神話與歷史疆界的互動圖鑑，提供文明時間線、神話時間線與可切換年份的歷史地圖。">
+<meta name="keywords" content="CIMA, Civilization Myth Atlas, 文明時間線, 世界神話, 歷史地圖, 歷史疆界, world mythology, historical borders map, civilization timeline, deep time, 神話時間線">
+<meta name="author" content="蘇柏誠">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#132321">
+<meta name="application-name" content="CIMA">
+<meta name="apple-mobile-web-app-title" content="CIMA">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://cima.nj1i6t6.com/">
+<link rel="alternate" hreflang="zh-Hant" href="https://cima.nj1i6t6.com/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CIMA">
+<meta property="og:title" content="CIMA｜文明與神話並行圖鑑">
+<meta property="og:description" content="CIMA 是一份整合人類深時間、文明並行史、世界神話與歷史疆界的互動圖鑑，提供文明時間線、神話時間線與可切換年份的歷史地圖。">
+<meta property="og:url" content="https://cima.nj1i6t6.com/">
+<meta property="og:image" content="https://cima.nj1i6t6.com/assets/img/cima-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CIMA｜文明與神話並行圖鑑">
+<meta name="twitter:description" content="CIMA 是一份整合人類深時間、文明並行史、世界神話與歷史疆界的互動圖鑑，提供文明時間線、神話時間線與可切換年份的歷史地圖。">
+<meta name="twitter:image" content="https://cima.nj1i6t6.com/assets/img/cima-og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CIMA｜文明與神話並行圖鑑","description":"CIMA 是一份整合人類深時間、文明並行史、世界神話與歷史疆界的互動圖鑑，提供文明時間線、神話時間線與可切換年份的歷史地圖。","url":"https://cima.nj1i6t6.com/","inLanguage":"zh-Hant","isPartOf":{"@type":"WebSite","name":"CIMA","url":"https://cima.nj1i6t6.com/"},"creator":{"@type":"Person","name":"蘇柏誠","url":"https://蘇柏誠.com/"},"alternateName":"Civilization & Myth Atlas"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css"/>
+<style>
+  .cover .lead{margin-bottom:26px}
+  .cover .actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+  .cover .actions a{
+    font-family:var(--font-body);font-size:15px;padding:11px 18px;border-radius:11px;
+    border:1px solid rgba(255,255,255,.2);color:#e9efe8;transition:.15s;display:inline-flex;gap:8px;align-items:center}
+  .cover .actions a.primary{background:var(--verd);border-color:var(--verd);color:#04140f;font-weight:600}
+  .cover .actions a:hover{background:rgba(255,255,255,.08)}
+  .cover .actions a.primary:hover{background:var(--verd-bright)}
+
+  /* ---- 深時間標尺（招牌元素）---- */
+  .ribbon-sec{margin-top:-30px;position:relative;z-index:2}
+  .ribbon{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);
+    box-shadow:var(--shadow);padding:20px 20px 14px;
+  }
+  .ribbon .rb-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+  .ribbon .rb-head b{font-family:var(--font-display);font-weight:600;font-size:17px}
+  .ribbon .rb-head span{color:var(--muted);font-size:13px}
+  .rb-track{position:relative;height:118px;margin:0 4px}
+  .rb-base{position:absolute;left:0;right:0;top:74px;height:2px;background:var(--line-strong)}
+  .rb-tick{position:absolute;top:66px;width:1px;height:16px;background:var(--line-strong);transform:translateX(-.5px)}
+  .rb-tick span{position:absolute;top:20px;left:50%;transform:translateX(-50%);white-space:nowrap;
+    font-family:var(--font-mono);font-size:10.5px;color:var(--muted)}
+  .rb-mile{position:absolute;top:0;transform:translateX(-50%);text-align:center;width:96px}
+  .rb-mile .stem{position:absolute;left:50%;top:52px;width:1.5px;height:22px;background:var(--verd);transform:translateX(-50%)}
+  .rb-mile .dot{position:absolute;left:50%;top:70px;width:9px;height:9px;border-radius:50%;background:var(--verd);
+    transform:translate(-50%,-50%);box-shadow:0 0 0 3px rgba(47,143,122,.18)}
+  .rb-mile .lab{font-size:11.5px;line-height:1.3;color:var(--ink-soft);margin-top:2px}
+  .rb-mile .yr{font-family:var(--font-mono);font-size:10px;color:var(--bronze);display:block}
+  .rb-mile.b .stem{background:var(--bronze)} .rb-mile.b .dot{background:var(--bronze);box-shadow:0 0 0 3px rgba(169,121,31,.18)}
+  .rb-mile.low .lab{margin-top:0}
+  .rb-note{margin-top:14px;font-size:12px;color:var(--muted);text-align:center}
+
+  /* ---- 三工具卡 ---- */
+  .tools{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .tool{
+    display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:22px 20px 20px;transition:.18s;position:relative;overflow:hidden;min-height:210px;
+  }
+  .tool:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--verd-dim)}
+  .tool .k{font-family:var(--font-mono);font-size:12px;color:var(--verd);letter-spacing:.08em}
+  .tool h3{font-family:var(--font-display);font-weight:600;font-size:23px;margin:10px 0 8px;letter-spacing:-.01em}
+  .tool p{font-size:14px;color:var(--ink-soft);margin:0 0 14px;line-height:1.6}
+  .tool .go{font-size:13.5px;color:var(--verd);font-weight:600}
+  .tool .art{position:absolute;right:-8px;bottom:-8px;width:120px;height:120px;opacity:.14;pointer-events:none}
+
+  .stats{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .stat{background:var(--surface-2);border:1px solid var(--line-soft);border-radius:var(--radius);padding:14px 16px}
+  .stat b{font-family:var(--font-display);font-size:26px;font-weight:600;display:block;line-height:1}
+  .stat span{color:var(--muted);font-size:12.5px;display:block;margin-top:5px}
+
+  .about{margin-top:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:start}
+  .about h2{font-family:var(--font-display);font-weight:600;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;margin:0 0 12px}
+  .about p{color:var(--ink-soft);margin:0 0 12px;font-size:15px}
+  .about .side{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+  .about .side h4{margin:0 0 10px;font-family:var(--font-display);font-weight:600;font-size:16px}
+  .about .side ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:14px;line-height:1.75}
+
+  @media(max-width:860px){
+    .tools{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .about{grid-template-columns:1fr}
+    .rb-track{height:150px}
+  }
+  @media(max-width:640px){
+    .rb-track{height:172px;margin:0 2px}
+    .rb-mile .lab{font-size:10px;line-height:1.25}
+    .rb-mile .yr{font-size:9px}
+    .rb-tick span{font-size:9.5px}
+    .rb-tick{top:78px;height:14px}
+    .rb-tick span{top:18px}
+    .rb-mile .stem{top:64px} .rb-mile .dot{top:82px}
+    .ribbon{padding:16px 12px 12px}
+    .ribbon .rb-head b{font-size:15px}
+  }
+</style>
+</head>
+<body>
+<script src="assets/js/util.js"></script>
+
+<header class="hero cover">
+  <div class="wrap">
+    <div class="eyebrow">CIMA · Deep time · civilization · myth</div>
+    <h1>把人類的<br>時間攤開來看</h1>
+    <p class="lead">從人族與黑猩猩分道的七百萬年前，一路到當代——文明如何並行、神話如何被講述、疆界如何流動。三個彼此連動的工具，一份可直接取用的資料。</p>
+    <div class="actions">
+      <a class="primary" href="timeline.html">進入文明時間線 →</a>
+      <a href="mythology.html">神話時間線</a>
+      <a href="map.html">歷史地圖</a>
+    </div>
+  </div>
+</header>
+
+<section class="ribbon-sec">
+  <div class="wrap">
+    <div class="ribbon">
+      <div class="rb-head">
+        <b>七百萬年，壓在一條標尺上</b>
+        <span>對數尺度 · 越靠右、每一格代表的時間越短</span>
+      </div>
+      <div class="rb-track" id="ribbon"></div>
+      <div class="rb-note">深時間必須用對數壓縮，否則整部人類史會擠在最右緣的一根髮絲裡。文明時間線頁會延續這個做法。</div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <section class="tools" aria-label="三個工具">
+    <a class="tool" href="timeline.html">
+      <div class="k">01 · TIMELINE</div>
+      <h3>文明並行時間線</h3>
+      <p>九大地域的政體在同一條軸上並排。深時間段用對數延伸到人類誕生，歷史段用線性展開，並標出氣候與轉折事件。</p>
+      <div class="go">開始瀏覽 →</div>
+      <svg class="art" viewBox="0 0 100 100"><g stroke="#2f8f7a" stroke-width="3" fill="none">
+        <path d="M6 22H94M6 40H70M6 58H88M6 76H54"/></g></svg>
+    </a>
+    <a class="tool" href="mythology.html">
+      <div class="k">02 · MYTH</div>
+      <h3>世界神話時間線</h3>
+      <p>十五個文化體系，分「傳世時間」與「神話內部時間」兩軸呈現，附神祇、文獻與跨文化母題對照。</p>
+      <div class="go">開始瀏覽 →</div>
+      <svg class="art" viewBox="0 0 100 100"><g stroke="#a9791f" stroke-width="3" fill="none">
+        <circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="18"/><path d="M50 20V80M20 50H80"/></g></svg>
+    </a>
+    <a class="tool" href="map.html">
+      <div class="k">03 · MAP</div>
+      <h3>歷史疆界地圖</h3>
+      <p>可縮放平移的世界地圖，拉動時間拉桿即在 53 個快照間切換，涵蓋前 12.3 萬年到 2010 年，另有遷徙與貿易疊加層。</p>
+      <div class="go">開始瀏覽 →</div>
+      <svg class="art" viewBox="0 0 100 100"><g stroke="#4d84ad" stroke-width="3" fill="none">
+        <circle cx="50" cy="50" r="34"/><path d="M16 50H84M50 16V84M26 30q24 20 48 0M26 70q24-20 48 0"/></g></svg>
+    </a>
+  </section>
+
+  <section class="stats" id="stats" aria-label="內容統計"></section>
+
+  <hr class="strata" style="margin:44px 0 0">
+
+  <section class="about">
+    <div>
+      <h2>為什麼要「並行」地看</h2>
+      <p>大多數歷史敘述是縱向的：一個民族、一條線。但當你把埃及新王國、商、邁錫尼、印度河晚期放在同一年份上，會看見它們其實是彼此的鄰居——同一場氣候事件、同一波技術、同一條商路，常常同時牽動好幾個文明。</p>
+      <p>神話也是。洪水、屠龍、世界樹、死而復生的神，在互不相通的文化裡反覆出現。把它們並排，比較的問題自然浮現：這是共同的深層心理、是傳播、還是各自獨立發明？</p>
+      <p>這份圖鑑的資料與呈現是分離的。你看到的每一條時間線、每一塊疆界，背後都是一份乾淨的結構化資料，可以直接餵給別的程式。</p>
+    </div>
+    <div class="side">
+      <h4>裡面有什麼</h4>
+      <ul>
+        <li>深時間事件（人族演化、遷徙、氣候）</li>
+        <li>九大地域、上百個政體的並行時間線</li>
+        <li>十五個神話體系的雙軸與神祇文獻</li>
+        <li>十個跨文化母題的對照矩陣</li>
+        <li>53 個歷史疆界快照與遷徙／貿易疊加層</li>
+        <li>一份給遊戲開發用的資料 schema 說明</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script>
+buildNav('index');
+
+const RIBBON=[
+  {ya:7000000, t:'人族分化', b:true, low:false},
+  {ya:2800000, t:'人屬出現', b:false, low:true},
+  {ya:1900000, t:'直立人', b:true, low:false},
+  {ya:300000,  t:'智人', b:false, low:true},
+  {ya:70000,   t:'走出非洲', b:true, low:false},
+  {ya:16000,   t:'進入美洲', b:false, low:true},
+  {ya:10000,   t:'農業起源', b:true, low:false},
+  {ya:5200,    t:'城市與文字', b:false, low:true},
+  {ya:2000,    t:'古典帝國', b:true, low:false},
+  {ya:250,     t:'工業革命', b:false, low:true},
+];
+(function drawRibbon(){
+  const track=document.getElementById('ribbon');
+  const MAXYA=7000000, MINYA=40; // 40 ya ~ 現代
+  const L=Math.log10(MAXYA), R=Math.log10(MINYA);
+  const pos=ya=>{ const p=(Math.log10(ya)-L)/(R-L); return p*100; };
+  const mobile=innerWidth<=640;
+  const W=track.clientWidth||(mobile?340:1100);
+  const LBLW=mobile?58:92;
+  // ticks (fewer on mobile to avoid crowding)
+  const tickVals=mobile?[7000000,100000,1000]:[7000000,1000000,100000,10000,1000,100];
+  tickVals.forEach(v=>{
+    const t=document.createElement('div'); t.className='rb-tick'; t.style.left=pos(v)+'%';
+    const lab= v>=10000? (v/10000)+'萬' : (v>=1000? (v/1000)+'千' : v);
+    t.innerHTML='<span>'+lab+'年前</span>'; track.appendChild(t);
+  });
+  const now=document.createElement('div'); now.className='rb-tick'; now.style.left='99.5%';
+  now.innerHTML='<span>今日</span>'; track.appendChild(now);
+  // milestones — on mobile show only major ones on the upper row to avoid colliding with tick labels
+  const rowRight={low:-1e9, high:-1e9};
+  const miles = mobile ? RIBBON.filter(m=>m.b).map(m=>({...m,low:false})) : RIBBON;
+  miles.forEach(m=>{
+    const xpct=pos(m.ya), xpx=xpct/100*W;
+    const row=m.low?'low':'high';
+    const showLab=(xpx-LBLW/2)>=rowRight[row]+ (mobile?4:0);
+    if(showLab) rowRight[row]=xpx+LBLW/2;
+    const d=document.createElement('div'); d.className='rb-mile'+(m.b?' b':'')+(m.low?' low':'');
+    d.style.left=xpct+'%';
+    const labTop=m.low?'86px':'2px';
+    const labHtml=showLab?('<div class="lab" style="position:absolute;left:50%;transform:translateX(-50%);top:'+labTop+';width:'+LBLW+'px">'
+      +m.t+'<span class="yr">'+fmtYa(m.ya).replace('距今約 ','')+'</span></div>'):'';
+    d.innerHTML=labHtml+'<div class="stem"></div><div class="dot"></div>';
+    track.appendChild(d);
+  });
+})();
+
+loadJSON('data/civilizations.json').then(civ=>{
+  return Promise.all([civ, loadJSON('data/mythology.json'), loadJSON('data/map_index.json'), loadJSON('data/motifs.json')]);
+}).then(([civ,myth,mi,mot])=>{
+  const stats=[
+    [civ.polities.length, '個文明政體'],
+    [myth.cultures.length, '個神話體系'],
+    [mi.snapshots.length, '個疆界快照'],
+    [mot.motifs.length, '個跨文化母題'],
+  ];
+  const box=document.getElementById('stats');
+  stats.forEach(([n,l])=>{
+    box.appendChild(el('div',{class:'stat'}, el('b',{text:String(n)}), el('span',{text:l})));
+  });
+}).catch(e=>console.warn(e));
+
+buildFooter();
+</script>
+</body>
+</html>

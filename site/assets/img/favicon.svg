@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="CIMA logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43b39b"/>
+      <stop offset="0.58" stop-color="#2f8f7a"/>
+      <stop offset="1" stop-color="#a9791f"/>
+    </linearGradient>
+    <radialGradient id="r" cx="35%" cy="28%" r="75%">
+      <stop offset="0" stop-color="#284842"/>
+      <stop offset="1" stop-color="#132321"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="54" fill="url(#r)"/>
+  <path d="M52 129c0-45 35-79 80-79 24 0 45 9 60 25" fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M202 128c0 45-35 78-80 78-25 0-47-10-62-27" fill="none" stroke="#e9efe8" stroke-opacity=".9" stroke-width="18" stroke-linecap="round"/>
+  <path d="M48 128h160" stroke="#e9efe8" stroke-opacity=".42" stroke-width="6" stroke-linecap="round"/>
+  <path d="M128 48v160" stroke="#e9efe8" stroke-opacity=".32" stroke-width="6" stroke-linecap="round"/>
+  <path d="M72 88c38 24 74 24 112 0M72 168c38-24 74-24 112 0" fill="none" stroke="#43b39b" stroke-opacity=".48" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="8" fill="#a9791f"/>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "totalEvents": 235,
+  "eventsWithExplicitWiki": 235,
+  "explicitWikiAddedToPreviouslyMissing": 133,
+  "wikiEntriesChangedOrAdded": 148,
+  "zhLinks": 221,
+  "enLinks": 14,
+  "policy": [
+    "All timeline events now carry explicit w={lang,title} wiki metadata.",
+    "Prefer zh.wikipedia when a stable Chinese article is known.",
+    "Use en.wikipedia for event-specific pages that are safer than a guessed Chinese title.",
+    "When no separate event article is likely, link to the most relevant stable subject page, such as the ruler, treaty, polity, text, or broader war."
+  ],
+  "examples": {
+    "古騰堡印刷": [
+      "zh",
+      "约翰内斯·谷登堡"
+    ],
+    "史上最早和約": [
+      "en",
+      "Egyptian–Hittite peace treaty"
+    ],
+    "馬雅崩潰": [
+      "en",
+      "Classic Maya collapse"
+    ],
+    "西臺洗劫巴比倫": [
+      "en",
+      "Middle Babylonian period"
+    ]
+  }
+}

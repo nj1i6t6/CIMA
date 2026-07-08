@@ -1,0 +1,29 @@
+/
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/*.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/robots.txt
+  Cache-Control: public, max-age=3600, s-maxage=3600
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600, s-maxage=3600
+
+/site.webmanifest
+  Cache-Control: public, max-age=3600, s-maxage=3600
+
+/data/*.json
+  Cache-Control: public, max-age=300, s-maxage=300
+
+/assets/js/*
+  Cache-Control: public, max-age=3600, s-maxage=3600
+
+/assets/css/*
+  Cache-Control: public, max-age=3600, s-maxage=3600
+
+/assets/img/*
+  Cache-Control: public, max-age=86400, s-maxage=86400
+
+/assets/geojson/*
+  Cache-Control: public, max-age=86400, s-maxage=86400

@@ -1,0 +1,120 @@
+{
+  "task": "Add Wikipedia links to mythology culture detail cards.",
+  "total_cultures": 15,
+  "cultures_with_wiki": 15,
+  "zh_links": 12,
+  "en_links": 3,
+  "policy": [
+    "Prefer a mythology, religion, epic, or tradition article over a modern country article.",
+    "Prefer Chinese Wikipedia when the corresponding mythology/tradition article is stable.",
+    "Use English Wikipedia for cases where the English article is more precise or safer than a guessed Chinese title.",
+    "If future cultures lack a reliable target, omit the wiki field and the UI will hide the link."
+  ],
+  "links": [
+    {
+      "id": "mesopotamia",
+      "name": "蘇美 · 巴比倫",
+      "wiki_lang": "zh",
+      "wiki_title": "美索不達米亞神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E7%B4%A2%E4%B8%8D%E9%81%94%E7%B1%B3%E4%BA%9E%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "egypt",
+      "name": "埃及",
+      "wiki_lang": "zh",
+      "wiki_title": "埃及神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "greek",
+      "name": "希臘",
+      "wiki_lang": "zh",
+      "wiki_title": "希臘神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E8%87%98%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "norse",
+      "name": "北歐",
+      "wiki_lang": "zh",
+      "wiki_title": "北歐神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%AD%90%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "celtic",
+      "name": "凱爾特",
+      "wiki_lang": "zh",
+      "wiki_title": "凱爾特神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E5%87%B1%E7%88%BE%E7%89%B9%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "vedic",
+      "name": "印度 · 吠陀",
+      "wiki_lang": "en",
+      "wiki_title": "Vedic mythology",
+      "wiki_url": "https://en.wikipedia.org/wiki/Vedic_mythology"
+    },
+    {
+      "id": "chinese",
+      "name": "中國",
+      "wiki_lang": "zh",
+      "wiki_title": "中國神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "maya",
+      "name": "美洲 · 馬雅",
+      "wiki_lang": "zh",
+      "wiki_title": "瑪雅神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E7%91%AA%E9%9B%85%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "aztec",
+      "name": "美洲 · 阿茲特克",
+      "wiki_lang": "zh",
+      "wiki_title": "阿茲特克神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8C%B2%E7%89%B9%E5%85%8B%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "japanese",
+      "name": "日本",
+      "wiki_lang": "zh",
+      "wiki_title": "日本神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "persian",
+      "name": "波斯 · 瑣羅亞斯德",
+      "wiki_lang": "zh",
+      "wiki_title": "祆教",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A5%86%E6%95%99"
+    },
+    {
+      "id": "slavic",
+      "name": "斯拉夫",
+      "wiki_lang": "zh",
+      "wiki_title": "斯拉夫神話",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%8B%89%E5%A4%AB%E7%A5%9E%E8%A9%B1"
+    },
+    {
+      "id": "finnic",
+      "name": "芬蘭 · 卡勒瓦拉",
+      "wiki_lang": "zh",
+      "wiki_title": "卡勒瓦拉",
+      "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%8B%92%E7%93%A6%E6%8B%89"
+    },
+    {
+      "id": "polynesian",
+      "name": "大洋洲 · 波里尼西亞",
+      "wiki_lang": "en",
+      "wiki_title": "Polynesian mythology",
+      "wiki_url": "https://en.wikipedia.org/wiki/Polynesian_mythology"
+    },
+    {
+      "id": "yoruba",
+      "name": "西非 · 約魯巴",
+      "wiki_lang": "en",
+      "wiki_title": "Yoruba religion",
+      "wiki_url": "https://en.wikipedia.org/wiki/Yoruba_religion"
+    }
+  ]
+}

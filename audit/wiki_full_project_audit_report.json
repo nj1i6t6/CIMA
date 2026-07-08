@@ -1,0 +1,53 @@
+{
+  "note": "All project wiki entries were extracted. Runtime MediaWiki validation is enabled in the front end so missing zh/en pages are not opened; entries with fallback will fall back after live validation. Network access from the build container was unavailable, so the build-time report is structural and runtime validation is the hard guard.",
+  "total_records": 1620,
+  "total_link_occurrences": 2699,
+  "unique_lang_title": 2173,
+  "unique_by_lang": {
+    "zh": 1073,
+    "en": 1100
+  },
+  "map_zh_fallbacks_added": 0,
+  "targeted_event_fixes": {
+    "印巴核試": {
+      "lang": "en",
+      "title": "Pokhran-II",
+      "fallback": {
+        "lang": "en",
+        "title": "Chagai-I"
+      }
+    },
+    "鄂圖曼征服埃及": {
+      "lang": "en",
+      "title": "Ottoman–Mamluk War (1516–1517)"
+    },
+    "英國佔領埃及": {
+      "lang": "en",
+      "title": "History of Egypt under the British"
+    },
+    "土耳其共和國成立": {
+      "lang": "en",
+      "title": "Proclamation of the Republic of Turkey"
+    },
+    "蘇聯成立": {
+      "lang": "en",
+      "title": "Treaty on the Creation of the USSR"
+    },
+    "薩摩亞獨立": {
+      "lang": "en",
+      "title": "Independence of Samoa"
+    },
+    "巴布亞紐幾內亞獨立": {
+      "lang": "en",
+      "title": "History of Papua New Guinea"
+    },
+    "東帝汶獨立公投": {
+      "lang": "en",
+      "title": "1999 East Timorese independence referendum"
+    },
+    "加納獨立": {
+      "lang": "en",
+      "title": "Ghana Independence Act 1957"
+    }
+  }
+}

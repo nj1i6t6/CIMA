@@ -1,0 +1,33 @@
+{
+  "base_project": "civilization-myth-atlas-timeline-climate-fixed",
+  "original_event_count": 133,
+  "added_event_count": 102,
+  "new_total_event_count": 235,
+  "added_by_region": {
+    "westasia": 12,
+    "egypt": 11,
+    "southasia": 9,
+    "eastasia": 17,
+    "centralasia": 15,
+    "africa": 12,
+    "americas": 16,
+    "oceanic": 10
+  },
+  "total_by_region": {
+    "westasia": 30,
+    "egypt": 23,
+    "southasia": 20,
+    "americas": 24,
+    "eastasia": 45,
+    "oceanic": 14,
+    "europe": 38,
+    "africa": 20,
+    "centralasia": 21
+  },
+  "added_events_have_explicit_wiki": true,
+  "events_with_explicit_wiki_override": 102,
+  "wiki_policy": "New events use explicit {lang,title}; existing events keep legacy zh-title fallback.",
+  "notes": [
+    "Large modern-history gaps were filled outside Europe, especially East Asia, Central Asia/Russia, Americas, Africa, South Asia, West Asia and Oceania."
+  ]
+}

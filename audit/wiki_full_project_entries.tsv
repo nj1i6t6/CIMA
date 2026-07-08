@@ -1,0 +1,2700 @@
+source	key	label	role	lang	title
+event	0	楔形文字成形	primary	zh	楔形文字
+event	1	上下埃及統一	primary	zh	納爾邁
+event	2	印度河文明盛期	primary	zh	印度河流域文明
+event	3	吉薩大金字塔	primary	zh	胡夫金字塔
+event	4	薩爾貢建阿卡德帝國	primary	zh	阿卡德帝國
+event	5	烏爾第三王朝	primary	zh	烏爾第三王朝
+event	6	漢摩拉比法典	primary	zh	漢摩拉比法典
+event	7	希克索斯入主	primary	zh	喜克索斯人
+event	8	西臺洗劫巴比倫	primary	en	Middle Babylonian period
+event	9	吠陀時代	primary	zh	吠陀時期
+event	10	美吉多之戰	primary	zh	米吉多戰役 (前15世紀)
+event	11	阿肯那頓宗教改革	primary	zh	阿肯那頓
+event	12	卡疊石之戰	primary	zh	卡迭石戰役
+event	13	史上最早和約	primary	en	Egyptian–Hittite peace treaty
+event	14	奧爾梅克文明	primary	zh	奧爾梅克
+event	15	武王克商	primary	zh	牧野之戰
+event	16	拉皮塔擴散	primary	zh	拉皮塔文化
+event	17	新亞述帝國崛起	primary	zh	新亞述帝國
+event	18	西周覆亡	primary	zh	西周
+event	19	傳說羅馬建城	primary	zh	羅馬建城
+event	20	亞述圍耶路撒冷	primary	zh	亞述圍城耶路撒冷
+event	21	尼尼微陷落	primary	zh	尼尼微戰役 (前612年)
+event	22	巴比倫之囚	primary	zh	巴比倫囚虜
+event	23	佛陀誕生	primary	zh	釋迦牟尼
+event	24	孔子誕生	primary	zh	孔子
+event	25	居魯士滅巴比倫	primary	zh	居魯士二世
+event	26	波斯征服埃及	primary	en	Achaemenid conquest of Egypt
+event	27	羅馬共和	primary	zh	羅馬共和國
+event	28	馬拉松之戰	primary	zh	馬拉松戰役
+event	29	溫泉關·薩拉米斯	primary	zh	希波战争
+event	30	伯羅奔尼撒戰爭	primary	zh	伯罗奔尼撒战争
+event	31	亞歷山卓奠基	primary	zh	亞歷山卓
+event	32	高加米拉之戰	primary	zh	高加米拉战役
+event	33	亞歷山大之死	primary	zh	亞歷山大大帝
+event	34	孔雀王朝建立	primary	zh	孔雀王朝
+event	35	麥羅埃鐵器	primary	en	Meroë
+event	36	阿育王弘法	primary	zh	阿育王
+event	37	布匿戰爭	primary	zh	布匿战争
+event	38	帕提亞建國	primary	zh	安息帝國
+event	39	秦統一天下	primary	zh	秦滅六國之戰
+event	40	漢尼拔越阿爾卑斯	primary	zh	漢尼拔翻越阿爾卑斯山
+event	41	冒頓統一匈奴	primary	zh	冒頓單于
+event	42	漢朝建立	primary	zh	漢朝
+event	43	迦太基毀滅	primary	zh	第三次布匿戰爭
+event	44	漠北之戰	primary	zh	漠北之戰
+event	45	凱撒遇刺	primary	zh	尤利烏斯·凱撒遇刺案
+event	46	阿克提姆海戰	primary	zh	亞克興角戰役
+event	47	埃及併入羅馬	primary	zh	埃及 (羅馬行省)
+event	48	羅馬帝國肇建	primary	zh	羅馬帝國
+event	49	蔡倫造紙	primary	zh	蔡倫
+event	50	特奧蒂瓦坎	primary	zh	特奧蒂瓦坎
+event	51	黃巾之亂	primary	zh	黃巾之亂
+event	52	漢亡三國	primary	zh	三國
+event	53	薩珊崛起	primary	zh	薩珊王朝
+event	54	馬雅古典期	primary	zh	玛雅文明
+event	55	米蘭敕令	primary	zh	米蘭敕令
+event	56	永嘉之亂	primary	zh	永嘉之亂
+event	57	笈多王朝	primary	zh	笈多王朝
+event	58	尼西亞會議	primary	zh	第一次尼西亞公會議
+event	59	阿克蘇姆基督化	primary	zh	阿克蘇姆王國
+event	60	阿克蘇姆滅庫施	primary	zh	阿克蘇姆王國
+event	61	匈人西進	primary	zh	匈人
+event	62	羅馬東西分裂	primary	zh	罗马帝国的衰落
+event	63	西羅馬滅亡	primary	zh	西羅馬帝國滅亡
+event	64	突厥汗國	primary	zh	突厥汗國
+event	65	隋滅陳統一	primary	zh	隋滅陳之戰
+event	66	唐朝建立	primary	zh	唐朝
+event	67	雅爾穆克之戰	primary	zh	雅尔穆克战役
+event	68	阿拉伯征服埃及	primary	zh	穆斯林征服埃及
+event	69	薩珊波斯滅亡	primary	zh	穆斯林征服波斯
+event	70	新羅統一	primary	zh	统一新罗
+event	71	安史之亂	primary	zh	安史之亂
+event	72	巴格達建城	primary	zh	巴格達
+event	73	平安京	primary	zh	平安京
+event	74	查理曼加冕	primary	zh	查理曼
+event	75	馬雅崩潰	primary	en	Classic Maya collapse
+event	76	宋朝建立	primary	zh	宋朝
+event	77	法蒂瑪王朝入埃及	primary	zh	法蒂瑪王朝
+event	78	大辛巴威	primary	zh	大辛巴威
+event	79	抵達紐西蘭	primary	en	Māori settlement of New Zealand
+event	80	東西教會分裂	primary	zh	东西教会大分裂
+event	81	諾曼征服	primary	zh	诺曼征服英格兰
+event	82	卡諾莎之辱	primary	zh	卡诺莎之行
+event	83	第一次十字軍	primary	zh	第一次十字军东征
+event	84	靖康之變	primary	zh	靖康之變
+event	85	阿尤布王朝建立	primary	zh	阿尤布王朝
+event	86	鎌倉幕府	primary	zh	鎌倉幕府
+event	87	第二次德里之戰	primary	en	Second Battle of Tarain
+event	88	第四次十字軍	primary	zh	第四次十字军东征
+event	89	成吉思汗	primary	zh	成吉思汗
+event	90	德里蘇丹國	primary	zh	德里蘇丹國
+event	91	大憲章	primary	zh	大宪章
+event	92	蒙古西征	primary	zh	蒙古西征
+event	93	馬利帝國	primary	zh	马里帝国
+event	94	馬木留克掌權	primary	zh	马木留克王朝
+event	95	復活節島石像	primary	zh	摩艾石像
+event	96	蒙古破巴格達	primary	zh	巴格達之圍 (1258年)
+event	97	元寇來襲	primary	zh	元日战争
+event	98	崖山海戰	primary	zh	崖山海戰
+event	99	曼薩·穆薩朝聖	primary	zh	曼萨·穆萨
+event	100	特諾奇提特蘭	primary	zh	特諾奇提特蘭
+event	101	黑死病	primary	zh	黑死病
+event	102	明朝建立	primary	zh	明朝
+event	103	帖木兒興起	primary	zh	帖木儿
+event	104	天主教會大分裂	primary	zh	西方教會大分裂
+event	105	朝鮮王朝	primary	zh	朝鲜王朝
+event	106	鄭和下西洋	primary	zh	鄭和下西洋
+event	107	印加擴張	primary	zh	印加帝國
+event	108	君士坦丁堡陷落	primary	zh	君士坦丁堡的陷落
+event	109	古騰堡印刷	primary	zh	约翰内斯·谷登堡
+event	110	桑海帝國	primary	zh	桑海帝國
+event	111	烏格拉河對峙	primary	zh	烏格拉河對峙
+event	112	哥倫布抵美洲	primary	zh	克里斯托弗·哥伦布
+event	113	薩非立什葉派	primary	zh	萨非王朝
+event	114	查爾迪蘭戰役	primary	zh	查爾迪蘭戰役
+event	115	鄂圖曼征服埃及	primary	en	Ottoman–Mamluk War (1516–1517)
+event	116	宗教改革	primary	zh	宗教改革
+event	117	鄂圖曼掌控阿拉伯核心	primary	en	Ottoman–Mamluk War (1516–1517)
+event	118	阿茲特克滅亡	primary	zh	西班牙征服阿兹特克帝国
+event	119	帕尼帕特之戰	primary	zh	第一次帕尼帕特战役
+event	120	印加滅亡	primary	zh	西班牙征服印加帝国
+event	121	哥白尼日心說	primary	zh	天體運行論
+event	122	俄羅斯征服喀山	primary	zh	喀山圍城戰
+event	123	阿克巴即位	primary	zh	阿克巴
+event	124	葉爾馬克進入西伯利亞	primary	zh	葉爾馬克·齊莫菲葉維奇
+event	125	桑海覆亡	primary	zh	桑海帝國
+event	126	壬辰倭亂	primary	zh	萬曆朝鮮之役
+event	127	關原之戰	primary	zh	關原之戰
+event	128	江戶幕府	primary	zh	江戶幕府
+event	129	詹姆斯鎮建立	primary	zh	詹姆斯鎮
+event	130	五月花號抵達	primary	zh	五月花號
+event	131	祖哈布和約	primary	en	Treaty of Zuhab
+event	132	塔斯曼航行	primary	zh	阿贝尔·塔斯曼
+event	133	明清鼎革	primary	zh	明清战争
+event	134	西發里亞和約	primary	zh	威斯特伐利亚和约
+event	135	開普殖民地建立	primary	zh	開普殖民地
+event	136	鄭成功取台	primary	zh	鄭成功攻台之役
+event	137	牛頓力學	primary	zh	自然哲学的数学原理
+event	138	尼布楚條約	primary	zh	尼布楚條約
+event	139	奧朗則布去世	primary	zh	奥朗则布
+event	140	俄羅斯帝國成立	primary	zh	俄罗斯帝国
+event	141	普拉西戰役	primary	zh	普拉西战役
+event	142	庫克南太平洋	primary	zh	詹姆斯·庫克
+event	143	美國獨立宣言	primary	zh	美国独立宣言
+event	144	第一艦隊抵達澳洲	primary	zh	第一艦隊
+event	145	美國憲政建立	primary	zh	美國憲法
+event	146	法國大革命	primary	zh	法国大革命
+event	147	海地革命爆發	primary	zh	海地革命
+event	148	拿破崙遠征埃及	primary	zh	法國遠征埃及與敘利亞
+event	149	索科托哈里發建立	primary	zh	索科托哈里发国
+event	150	海地獨立	primary	en	Haitian Declaration of Independence
+event	151	穆罕默德·阿里掌權	primary	zh	穆罕默德·阿里帕夏
+event	152	拉丁美洲獨立浪潮	primary	zh	西屬美洲獨立戰爭
+event	153	祖魯崛起與姆費卡內	primary	zh	姆費卡內
+event	154	滑鐵盧	primary	zh	滑铁卢战役
+event	155	門羅主義	primary	zh	門羅主義
+event	156	鴉片戰爭	primary	zh	第一次鴉片戰爭
+event	157	坦志麥特改革	primary	zh	坦志麥特
+event	158	懷唐伊條約	primary	zh	懷唐伊條約
+event	159	美墨戰爭結束	primary	zh	美墨戰爭
+event	160	黑船事件	primary	zh	黑船來航
+event	161	印度民族起義	primary	zh	印度民族起義
+event	162	英屬印度成立	primary	zh	英屬印度
+event	163	物種起源	primary	zh	物種起源
+event	164	美國南北戰爭	primary	zh	南北战争
+event	165	俄羅斯征服塔什干	primary	en	Russian conquest of Turkestan
+event	166	布哈拉成為俄國保護國	primary	en	Emirate of Bukhara
+event	167	明治維新	primary	zh	明治維新
+event	168	英國佔領埃及	primary	en	History of Egypt under the British
+event	169	柏林會議	primary	zh	柏林西非會議
+event	170	印度國民大會成立	primary	zh	印度國民大會
+event	171	甲午戰爭	primary	zh	甲午战争
+event	172	馬關條約	primary	zh	馬關條約
+event	173	阿杜瓦戰役	primary	zh	阿杜瓦戰役
+event	174	美西戰爭	primary	zh	美西戰爭
+event	175	澳洲聯邦成立	primary	zh	澳大利亚联邦
+event	176	全印穆斯林聯盟成立	primary	zh	全印穆斯林聯盟
+event	177	南非聯邦成立	primary	zh	南非聯邦
+event	178	辛亥革命	primary	zh	辛亥革命
+event	179	巴拿馬運河通航	primary	zh	巴拿马运河
+event	180	第一次世界大戰	primary	zh	第一次世界大战
+event	181	加里波利戰役	primary	zh	加里波利之战
+event	182	賽克斯—皮科協定	primary	zh	赛克斯-皮科协定
+event	183	俄國革命	primary	zh	俄国革命
+event	184	鄂圖曼帝國瓦解	primary	zh	鄂圖曼帝國的解體
+event	185	五四運動	primary	zh	五四运动
+event	186	蘇聯成立	primary	en	Treaty on the Creation of the USSR
+event	187	土耳其共和國成立	primary	en	Proclamation of the Republic of Turkey
+event	188	蘇聯中亞民族劃界	primary	en	National delimitation in the Soviet Union
+event	189	華爾街股災	primary	zh	1929年华尔街股灾
+event	190	九一八事變	primary	zh	九一八事變
+event	191	侵華八年抗戰	primary	zh	中国抗日战争
+event	192	第二次世界大戰	primary	zh	第二次世界大战
+event	193	大東亞共榮圈	primary	zh	大東亞共榮圈
+event	194	德蘇戰爭	primary	zh	苏德战争
+event	195	太平洋戰爭爆發	primary	zh	太平洋战争
+event	196	珊瑚海海戰	primary	zh	珊瑚海海戰
+event	197	日本投降	primary	zh	日本投降
+event	198	二戰結束	primary	zh	第二次世界大战
+event	199	印巴分治	primary	zh	印巴分治
+event	200	以色列建國與中東戰爭	primary	zh	1948年阿拉伯-以色列戰爭
+event	201	兩岸分治	primary	zh	臺灣海峽兩岸關係
+event	202	韓戰爆發	primary	zh	朝鲜战争
+event	203	埃及七月革命	primary	zh	1952年埃及革命
+event	204	蘇伊士危機	primary	zh	第二次中東戰爭
+event	205	加納獨立	primary	en	Ghana Independence Act 1957
+event	206	史普尼克一號	primary	zh	史普尼克1號
+event	207	古巴革命	primary	zh	古巴革命
+event	208	非洲年	primary	zh	非洲年
+event	209	古巴飛彈危機	primary	zh	古巴导弹危机
+event	210	阿爾及利亞獨立	primary	zh	阿爾及利亞戰爭
+event	211	薩摩亞獨立	primary	en	Independence of Samoa
+event	212	非洲統一組織成立	primary	zh	非洲統一組織
+event	213	六日戰爭	primary	zh	六日戰爭
+event	214	孟加拉獨立	primary	zh	孟加拉国解放战争
+event	215	巴布亞紐幾內亞獨立	primary	en	History of Papua New Guinea
+event	216	改革開放	primary	zh	改革开放
+event	217	蘇聯入侵阿富汗	primary	zh	蘇聯入侵阿富汗
+event	218	伊朗革命	primary	zh	伊朗伊斯蘭革命
+event	219	南太平洋無核區條約	primary	zh	南太平洋无核区条约
+event	220	中亞共和國獨立	primary	zh	苏联解体
+event	221	蘇聯解體	primary	zh	苏联解体
+event	222	印度經濟自由化	primary	en	Economic liberalisation in India
+event	223	波斯灣戰爭	primary	zh	海灣戰爭
+event	224	南非終結種族隔離	primary	zh	种族隔离
+event	225	北美自由貿易協定	primary	zh	北美自由貿易協議
+event	226	香港回歸	primary	zh	香港回歸
+event	227	印巴核試	primary	en	Pokhran-II
+event	227	印巴核試	fallback	en	Chagai-I
+event	228	東帝汶獨立公投	primary	en	1999 East Timorese independence referendum
+event	229	上海合作組織成立	primary	zh	上海合作组织
+event	230	中國加入 WTO	primary	zh	中国加入世界贸易组织
+event	231	非洲聯盟成立	primary	zh	非洲联盟
+event	232	伊拉克戰爭	primary	zh	伊拉克戰爭
+event	233	南蘇丹獨立	primary	zh	南苏丹
+event	234	阿拉伯之春	primary	zh	阿拉伯之春
+mythology	mesopotamia	蘇美 · 巴比倫	primary	zh	美索不達米亞神話
+mythology	egypt	埃及	primary	zh	埃及神話
+mythology	greek	希臘	primary	zh	希臘神話
+mythology	norse	北歐	primary	zh	北歐神話
+mythology	celtic	凱爾特	primary	zh	凱爾特神話
+mythology	vedic	印度 · 吠陀	primary	en	Vedic mythology
+mythology	chinese	中國	primary	zh	中國神話
+mythology	maya	美洲 · 馬雅	primary	zh	瑪雅神話
+mythology	aztec	美洲 · 阿茲特克	primary	zh	阿茲特克神話
+mythology	japanese	日本	primary	zh	日本神話
+mythology	persian	波斯 · 瑣羅亞斯德	primary	zh	祆教
+mythology	slavic	斯拉夫	primary	zh	斯拉夫神話
+mythology	finnic	芬蘭 · 卡勒瓦拉	primary	zh	卡勒瓦拉
+mythology	polynesian	大洋洲 · 波里尼西亞	primary	en	Polynesian mythology
+mythology	yoruba	西非 · 約魯巴	primary	en	Yoruba religion
+map.wikiLinks	Abbasid Caliphate	Abbasid Caliphate	primary	zh	阿拔斯王朝
+map.wikiLinks	Abbasid Caliphate	Abbasid Caliphate	fallback	en	Abbasid Caliphate
+map.wikiLinks	Achaemenid Empire	Achaemenid Empire	primary	zh	阿契美尼德王朝
+map.wikiLinks	Achaemenid Empire	Achaemenid Empire	fallback	en	Achaemenid Empire
+map.wikiLinks	Adena Culture	Adena Culture	primary	zh	阿德納文化
+map.wikiLinks	Adena Culture	Adena Culture	fallback	en	Adena culture
+map.wikiLinks	Afanasevo	Afanasevo	primary	zh	阿凡納謝沃文化
+map.wikiLinks	Afanasevo	Afanasevo	fallback	en	Afanasievo culture
+map.wikiLinks	Afghanistan	Afghanistan	primary	zh	阿富汗
+map.wikiLinks	Afghanistan	Afghanistan	fallback	en	Afghanistan
+map.wikiLinks	Aghlabid Emirate	Aghlabid Emirate	primary	zh	阿格拉布王朝
+map.wikiLinks	Aghlabid Emirate	Aghlabid Emirate	fallback	en	Aghlabids
+map.wikiLinks	Ainu	Ainu	primary	en	Ainu
+map.wikiLinks	Ainus	Ainus	primary	en	Ainus
+map.wikiLinks	Akan	Akan	primary	en	Akan
+map.wikiLinks	Alans	Alans	primary	en	Alans
+map.wikiLinks	Albania	Albania	primary	zh	阿爾巴尼亞
+map.wikiLinks	Albania	Albania	fallback	en	Albania
+map.wikiLinks	Algeria	Algeria	primary	zh	阿爾及利亞
+map.wikiLinks	Algeria	Algeria	fallback	en	Algeria
+map.wikiLinks	Algonquin	Algonquin	primary	en	Algonquin
+map.wikiLinks	Almohad Caliphate	Almohad Caliphate	primary	zh	穆瓦希德王朝
+map.wikiLinks	Almohad Caliphate	Almohad Caliphate	fallback	en	Almohad Caliphate
+map.wikiLinks	Almoravid dynasty	Almoravid dynasty	primary	zh	穆拉比特王朝
+map.wikiLinks	Almoravid dynasty	Almoravid dynasty	fallback	en	Almoravid dynasty
+map.wikiLinks	American Samoa	American Samoa	primary	zh	美屬薩摩亞
+map.wikiLinks	American Samoa	American Samoa	fallback	en	American Samoa
+map.wikiLinks	Anasazi	Anasazi	primary	zh	阿那薩吉
+map.wikiLinks	Anasazi	Anasazi	fallback	en	Ancestral Puebloans
+map.wikiLinks	Andorra	Andorra	primary	zh	安道爾
+map.wikiLinks	Andorra	Andorra	fallback	en	Andorra
+map.wikiLinks	Andronovo	Andronovo	primary	zh	安德羅諾沃文化
+map.wikiLinks	Andronovo	Andronovo	fallback	en	Andronovo culture
+map.wikiLinks	Angevin Empire	Angevin Empire	primary	en	Angevin Empire
+map.wikiLinks	Angola	Angola	primary	zh	安哥拉
+map.wikiLinks	Angola	Angola	fallback	en	Angola
+map.wikiLinks	Anguilla	Anguilla	primary	zh	安圭拉
+map.wikiLinks	Anguilla	Anguilla	fallback	en	Anguilla
+map.wikiLinks	Antarctica	Antarctica	primary	en	Antarctica
+map.wikiLinks	Antigua and Barbuda	Antigua and Barbuda	primary	zh	安地卡及巴布達
+map.wikiLinks	Antigua and Barbuda	Antigua and Barbuda	fallback	en	Antigua and Barbuda
+map.wikiLinks	Apache	Apache	primary	zh	阿帕契族
+map.wikiLinks	Apache	Apache	fallback	en	Apache
+map.wikiLinks	Arapaho	Arapaho	primary	en	Arapaho
+map.wikiLinks	Arawaks	Arawaks	primary	en	Arawaks
+map.wikiLinks	Argentina	Argentina	primary	zh	阿根廷
+map.wikiLinks	Argentina	Argentina	fallback	en	Argentina
+map.wikiLinks	Arikara	Arikara	primary	en	Arikara
+map.wikiLinks	Armenia	Armenia	primary	zh	亞美尼亞
+map.wikiLinks	Armenia	Armenia	fallback	en	Armenia
+map.wikiLinks	Asante	Asante	primary	en	Asante
+map.wikiLinks	Assyria	Assyria	primary	zh	亞述
+map.wikiLinks	Assyria	Assyria	fallback	en	Assyria
+map.wikiLinks	Astrakhan Khanate	Astrakhan Khanate	primary	en	Astrakhan Khanate
+map.wikiLinks	Australia	Australia	primary	zh	澳洲
+map.wikiLinks	Australia	Australia	fallback	en	Australia
+map.wikiLinks	Austria	Austria	primary	zh	奧地利
+map.wikiLinks	Austria	Austria	fallback	en	Austria
+map.wikiLinks	Austronesians	Austronesians	primary	en	Austronesians
+map.wikiLinks	Avars	Avars	primary	en	Avars
+map.wikiLinks	Axum	Axum	primary	zh	阿克蘇姆王國
+map.wikiLinks	Axum	Axum	fallback	en	Kingdom of Aksum
+map.wikiLinks	Aymara	Aymara	primary	zh	艾馬拉人
+map.wikiLinks	Aymara	Aymara	fallback	en	Aymara people
+map.wikiLinks	Ayutthaya	Ayutthaya	primary	zh	阿瑜陀耶王國
+map.wikiLinks	Ayutthaya	Ayutthaya	fallback	en	Ayutthaya Kingdom
+map.wikiLinks	Ayyubid Sultanate	Ayyubid Sultanate	primary	zh	阿尤布王朝
+map.wikiLinks	Ayyubid Sultanate	Ayyubid Sultanate	fallback	en	Ayyubid dynasty
+map.wikiLinks	Azerbaijan	Azerbaijan	primary	zh	亞塞拜然
+map.wikiLinks	Azerbaijan	Azerbaijan	fallback	en	Azerbaijan
+map.wikiLinks	Aztec Empire	Aztec Empire	primary	zh	阿茲特克帝國
+map.wikiLinks	Aztec Empire	Aztec Empire	fallback	en	Aztec Empire
+map.wikiLinks	Babylonia	Babylonia	primary	zh	巴比倫尼亞
+map.wikiLinks	Babylonia	Babylonia	fallback	en	Babylonia
+map.wikiLinks	Bactria	Bactria	primary	en	Bactria
+map.wikiLinks	Baekje	Baekje	primary	zh	百濟
+map.wikiLinks	Baekje	Baekje	fallback	en	Baekje
+map.wikiLinks	Bagan	Bagan	primary	zh	蒲甘王國
+map.wikiLinks	Bagan	Bagan	fallback	en	Pagan Kingdom
+map.wikiLinks	Bahamas	Bahamas	primary	zh	巴哈馬
+map.wikiLinks	Bahamas	Bahamas	fallback	en	Bahamas
+map.wikiLinks	Bahmani Kingdom	Bahmani Kingdom	primary	en	Bahmani Kingdom
+map.wikiLinks	Balhae	Balhae	primary	zh	渤海國
+map.wikiLinks	Balhae	Balhae	fallback	en	Balhae
+map.wikiLinks	Bangladesh	Bangladesh	primary	zh	孟加拉
+map.wikiLinks	Bangladesh	Bangladesh	fallback	en	Bangladesh
+map.wikiLinks	Bantu	Bantu	primary	en	Bantu
+map.wikiLinks	Barbados	Barbados	primary	zh	巴貝多
+map.wikiLinks	Barbados	Barbados	fallback	en	Barbados
+map.wikiLinks	Basutoland	Basutoland	primary	en	Basutoland
+map.wikiLinks	Batavian Republic	Batavian Republic	primary	en	Batavian Republic
+map.wikiLinks	Belgian Congo	Belgian Congo	primary	zh	比屬剛果
+map.wikiLinks	Belgian Congo	Belgian Congo	fallback	en	Belgian Congo
+map.wikiLinks	Belgium	Belgium	primary	zh	比利時
+map.wikiLinks	Belgium	Belgium	fallback	en	Belgium
+map.wikiLinks	Belize	Belize	primary	zh	貝里斯
+map.wikiLinks	Belize	Belize	fallback	en	Belize
+map.wikiLinks	Bell Beaker	Bell Beaker	primary	zh	鐘形杯文化
+map.wikiLinks	Bell Beaker	Bell Beaker	fallback	en	Bell Beaker culture
+map.wikiLinks	Benin	Benin	primary	zh	貝南
+map.wikiLinks	Benin	Benin	fallback	en	Benin
+map.wikiLinks	Berbers	Berbers	primary	en	Berbers
+map.wikiLinks	Bhutan	Bhutan	primary	zh	不丹
+map.wikiLinks	Bhutan	Bhutan	fallback	en	Bhutan
+map.wikiLinks	Blackfoot	Blackfoot	primary	en	Blackfoot
+map.wikiLinks	Blue Horde	Blue Horde	primary	en	Blue Horde
+map.wikiLinks	Bokhara Khanate	Bokhara Khanate	primary	en	Bokhara Khanate
+map.wikiLinks	Bolivia	Bolivia	primary	zh	玻利維亞
+map.wikiLinks	Bolivia	Bolivia	fallback	en	Bolivia
+map.wikiLinks	Bosnia and Herzegovina	Bosnia and Herzegovina	primary	zh	波士尼亞與赫塞哥維納
+map.wikiLinks	Bosnia and Herzegovina	Bosnia and Herzegovina	fallback	en	Bosnia and Herzegovina
+map.wikiLinks	Bosporan Kingdom	Bosporan Kingdom	primary	en	Bosporan Kingdom
+map.wikiLinks	Bosporian Kingdom	Bosporian Kingdom	primary	en	Bosporian Kingdom
+map.wikiLinks	Botswana	Botswana	primary	zh	波札那
+map.wikiLinks	Botswana	Botswana	fallback	en	Botswana
+map.wikiLinks	Brazil	Brazil	primary	zh	巴西
+map.wikiLinks	Brazil	Brazil	fallback	en	Brazil
+map.wikiLinks	British East India Company	British East India Company	primary	zh	英國東印度公司
+map.wikiLinks	British East India Company	British East India Company	fallback	en	East India Company
+map.wikiLinks	British Empire	British Empire	primary	zh	大英帝國
+map.wikiLinks	British Empire	British Empire	fallback	en	British Empire
+map.wikiLinks	British Protectorate	British Protectorate	primary	en	British Protectorate
+map.wikiLinks	British Raj	British Raj	primary	zh	英屬印度
+map.wikiLinks	British Raj	British Raj	fallback	en	British Raj
+map.wikiLinks	Brittany	Brittany	primary	zh	布列塔尼公國
+map.wikiLinks	Brittany	Brittany	fallback	en	Duchy of Brittany
+map.wikiLinks	Brunei	Brunei	primary	zh	汶萊
+map.wikiLinks	Brunei	Brunei	fallback	en	Brunei
+map.wikiLinks	Bukara Khanate	Bukara Khanate	primary	en	Bukara Khanate
+map.wikiLinks	Bulgar Khanate	Bulgar Khanate	primary	en	Bulgar Khanate
+map.wikiLinks	Bulgaria	Bulgaria	primary	zh	保加利亞
+map.wikiLinks	Bulgaria	Bulgaria	fallback	en	Bulgaria
+map.wikiLinks	Burgundy	Burgundy	primary	zh	勃艮第公國
+map.wikiLinks	Burgundy	Burgundy	fallback	en	Duchy of Burgundy
+map.wikiLinks	Burkina Faso	Burkina Faso	primary	zh	布吉納法索
+map.wikiLinks	Burkina Faso	Burkina Faso	fallback	en	Burkina Faso
+map.wikiLinks	Burma	Burma	primary	zh	緬甸
+map.wikiLinks	Burma	Burma	fallback	en	Burma
+map.wikiLinks	Burundi	Burundi	primary	zh	蒲隆地
+map.wikiLinks	Burundi	Burundi	fallback	en	Burundi
+map.wikiLinks	Buyid Emirate	Buyid Emirate	primary	zh	白益王朝
+map.wikiLinks	Buyid Emirate	Buyid Emirate	fallback	en	Buyid dynasty
+map.wikiLinks	Byelarus	Byelarus	primary	zh	白俄羅斯
+map.wikiLinks	Byelarus	Byelarus	fallback	en	Byelarus
+map.wikiLinks	Byzantine Empire	Byzantine Empire	primary	zh	拜占庭帝國
+map.wikiLinks	Byzantine Empire	Byzantine Empire	fallback	en	Byzantine Empire
+map.wikiLinks	Caddo	Caddo	primary	en	Caddo
+map.wikiLinks	Caliphate of Córdoba	Caliphate of Córdoba	primary	en	Caliphate of Córdoba
+map.wikiLinks	Cambodia	Cambodia	primary	zh	柬埔寨
+map.wikiLinks	Cambodia	Cambodia	fallback	en	Cambodia
+map.wikiLinks	Cameroon	Cameroon	primary	zh	喀麥隆
+map.wikiLinks	Cameroon	Cameroon	fallback	en	Cameroon
+map.wikiLinks	Canada	Canada	primary	zh	加拿大
+map.wikiLinks	Canada	Canada	fallback	en	Canada
+map.wikiLinks	Cape Colony	Cape Colony	primary	en	Cape Colony
+map.wikiLinks	Carolingian Empire	Carolingian Empire	primary	zh	加洛林帝國
+map.wikiLinks	Carolingian Empire	Carolingian Empire	fallback	en	Carolingian Empire
+map.wikiLinks	Carthage	Carthage	primary	zh	迦太基
+map.wikiLinks	Carthage	Carthage	fallback	en	Carthage
+map.wikiLinks	Carthaginian Empire	Carthaginian Empire	primary	en	Carthaginian Empire
+map.wikiLinks	Celts	Celts	primary	en	Celts
+map.wikiLinks	Central African Republic	Central African Republic	primary	zh	中非共和國
+map.wikiLinks	Central African Republic	Central African Republic	fallback	en	Central African Republic
+map.wikiLinks	Chad	Chad	primary	zh	查德
+map.wikiLinks	Chad	Chad	fallback	en	Chad
+map.wikiLinks	Chagatai Khanate	Chagatai Khanate	primary	zh	察合台汗國
+map.wikiLinks	Chagatai Khanate	Chagatai Khanate	fallback	en	Chagatai Khanate
+map.wikiLinks	Chalukya Empire	Chalukya Empire	primary	en	Chalukya Empire
+map.wikiLinks	Champa	Champa	primary	zh	占婆
+map.wikiLinks	Champa	Champa	fallback	en	Champa
+map.wikiLinks	Cherokee	Cherokee	primary	zh	切羅基人
+map.wikiLinks	Cherokee	Cherokee	fallback	en	Cherokee
+map.wikiLinks	Cherookee	Cherookee	primary	zh	切羅基人
+map.wikiLinks	Cherookee	Cherookee	fallback	en	Cherokee
+map.wikiLinks	Cheyenne	Cheyenne	primary	en	Cheyenne
+map.wikiLinks	Chile	Chile	primary	zh	智利
+map.wikiLinks	Chile	Chile	fallback	en	Chile
+map.wikiLinks	Chimú Empire	Chimú Empire	primary	en	Chimú Empire
+map.wikiLinks	China	China	primary	zh	中國
+map.wikiLinks	China	China	fallback	en	China
+map.wikiLinks	Choctaw	Choctaw	primary	en	Choctaw
+map.wikiLinks	Colombia	Colombia	primary	zh	哥倫比亞
+map.wikiLinks	Colombia	Colombia	fallback	en	Colombia
+map.wikiLinks	Comanche	Comanche	primary	zh	科曼奇人
+map.wikiLinks	Comanche	Comanche	fallback	en	Comanche
+map.wikiLinks	Congo	Congo	primary	zh	剛果
+map.wikiLinks	Congo	Congo	fallback	en	Congo
+map.wikiLinks	Congo Free State	Congo Free State	primary	zh	剛果自由邦
+map.wikiLinks	Congo Free State	Congo Free State	fallback	en	Congo Free State
+map.wikiLinks	Corded Ware	Corded Ware	primary	zh	繩紋器文化
+map.wikiLinks	Corded Ware	Corded Ware	fallback	en	Corded Ware culture
+map.wikiLinks	Costa Rica	Costa Rica	primary	zh	哥斯大黎加
+map.wikiLinks	Costa Rica	Costa Rica	fallback	en	Costa Rica
+map.wikiLinks	Crimean Khanate	Crimean Khanate	primary	en	Crimean Khanate
+map.wikiLinks	Croatia	Croatia	primary	zh	克羅埃西亞
+map.wikiLinks	Croatia	Croatia	fallback	en	Croatia
+map.wikiLinks	Crow	Crow	primary	en	Crow
+map.wikiLinks	Cuba	Cuba	primary	zh	古巴
+map.wikiLinks	Cuba	Cuba	fallback	en	Cuba
+map.wikiLinks	Cyprus	Cyprus	primary	zh	賽普勒斯
+map.wikiLinks	Cyprus	Cyprus	fallback	en	Cyprus
+map.wikiLinks	Czech Republic	Czech Republic	primary	zh	捷克
+map.wikiLinks	Czech Republic	Czech Republic	fallback	en	Czech Republic
+map.wikiLinks	Czechoslovakia	Czechoslovakia	primary	zh	捷克斯洛伐克
+map.wikiLinks	Czechoslovakia	Czechoslovakia	fallback	en	Czechoslovakia
+map.wikiLinks	Dahomey	Dahomey	primary	en	Dahomey
+map.wikiLinks	Dai Viet	Dai Viet	primary	zh	大越
+map.wikiLinks	Dai Viet	Dai Viet	fallback	en	Đại Việt
+map.wikiLinks	Danzig	Danzig	primary	zh	但澤自由市
+map.wikiLinks	Danzig	Danzig	fallback	en	Free City of Danzig
+map.wikiLinks	Darfur	Darfur	primary	en	Darfur
+map.wikiLinks	Delhi Sultanate	Delhi Sultanate	primary	zh	德里蘇丹國
+map.wikiLinks	Delhi Sultanate	Delhi Sultanate	fallback	en	Delhi Sultanate
+map.wikiLinks	Dendi Kingdom	Dendi Kingdom	primary	en	Dendi Kingdom
+map.wikiLinks	Denmark	Denmark	primary	zh	丹麥
+map.wikiLinks	Denmark	Denmark	fallback	en	Denmark
+map.wikiLinks	Djibouti	Djibouti	primary	zh	吉布地
+map.wikiLinks	Djibouti	Djibouti	fallback	en	Djibouti
+map.wikiLinks	Dominica	Dominica	primary	zh	多明尼克
+map.wikiLinks	Dominica	Dominica	fallback	en	Dominica
+map.wikiLinks	Dominican Republic	Dominican Republic	primary	zh	多明尼加
+map.wikiLinks	Dominican Republic	Dominican Republic	fallback	en	Dominican Republic
+map.wikiLinks	Duchy of Savoy	Duchy of Savoy	primary	zh	薩伏依公國
+map.wikiLinks	Duchy of Savoy	Duchy of Savoy	fallback	en	Duchy of Savoy
+map.wikiLinks	Duchy of Swabia	Duchy of Swabia	primary	en	Duchy of Swabia
+map.wikiLinks	Dutch Brazil	Dutch Brazil	primary	zh	荷屬巴西
+map.wikiLinks	Dutch Brazil	Dutch Brazil	fallback	en	Dutch Brazil
+map.wikiLinks	Dutch Empire	Dutch Empire	primary	zh	荷蘭帝國
+map.wikiLinks	Dutch Empire	Dutch Empire	fallback	en	Dutch Empire
+map.wikiLinks	Dutch Formosa	Dutch Formosa	primary	zh	荷屬福爾摩沙
+map.wikiLinks	Dutch Formosa	Dutch Formosa	fallback	en	Dutch Formosa
+map.wikiLinks	Dutch Republic	Dutch Republic	primary	zh	荷蘭共和國
+map.wikiLinks	Dutch Republic	Dutch Republic	fallback	en	Dutch Republic
+map.wikiLinks	East Francia	East Francia	primary	zh	東法蘭克王國
+map.wikiLinks	East Francia	East Francia	fallback	en	East Francia
+map.wikiLinks	East Germany	East Germany	primary	zh	德意志民主共和國
+map.wikiLinks	East Germany	East Germany	fallback	en	East Germany
+map.wikiLinks	Eastern Roman Empire	Eastern Roman Empire	primary	zh	拜占庭帝國
+map.wikiLinks	Eastern Roman Empire	Eastern Roman Empire	fallback	en	Byzantine Empire
+map.wikiLinks	Ecuador	Ecuador	primary	zh	厄瓜多
+map.wikiLinks	Ecuador	Ecuador	fallback	en	Ecuador
+map.wikiLinks	Egypt	Egypt	primary	zh	埃及
+map.wikiLinks	Egypt	Egypt	fallback	en	Egypt
+map.wikiLinks	El Salvador	El Salvador	primary	zh	薩爾瓦多
+map.wikiLinks	El Salvador	El Salvador	fallback	en	El Salvador
+map.wikiLinks	Elam	Elam	primary	zh	埃蘭
+map.wikiLinks	Elam	Elam	fallback	en	Elam
+map.wikiLinks	Emirate of Bin Shal'an	Emirate of Bin Shal'an	primary	en	Emirate of Bin Shal'an
+map.wikiLinks	Emirate of Córdoba	Emirate of Córdoba	primary	en	Emirate of Córdoba
+map.wikiLinks	Emirate of Sicily	Emirate of Sicily	primary	en	Emirate of Sicily
+map.wikiLinks	Emirate of the White Sheep Turks	Emirate of the White Sheep Turks	primary	en	Emirate of the White Sheep Turks
+map.wikiLinks	Emirate of Tiflis	Emirate of Tiflis	primary	en	Emirate of Tiflis
+map.wikiLinks	Empire of Alexander	Empire of Alexander	primary	en	Empire of Alexander
+map.wikiLinks	Empire of Ghana	Empire of Ghana	primary	en	Empire of Ghana
+map.wikiLinks	Equatorial Guinea	Equatorial Guinea	primary	zh	赤道幾內亞
+map.wikiLinks	Equatorial Guinea	Equatorial Guinea	fallback	en	Equatorial Guinea
+map.wikiLinks	Eritrea	Eritrea	primary	zh	厄利垂亞
+map.wikiLinks	Eritrea	Eritrea	fallback	en	Eritrea
+map.wikiLinks	Estonia	Estonia	primary	zh	愛沙尼亞
+map.wikiLinks	Estonia	Estonia	fallback	en	Estonia
+map.wikiLinks	Ethiopia	Ethiopia	primary	zh	衣索比亞
+map.wikiLinks	Ethiopia	Ethiopia	fallback	en	Ethiopia
+map.wikiLinks	Expansionist Kingdom of Merina	Expansionist Kingdom of Merina	primary	en	Expansionist Kingdom of Merina
+map.wikiLinks	Fatimid Caliphate	Fatimid Caliphate	primary	zh	法蒂瑪王朝
+map.wikiLinks	Fatimid Caliphate	Fatimid Caliphate	fallback	en	Fatimid Caliphate
+map.wikiLinks	Fiji	Fiji	primary	zh	斐濟
+map.wikiLinks	Fiji	Fiji	fallback	en	Fiji
+map.wikiLinks	Finland	Finland	primary	zh	芬蘭
+map.wikiLinks	Finland	Finland	fallback	en	Finland
+map.wikiLinks	First Samori Empire	First Samori Empire	primary	en	First Samori Empire
+map.wikiLinks	Florida	Florida	primary	en	Florida
+map.wikiLinks	France	France	primary	zh	法國
+map.wikiLinks	France	France	fallback	en	France
+map.wikiLinks	Frankish Kingdom	Frankish Kingdom	primary	zh	法蘭克王國
+map.wikiLinks	Frankish Kingdom	Frankish Kingdom	fallback	en	Francia
+map.wikiLinks	French Guiana	French Guiana	primary	zh	法屬圭亞那
+map.wikiLinks	French Guiana	French Guiana	fallback	en	French Guiana
+map.wikiLinks	French Indo-China	French Indo-China	primary	zh	法屬印度支那
+map.wikiLinks	French Indo-China	French Indo-China	fallback	en	French Indochina
+map.wikiLinks	French Indochina	French Indochina	primary	zh	法屬印度支那
+map.wikiLinks	French Indochina	French Indochina	fallback	en	French Indochina
+map.wikiLinks	Fulani Empire	Fulani Empire	primary	en	Fulani Empire
+map.wikiLinks	Funj	Funj	primary	en	Funj
+map.wikiLinks	Gabon	Gabon	primary	zh	加彭
+map.wikiLinks	Gabon	Gabon	fallback	en	Gabon
+map.wikiLinks	Gambia	Gambia	primary	en	Gambia
+map.wikiLinks	Gambia, The	Gambia, The	primary	zh	甘比亞
+map.wikiLinks	Gambia, The	Gambia, The	fallback	en	Gambia, The
+map.wikiLinks	Genoa	Genoa	primary	zh	熱那亞共和國
+map.wikiLinks	Genoa	Genoa	fallback	en	Republic of Genoa
+map.wikiLinks	Georgia	Georgia	primary	zh	喬治亞
+map.wikiLinks	Georgia	Georgia	fallback	en	Georgia
+map.wikiLinks	Georgian Kingdom	Georgian Kingdom	primary	en	Georgian Kingdom
+map.wikiLinks	German East Africa	German East Africa	primary	zh	德屬東非
+map.wikiLinks	German East Africa	German East Africa	fallback	en	German East Africa
+map.wikiLinks	German Empire	German Empire	primary	en	German Empire
+map.wikiLinks	German South-West Africa	German South-West Africa	primary	zh	德屬西南非
+map.wikiLinks	German South-West Africa	German South-West Africa	fallback	en	German South West Africa
+map.wikiLinks	Germany	Germany	primary	zh	德國
+map.wikiLinks	Germany	Germany	fallback	en	Germany
+map.wikiLinks	Ghana	Ghana	primary	zh	迦納
+map.wikiLinks	Ghana	Ghana	fallback	en	Ghana
+map.wikiLinks	Ghaznavid Emirate	Ghaznavid Emirate	primary	zh	伽色尼王朝
+map.wikiLinks	Ghaznavid Emirate	Ghaznavid Emirate	fallback	en	Ghaznavids
+map.wikiLinks	Ghurid Sultanate	Ghurid Sultanate	primary	zh	古爾王朝
+map.wikiLinks	Ghurid Sultanate	Ghurid Sultanate	fallback	en	Ghurid dynasty
+map.wikiLinks	Goguryeo	Goguryeo	primary	zh	高句麗
+map.wikiLinks	Goguryeo	Goguryeo	fallback	en	Goguryeo
+map.wikiLinks	Gojoseon	Gojoseon	primary	zh	古朝鮮
+map.wikiLinks	Gojoseon	Gojoseon	fallback	en	Gojoseon
+map.wikiLinks	Golden Horde	Golden Horde	primary	zh	金帳汗國
+map.wikiLinks	Golden Horde	Golden Horde	fallback	en	Golden Horde
+map.wikiLinks	Goryeo	Goryeo	primary	zh	高麗
+map.wikiLinks	Goryeo	Goryeo	fallback	en	Goryeo
+map.wikiLinks	Goths	Goths	primary	en	Goths
+map.wikiLinks	Grand Duchy of Hesse	Grand Duchy of Hesse	primary	en	Grand Duchy of Hesse
+map.wikiLinks	Grand Duchy of Moscow	Grand Duchy of Moscow	primary	en	Grand Duchy of Moscow
+map.wikiLinks	Great Khanate	Great Khanate	primary	en	Great Khanate
+map.wikiLinks	Great Zimbabwe	Great Zimbabwe	primary	en	Great Zimbabwe
+map.wikiLinks	Greece	Greece	primary	zh	希臘
+map.wikiLinks	Greece	Greece	fallback	en	Greece
+map.wikiLinks	Greenland	Greenland	primary	zh	格陵蘭
+map.wikiLinks	Greenland	Greenland	fallback	en	Greenland
+map.wikiLinks	Grenada	Grenada	primary	zh	格瑞那達
+map.wikiLinks	Grenada	Grenada	fallback	en	Grenada
+map.wikiLinks	Guadeloupe	Guadeloupe	primary	zh	瓜德羅普
+map.wikiLinks	Guadeloupe	Guadeloupe	fallback	en	Guadeloupe
+map.wikiLinks	Guam	Guam	primary	en	Guam
+map.wikiLinks	Guatemala	Guatemala	primary	zh	瓜地馬拉
+map.wikiLinks	Guatemala	Guatemala	fallback	en	Guatemala
+map.wikiLinks	Guinea	Guinea	primary	zh	幾內亞
+map.wikiLinks	Guinea	Guinea	fallback	en	Guinea
+map.wikiLinks	Guinea-Bissau	Guinea-Bissau	primary	zh	幾內亞比索
+map.wikiLinks	Guinea-Bissau	Guinea-Bissau	fallback	en	Guinea-Bissau
+map.wikiLinks	Gupta Empire	Gupta Empire	primary	zh	笈多王朝
+map.wikiLinks	Gupta Empire	Gupta Empire	fallback	en	Gupta Empire
+map.wikiLinks	Guyana	Guyana	primary	zh	蓋亞那
+map.wikiLinks	Guyana	Guyana	fallback	en	Guyana
+map.wikiLinks	Hafsid	Hafsid	primary	zh	哈夫斯王朝
+map.wikiLinks	Hafsid	Hafsid	fallback	en	Hafsid dynasty
+map.wikiLinks	Hafsid Caliphate	Hafsid Caliphate	primary	en	Hafsid Caliphate
+map.wikiLinks	Haiti	Haiti	primary	zh	海地
+map.wikiLinks	Haiti	Haiti	fallback	en	Haiti
+map.wikiLinks	Hallstatt	Hallstatt	primary	zh	哈爾施塔特文化
+map.wikiLinks	Hallstatt	Hallstatt	fallback	en	Hallstatt culture
+map.wikiLinks	Han Chinese Empire	Han Chinese Empire	primary	zh	漢朝
+map.wikiLinks	Han Chinese Empire	Han Chinese Empire	fallback	en	Han dynasty
+map.wikiLinks	Han Empire	Han Empire	primary	zh	漢朝
+map.wikiLinks	Han Empire	Han Empire	fallback	en	Han dynasty
+map.wikiLinks	Haudenosaunee	Haudenosaunee	primary	zh	易洛魁聯盟
+map.wikiLinks	Haudenosaunee	Haudenosaunee	fallback	en	Iroquois
+map.wikiLinks	Helvetic Republic	Helvetic Republic	primary	en	Helvetic Republic
+map.wikiLinks	Himyarite Kingdom	Himyarite Kingdom	primary	en	Himyarite Kingdom
+map.wikiLinks	Hittite Empire	Hittite Empire	primary	zh	赫梯帝國
+map.wikiLinks	Hittite Empire	Hittite Empire	fallback	en	Hittite Empire
+map.wikiLinks	Hittites	Hittites	primary	zh	赫梯
+map.wikiLinks	Hittites	Hittites	fallback	en	Hittites
+map.wikiLinks	Hohokam	Hohokam	primary	zh	霍霍坎文化
+map.wikiLinks	Hohokam	Hohokam	fallback	en	Hohokam
+map.wikiLinks	Holy Roman Empire	Holy Roman Empire	primary	zh	神聖羅馬帝國
+map.wikiLinks	Holy Roman Empire	Holy Roman Empire	fallback	en	Holy Roman Empire
+map.wikiLinks	Honduras	Honduras	primary	zh	宏都拉斯
+map.wikiLinks	Honduras	Honduras	fallback	en	Honduras
+map.wikiLinks	Hong Kong	Hong Kong	primary	zh	香港
+map.wikiLinks	Hong Kong	Hong Kong	fallback	en	Hong Kong
+map.wikiLinks	Hopewell Culture	Hopewell Culture	primary	zh	霍普韋爾文化
+map.wikiLinks	Hopewell Culture	Hopewell Culture	fallback	en	Hopewell tradition
+map.wikiLinks	Hopi	Hopi	primary	en	Hopi
+map.wikiLinks	Hotaki Empire	Hotaki Empire	primary	zh	霍塔克王朝
+map.wikiLinks	Hotaki Empire	Hotaki Empire	fallback	en	Hotak dynasty
+map.wikiLinks	Huari Empire	Huari Empire	primary	en	Huari Empire
+map.wikiLinks	Hungary	Hungary	primary	zh	匈牙利
+map.wikiLinks	Hungary	Hungary	fallback	en	Hungary
+map.wikiLinks	Hunnic Empire	Hunnic Empire	primary	en	Hunnic Empire
+map.wikiLinks	Huns	Huns	primary	en	Huns
+map.wikiLinks	Iceland	Iceland	primary	zh	冰島
+map.wikiLinks	Iceland	Iceland	fallback	en	Iceland
+map.wikiLinks	Icelandic Commonwealth	Icelandic Commonwealth	primary	en	Icelandic Commonwealth
+map.wikiLinks	Idrisid Caliphate	Idrisid Caliphate	primary	zh	伊德里斯王朝
+map.wikiLinks	Idrisid Caliphate	Idrisid Caliphate	fallback	en	Idrisid dynasty
+map.wikiLinks	Ilkhanate	Ilkhanate	primary	zh	伊兒汗國
+map.wikiLinks	Ilkhanate	Ilkhanate	fallback	en	Ilkhanate
+map.wikiLinks	Inca Empire	Inca Empire	primary	zh	印加帝國
+map.wikiLinks	Inca Empire	Inca Empire	fallback	en	Inca Empire
+map.wikiLinks	India	India	primary	zh	印度
+map.wikiLinks	India	India	fallback	en	India
+map.wikiLinks	Indonesia	Indonesia	primary	zh	印尼
+map.wikiLinks	Indonesia	Indonesia	fallback	en	Indonesia
+map.wikiLinks	Indus valley civilization	Indus valley civilization	primary	zh	印度河流域文明
+map.wikiLinks	Indus valley civilization	Indus valley civilization	fallback	en	Indus Valley Civilisation
+map.wikiLinks	Inuit	Inuit	primary	en	Inuit
+map.wikiLinks	Iran	Iran	primary	zh	伊朗
+map.wikiLinks	Iran	Iran	fallback	en	Iran
+map.wikiLinks	Iraq	Iraq	primary	zh	伊拉克
+map.wikiLinks	Iraq	Iraq	fallback	en	Iraq
+map.wikiLinks	Ireland	Ireland	primary	zh	愛爾蘭
+map.wikiLinks	Ireland	Ireland	fallback	en	Ireland
+map.wikiLinks	Iroquois Confederacy	Iroquois Confederacy	primary	zh	易洛魁聯盟
+map.wikiLinks	Iroquois Confederacy	Iroquois Confederacy	fallback	en	Iroquois
+map.wikiLinks	Israel	Israel	primary	zh	以色列
+map.wikiLinks	Israel	Israel	fallback	en	Israel
+map.wikiLinks	Italian Somaliland	Italian Somaliland	primary	zh	義屬索馬利蘭
+map.wikiLinks	Italian Somaliland	Italian Somaliland	fallback	en	Italian Somaliland
+map.wikiLinks	Italy	Italy	primary	zh	義大利
+map.wikiLinks	Italy	Italy	fallback	en	Italy
+map.wikiLinks	Ivory Coast	Ivory Coast	primary	zh	象牙海岸
+map.wikiLinks	Ivory Coast	Ivory Coast	fallback	en	Ivory Coast
+map.wikiLinks	Jamaica	Jamaica	primary	zh	牙買加
+map.wikiLinks	Jamaica	Jamaica	fallback	en	Jamaica
+map.wikiLinks	Japan	Japan	primary	zh	日本
+map.wikiLinks	Japan	Japan	fallback	en	Japan
+map.wikiLinks	Jin	Jin	primary	zh	金朝
+map.wikiLinks	Jin	Jin	fallback	en	Jin dynasty (1115–1234)
+map.wikiLinks	Jin Empire	Jin Empire	primary	en	Jin Empire
+map.wikiLinks	Jordan	Jordan	primary	zh	約旦
+map.wikiLinks	Jordan	Jordan	fallback	en	Jordan
+map.wikiLinks	Joseon	Joseon	primary	zh	朝鮮王朝
+map.wikiLinks	Joseon	Joseon	fallback	en	Joseon
+map.wikiLinks	Jōmon	Jōmon	primary	en	Jōmon
+map.wikiLinks	Kalinago	Kalinago	primary	en	Kalinago
+map.wikiLinks	Kanem	Kanem	primary	en	Kanem
+map.wikiLinks	Kanem-Bornu	Kanem-Bornu	primary	en	Kanem-Bornu
+map.wikiLinks	Kazakhstan	Kazakhstan	primary	zh	哈薩克
+map.wikiLinks	Kazakhstan	Kazakhstan	fallback	en	Kazakhstan
+map.wikiLinks	Kazan Khanate	Kazan Khanate	primary	en	Kazan Khanate
+map.wikiLinks	Kenya	Kenya	primary	zh	肯亞
+map.wikiLinks	Kenya	Kenya	fallback	en	Kenya
+map.wikiLinks	Kerma	Kerma	primary	zh	克爾瑪文化
+map.wikiLinks	Kerma	Kerma	fallback	en	Kerma culture
+map.wikiLinks	Khanate of Sibir	Khanate of Sibir	primary	en	Khanate of Sibir
+map.wikiLinks	Khanate of the Golden Horde	Khanate of the Golden Horde	primary	en	Khanate of the Golden Horde
+map.wikiLinks	Khazars	Khazars	primary	en	Khazars
+map.wikiLinks	Khiva Khanate	Khiva Khanate	primary	en	Khiva Khanate
+map.wikiLinks	Khmer Empire	Khmer Empire	primary	zh	高棉帝國
+map.wikiLinks	Khmer Empire	Khmer Empire	fallback	en	Khmer Empire
+map.wikiLinks	Khoiasan	Khoiasan	primary	en	Khoiasan
+map.wikiLinks	Khoisan	Khoisan	primary	en	Khoisan
+map.wikiLinks	Khwarazmian Empire	Khwarazmian Empire	primary	zh	花剌子模王朝
+map.wikiLinks	Khwarazmian Empire	Khwarazmian Empire	fallback	en	Khwarazmian Empire
+map.wikiLinks	Kievan Rus	Kievan Rus	primary	zh	基輔羅斯
+map.wikiLinks	Kievan Rus	Kievan Rus	fallback	en	Kievan Rus'
+map.wikiLinks	Kingdom of Antigonus	Kingdom of Antigonus	primary	en	Kingdom of Antigonus
+map.wikiLinks	Kingdom of Brazil	Kingdom of Brazil	primary	en	Kingdom of Brazil
+map.wikiLinks	Kingdom of David and Solomon	Kingdom of David and Solomon	primary	en	Kingdom of David and Solomon
+map.wikiLinks	Kingdom of France	Kingdom of France	primary	en	Kingdom of France
+map.wikiLinks	Kingdom of Gala	Kingdom of Gala	primary	en	Kingdom of Gala
+map.wikiLinks	Kingdom of Georgia	Kingdom of Georgia	primary	en	Kingdom of Georgia
+map.wikiLinks	Kingdom of Hawaii	Kingdom of Hawaii	primary	en	Kingdom of Hawaii
+map.wikiLinks	Kingdom of Hungary	Kingdom of Hungary	primary	en	Kingdom of Hungary
+map.wikiLinks	Kingdom of Ireland	Kingdom of Ireland	primary	en	Kingdom of Ireland
+map.wikiLinks	Kingdom of Kapisa	Kingdom of Kapisa	primary	en	Kingdom of Kapisa
+map.wikiLinks	Kingdom of Kashmir	Kingdom of Kashmir	primary	en	Kingdom of Kashmir
+map.wikiLinks	Kingdom of Kassander	Kingdom of Kassander	primary	en	Kingdom of Kassander
+map.wikiLinks	Kingdom of Lysimachus	Kingdom of Lysimachus	primary	en	Kingdom of Lysimachus
+map.wikiLinks	Kingdom of Norway	Kingdom of Norway	primary	en	Kingdom of Norway
+map.wikiLinks	Kingdom of Pagan	Kingdom of Pagan	primary	en	Kingdom of Pagan
+map.wikiLinks	Kingdom of Sardinia	Kingdom of Sardinia	primary	en	Kingdom of Sardinia
+map.wikiLinks	Kingdom of Sind	Kingdom of Sind	primary	en	Kingdom of Sind
+map.wikiLinks	Kingdom of Sukhotai	Kingdom of Sukhotai	primary	en	Kingdom of Sukhotai
+map.wikiLinks	Kingdom of Syphax	Kingdom of Syphax	primary	en	Kingdom of Syphax
+map.wikiLinks	Kingdom of the Two Sicilies	Kingdom of the Two Sicilies	primary	zh	兩西西里王國
+map.wikiLinks	Kingdom of the Two Sicilies	Kingdom of the Two Sicilies	fallback	en	Kingdom of the Two Sicilies
+map.wikiLinks	Kingdom of Zunbil	Kingdom of Zunbil	primary	en	Kingdom of Zunbil
+map.wikiLinks	Kong Empire	Kong Empire	primary	en	Kong Empire
+map.wikiLinks	Korea, Democratic People's Republic of	Korea, Democratic People's Republic of	primary	zh	朝鮮民主主義人民共和國
+map.wikiLinks	Korea, Democratic People's Republic of	Korea, Democratic People's Republic of	fallback	en	Korea, Democratic People's Republic of
+map.wikiLinks	Korea, Republic of	Korea, Republic of	primary	zh	大韓民國
+map.wikiLinks	Korea, Republic of	Korea, Republic of	fallback	en	Korea, Republic of
+map.wikiLinks	Kushan Empire	Kushan Empire	primary	zh	貴霜帝國
+map.wikiLinks	Kushan Empire	Kushan Empire	fallback	en	Kushan Empire
+map.wikiLinks	Kuwait	Kuwait	primary	zh	科威特
+map.wikiLinks	Kuwait	Kuwait	fallback	en	Kuwait
+map.wikiLinks	Kwarezm-Shah	Kwarezm-Shah	primary	zh	花剌子模王朝
+map.wikiLinks	Kwarezm-Shah	Kwarezm-Shah	fallback	en	Khwarazmian Empire
+map.wikiLinks	Kwarizm-Shah	Kwarizm-Shah	primary	zh	花剌子模王朝
+map.wikiLinks	Kwarizm-Shah	Kwarizm-Shah	fallback	en	Khwarazmian Empire
+map.wikiLinks	Kyrgyzstan	Kyrgyzstan	primary	zh	吉爾吉斯
+map.wikiLinks	Kyrgyzstan	Kyrgyzstan	fallback	en	Kyrgyzstan
+map.wikiLinks	Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)	Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)	primary	en	Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)
+map.wikiLinks	La Tène	La Tène	primary	zh	拉坦諾文化
+map.wikiLinks	La Tène	La Tène	fallback	en	La Tène culture
+map.wikiLinks	Laos	Laos	primary	zh	寮國
+map.wikiLinks	Laos	Laos	fallback	en	Laos
+map.wikiLinks	Latvia	Latvia	primary	zh	拉脫維亞
+map.wikiLinks	Latvia	Latvia	fallback	en	Latvia
+map.wikiLinks	Lebanon	Lebanon	primary	zh	黎巴嫩
+map.wikiLinks	Lebanon	Lebanon	fallback	en	Lebanon
+map.wikiLinks	Lesotho	Lesotho	primary	zh	賴索托
+map.wikiLinks	Lesotho	Lesotho	fallback	en	Lesotho
+map.wikiLinks	Liao	Liao	primary	zh	遼朝
+map.wikiLinks	Liao	Liao	fallback	en	Liao dynasty
+map.wikiLinks	Liberia	Liberia	primary	zh	賴比瑞亞
+map.wikiLinks	Liberia	Liberia	fallback	en	Liberia
+map.wikiLinks	Libya	Libya	primary	zh	利比亞
+map.wikiLinks	Libya	Libya	fallback	en	Libya
+map.wikiLinks	Liechtenstein	Liechtenstein	primary	zh	列支敦斯登
+map.wikiLinks	Liechtenstein	Liechtenstein	fallback	en	Liechtenstein
+map.wikiLinks	Lithuania	Lithuania	primary	zh	立陶宛
+map.wikiLinks	Lithuania	Lithuania	fallback	en	Lithuania
+map.wikiLinks	Livonian Order	Livonian Order	primary	zh	利沃尼亞騎士團
+map.wikiLinks	Livonian Order	Livonian Order	fallback	en	Livonian Order
+map.wikiLinks	Lopburi Kingdom	Lopburi Kingdom	primary	en	Lopburi Kingdom
+map.wikiLinks	Lozi	Lozi	primary	en	Lozi
+map.wikiLinks	Lusatian culture	Lusatian culture	primary	zh	盧薩蒂亞文化
+map.wikiLinks	Lusatian culture	Lusatian culture	fallback	en	Lusatian culture
+map.wikiLinks	Luxembourg	Luxembourg	primary	zh	盧森堡
+map.wikiLinks	Luxembourg	Luxembourg	fallback	en	Luxembourg
+map.wikiLinks	Macedon and Hellenic League	Macedon and Hellenic League	primary	en	Macedon and Hellenic League
+map.wikiLinks	Macedonia	Macedonia	primary	zh	馬其頓
+map.wikiLinks	Macedonia	Macedonia	fallback	en	Macedonia
+map.wikiLinks	Macedonian Empire	Macedonian Empire	primary	zh	馬其頓帝國
+map.wikiLinks	Macedonian Empire	Macedonian Empire	fallback	en	Macedonian Empire
+map.wikiLinks	Madagascar	Madagascar	primary	zh	馬達加斯加
+map.wikiLinks	Madagascar	Madagascar	fallback	en	Madagascar
+map.wikiLinks	Magyars	Magyars	primary	en	Magyars
+map.wikiLinks	Maitraka Kingdom	Maitraka Kingdom	primary	en	Maitraka Kingdom
+map.wikiLinks	Majapahit	Majapahit	primary	zh	滿者伯夷
+map.wikiLinks	Majapahit	Majapahit	fallback	en	Majapahit
+map.wikiLinks	Malawi	Malawi	primary	zh	馬拉威
+map.wikiLinks	Malawi	Malawi	fallback	en	Malawi
+map.wikiLinks	Malaysia	Malaysia	primary	zh	馬來西亞
+map.wikiLinks	Malaysia	Malaysia	fallback	en	Malaysia
+map.wikiLinks	Mali	Mali	primary	zh	馬利
+map.wikiLinks	Mali	Mali	fallback	en	Mali
+map.wikiLinks	Malta	Malta	primary	zh	馬爾他
+map.wikiLinks	Malta	Malta	fallback	en	Malta
+map.wikiLinks	Mamluk Sultanate	Mamluk Sultanate	primary	zh	馬木留克蘇丹國
+map.wikiLinks	Mamluk Sultanate	Mamluk Sultanate	fallback	en	Mamluk Sultanate
+map.wikiLinks	Mamluke Sultanate	Mamluke Sultanate	primary	en	Mamluke Sultanate
+map.wikiLinks	Manchu Empire	Manchu Empire	primary	en	Manchu Empire
+map.wikiLinks	Mandan	Mandan	primary	en	Mandan
+map.wikiLinks	Mandatory Palestine (GB)	Mandatory Palestine (GB)	primary	zh	英國託管巴勒斯坦
+map.wikiLinks	Mandatory Palestine (GB)	Mandatory Palestine (GB)	fallback	en	Mandatory Palestine
+map.wikiLinks	Mapuche	Mapuche	primary	zh	馬普切人
+map.wikiLinks	Mapuche	Mapuche	fallback	en	Mapuche
+map.wikiLinks	Maratha Confederacy	Maratha Confederacy	primary	en	Maratha Confederacy
+map.wikiLinks	Martinique	Martinique	primary	zh	馬提尼克
+map.wikiLinks	Martinique	Martinique	fallback	en	Martinique
+map.wikiLinks	Mauritania	Mauritania	primary	zh	茅利塔尼亞
+map.wikiLinks	Mauritania	Mauritania	fallback	en	Mauritania
+map.wikiLinks	Maurya Empire	Maurya Empire	primary	zh	孔雀王朝
+map.wikiLinks	Maurya Empire	Maurya Empire	fallback	en	Maurya Empire
+map.wikiLinks	Mauryan Empire	Mauryan Empire	primary	en	Mauryan Empire
+map.wikiLinks	Maya states	Maya states	primary	zh	瑪雅文明
+map.wikiLinks	Maya states	Maya states	fallback	en	Maya civilization
+map.wikiLinks	Mayas	Mayas	primary	zh	瑪雅人
+map.wikiLinks	Mayas	Mayas	fallback	en	Maya peoples
+map.wikiLinks	Meroe	Meroe	primary	zh	麥羅埃
+map.wikiLinks	Meroe	Meroe	fallback	en	Meroë
+map.wikiLinks	Mesopotamia (GB)	Mesopotamia (GB)	primary	zh	英屬美索不達米亞託管地
+map.wikiLinks	Mesopotamia (GB)	Mesopotamia (GB)	fallback	en	Mandatory Iraq
+map.wikiLinks	Mexico	Mexico	primary	zh	墨西哥
+map.wikiLinks	Mexico	Mexico	fallback	en	Mexico
+map.wikiLinks	Middag Kingdom	Middag Kingdom	primary	en	Middag Kingdom
+map.wikiLinks	Ming Chinese Empire	Ming Chinese Empire	primary	zh	明朝
+map.wikiLinks	Ming Chinese Empire	Ming Chinese Empire	fallback	en	Ming dynasty
+map.wikiLinks	Ming Empire	Ming Empire	primary	zh	明朝
+map.wikiLinks	Ming Empire	Ming Empire	fallback	en	Ming dynasty
+map.wikiLinks	Minoan	Minoan	primary	zh	米諾斯文明
+map.wikiLinks	Minoan	Minoan	fallback	en	Minoan civilization
+map.wikiLinks	Mississippian Culture	Mississippian Culture	primary	zh	密西西比文化
+map.wikiLinks	Mississippian Culture	Mississippian Culture	fallback	en	Mississippian culture
+map.wikiLinks	Mitanni	Mitanni	primary	zh	米坦尼
+map.wikiLinks	Mitanni	Mitanni	fallback	en	Mitanni
+map.wikiLinks	Mixtec Empire	Mixtec Empire	primary	en	Mixtec Empire
+map.wikiLinks	Moche	Moche	primary	en	Moche
+map.wikiLinks	Mogollon	Mogollon	primary	zh	莫戈隆文化
+map.wikiLinks	Mogollon	Mogollon	fallback	en	Mogollon culture
+map.wikiLinks	Moldova	Moldova	primary	zh	摩爾多瓦
+map.wikiLinks	Moldova	Moldova	fallback	en	Moldova
+map.wikiLinks	Mongol Empire	Mongol Empire	primary	zh	蒙古帝國
+map.wikiLinks	Mongol Empire	Mongol Empire	fallback	en	Mongol Empire
+map.wikiLinks	Mongolia	Mongolia	primary	zh	蒙古
+map.wikiLinks	Mongolia	Mongolia	fallback	en	Mongolia
+map.wikiLinks	Monte Albán	Monte Albán	primary	en	Monte Albán
+map.wikiLinks	Montenegro	Montenegro	primary	zh	蒙特內哥羅
+map.wikiLinks	Montenegro	Montenegro	fallback	en	Montenegro
+map.wikiLinks	Montserrat	Montserrat	primary	zh	蒙哲臘
+map.wikiLinks	Montserrat	Montserrat	fallback	en	Montserrat
+map.wikiLinks	Morocco	Morocco	primary	zh	摩洛哥
+map.wikiLinks	Morocco	Morocco	fallback	en	Morocco
+map.wikiLinks	Mozambique	Mozambique	primary	zh	莫三比克
+map.wikiLinks	Mozambique	Mozambique	fallback	en	Mozambique
+map.wikiLinks	Mughal Empire	Mughal Empire	primary	zh	蒙兀兒帝國
+map.wikiLinks	Mughal Empire	Mughal Empire	fallback	en	Mughal Empire
+map.wikiLinks	Muisca	Muisca	primary	zh	穆伊斯卡人
+map.wikiLinks	Muisca	Muisca	fallback	en	Muisca
+map.wikiLinks	Muscovy	Muscovy	primary	zh	莫斯科大公國
+map.wikiLinks	Muscovy	Muscovy	fallback	en	Grand Duchy of Moscow
+map.wikiLinks	Mycenaean	Mycenaean	primary	zh	邁錫尼文明
+map.wikiLinks	Mycenaean	Mycenaean	fallback	en	Mycenaean Greece
+map.wikiLinks	Nabatean Kingdom	Nabatean Kingdom	primary	en	Nabatean Kingdom
+map.wikiLinks	Namibia	Namibia	primary	zh	納米比亞
+map.wikiLinks	Namibia	Namibia	fallback	en	Namibia
+map.wikiLinks	Nan Chao	Nan Chao	primary	zh	南詔
+map.wikiLinks	Nan Chao	Nan Chao	fallback	en	Nanzhao
+map.wikiLinks	Nan-Zhao	Nan-Zhao	primary	zh	南詔
+map.wikiLinks	Nan-Zhao	Nan-Zhao	fallback	en	Nanzhao
+map.wikiLinks	Navaho	Navaho	primary	zh	納瓦荷人
+map.wikiLinks	Navaho	Navaho	fallback	en	Navajo
+map.wikiLinks	Navajo	Navajo	primary	zh	納瓦荷人
+map.wikiLinks	Navajo	Navajo	fallback	en	Navajo
+map.wikiLinks	Nazca	Nazca	primary	en	Nazca
+map.wikiLinks	Neo-Assyrian Empire	Neo-Assyrian Empire	primary	zh	新亞述帝國
+map.wikiLinks	Neo-Assyrian Empire	Neo-Assyrian Empire	fallback	en	Neo-Assyrian Empire
+map.wikiLinks	Neo-Babylonian Empire	Neo-Babylonian Empire	primary	zh	新巴比倫帝國
+map.wikiLinks	Neo-Babylonian Empire	Neo-Babylonian Empire	fallback	en	Neo-Babylonian Empire
+map.wikiLinks	Nepal	Nepal	primary	zh	尼泊爾
+map.wikiLinks	Nepal	Nepal	fallback	en	Nepal
+map.wikiLinks	Netherlands	Netherlands	primary	zh	荷蘭
+map.wikiLinks	Netherlands	Netherlands	fallback	en	Netherlands
+map.wikiLinks	Netherlands Antilles	Netherlands Antilles	primary	zh	荷屬安地列斯
+map.wikiLinks	Netherlands Antilles	Netherlands Antilles	fallback	en	Netherlands Antilles
+map.wikiLinks	New Caledonia	New Caledonia	primary	en	New Caledonia
+map.wikiLinks	New France	New France	primary	zh	新法蘭西
+map.wikiLinks	New France	New France	fallback	en	New France
+map.wikiLinks	New Zealand	New Zealand	primary	zh	紐西蘭
+map.wikiLinks	New Zealand	New Zealand	fallback	en	New Zealand
+map.wikiLinks	Nez Perce	Nez Perce	primary	en	Nez Perce
+map.wikiLinks	Nguni	Nguni	primary	en	Nguni
+map.wikiLinks	Nicaragua	Nicaragua	primary	zh	尼加拉瓜
+map.wikiLinks	Nicaragua	Nicaragua	fallback	en	Nicaragua
+map.wikiLinks	Niger	Niger	primary	zh	尼日
+map.wikiLinks	Niger	Niger	fallback	en	Niger
+map.wikiLinks	Nigeria	Nigeria	primary	zh	奈及利亞
+map.wikiLinks	Nigeria	Nigeria	fallback	en	Nigeria
+map.wikiLinks	Niue	Niue	primary	zh	紐埃
+map.wikiLinks	Niue	Niue	fallback	en	Niue
+map.wikiLinks	Nogai Horde	Nogai Horde	primary	en	Nogai Horde
+map.wikiLinks	Normandy	Normandy	primary	zh	諾曼第公國
+map.wikiLinks	Normandy	Normandy	fallback	en	Duchy of Normandy
+map.wikiLinks	Norsemen	Norsemen	primary	en	Norsemen
+map.wikiLinks	Norte Chico	Norte Chico	primary	zh	北奇科文明
+map.wikiLinks	Norte Chico	Norte Chico	fallback	en	Norte Chico civilization
+map.wikiLinks	Northmen	Northmen	primary	en	Northmen
+map.wikiLinks	Norway	Norway	primary	zh	挪威
+map.wikiLinks	Norway	Norway	fallback	en	Norway
+map.wikiLinks	Novgorod	Novgorod	primary	zh	諾夫哥羅德共和國
+map.wikiLinks	Novgorod	Novgorod	fallback	en	Novgorod Republic
+map.wikiLinks	Nubia	Nubia	primary	zh	努比亞
+map.wikiLinks	Nubia	Nubia	fallback	en	Nubia
+map.wikiLinks	Nyasaland	Nyasaland	primary	en	Nyasaland
+map.wikiLinks	Odrysian Kingdom	Odrysian Kingdom	primary	en	Odrysian Kingdom
+map.wikiLinks	Okhotsk culture	Okhotsk culture	primary	en	Okhotsk culture
+map.wikiLinks	Olmec	Olmec	primary	zh	奧爾梅克文明
+map.wikiLinks	Olmec	Olmec	fallback	en	Olmecs
+map.wikiLinks	Oman	Oman	primary	zh	阿曼
+map.wikiLinks	Oman	Oman	fallback	en	Oman
+map.wikiLinks	Oman (British Raj)	Oman (British Raj)	primary	en	Oman (British Raj)
+map.wikiLinks	Osage	Osage	primary	en	Osage
+map.wikiLinks	Ottoman Empire	Ottoman Empire	primary	zh	鄂圖曼帝國
+map.wikiLinks	Ottoman Empire	Ottoman Empire	fallback	en	Ottoman Empire
+map.wikiLinks	Ottoman Sultanate	Ottoman Sultanate	primary	en	Ottoman Sultanate
+map.wikiLinks	Oyo	Oyo	primary	en	Oyo
+map.wikiLinks	Pagan	Pagan	primary	zh	蒲甘王國
+map.wikiLinks	Pagan	Pagan	fallback	en	Pagan Kingdom
+map.wikiLinks	Pakistan	Pakistan	primary	zh	巴基斯坦
+map.wikiLinks	Pakistan	Pakistan	fallback	en	Pakistan
+map.wikiLinks	Panama	Panama	primary	zh	巴拿馬
+map.wikiLinks	Panama	Panama	fallback	en	Panama
+map.wikiLinks	Papal States	Papal States	primary	zh	教宗國
+map.wikiLinks	Papal States	Papal States	fallback	en	Papal States
+map.wikiLinks	Papua New Guinea	Papua New Guinea	primary	zh	巴布亞紐幾內亞
+map.wikiLinks	Papua New Guinea	Papua New Guinea	fallback	en	Papua New Guinea
+map.wikiLinks	Paracas	Paracas	primary	en	Paracas
+map.wikiLinks	Paraguay	Paraguay	primary	zh	巴拉圭
+map.wikiLinks	Paraguay	Paraguay	fallback	en	Paraguay
+map.wikiLinks	Parhae	Parhae	primary	zh	渤海國
+map.wikiLinks	Parhae	Parhae	fallback	en	Balhae
+map.wikiLinks	Parthian Empire	Parthian Empire	primary	zh	安息帝國
+map.wikiLinks	Parthian Empire	Parthian Empire	fallback	en	Parthian Empire
+map.wikiLinks	Pawnee	Pawnee	primary	en	Pawnee
+map.wikiLinks	Peru	Peru	primary	zh	秘魯
+map.wikiLinks	Peru	Peru	fallback	en	Peru
+map.wikiLinks	Philippines	Philippines	primary	zh	菲律賓
+map.wikiLinks	Philippines	Philippines	fallback	en	Philippines
+map.wikiLinks	Picts	Picts	primary	en	Picts
+map.wikiLinks	Pima	Pima	primary	en	Pima
+map.wikiLinks	Pokanoket	Pokanoket	primary	en	Pokanoket
+map.wikiLinks	Poland	Poland	primary	zh	波蘭
+map.wikiLinks	Poland	Poland	fallback	en	Poland
+map.wikiLinks	Poland-Llituania	Poland-Llituania	primary	zh	波蘭立陶宛聯邦
+map.wikiLinks	Poland-Llituania	Poland-Llituania	fallback	en	Polish–Lithuanian Commonwealth
+map.wikiLinks	Polish–Lithuanian Commonwealth	Polish–Lithuanian Commonwealth	primary	zh	波蘭立陶宛聯邦
+map.wikiLinks	Polish–Lithuanian Commonwealth	Polish–Lithuanian Commonwealth	fallback	en	Polish–Lithuanian Commonwealth
+map.wikiLinks	Portugal	Portugal	primary	zh	葡萄牙
+map.wikiLinks	Portugal	Portugal	fallback	en	Portugal
+map.wikiLinks	Portuguese Brazil	Portuguese Brazil	primary	zh	葡屬巴西
+map.wikiLinks	Portuguese Brazil	Portuguese Brazil	fallback	en	Colonial Brazil
+map.wikiLinks	Portuguese Empire	Portuguese Empire	primary	zh	葡萄牙帝國
+map.wikiLinks	Portuguese Empire	Portuguese Empire	fallback	en	Portuguese Empire
+map.wikiLinks	Powhatan	Powhatan	primary	en	Powhatan
+map.wikiLinks	Principality of Galicia-Volhynia	Principality of Galicia-Volhynia	primary	en	Principality of Galicia-Volhynia
+map.wikiLinks	Principality of Kyiv	Principality of Kyiv	primary	en	Principality of Kyiv
+map.wikiLinks	Principality of Novgorod	Principality of Novgorod	primary	en	Principality of Novgorod
+map.wikiLinks	Principality of Polotsk	Principality of Polotsk	primary	en	Principality of Polotsk
+map.wikiLinks	Principality of Vladimir-Suzdal	Principality of Vladimir-Suzdal	primary	en	Principality of Vladimir-Suzdal
+map.wikiLinks	Principality of Wallachia	Principality of Wallachia	primary	en	Principality of Wallachia
+map.wikiLinks	Ptolemaic Egypt	Ptolemaic Egypt	primary	zh	托勒密王國
+map.wikiLinks	Ptolemaic Egypt	Ptolemaic Egypt	fallback	en	Ptolemaic Kingdom
+map.wikiLinks	Ptolemaic Kingdom	Ptolemaic Kingdom	primary	en	Ptolemaic Kingdom
+map.wikiLinks	Puerto Rico	Puerto Rico	primary	zh	波多黎各
+map.wikiLinks	Puerto Rico	Puerto Rico	fallback	en	Puerto Rico
+map.wikiLinks	Qajar Persia	Qajar Persia	primary	zh	卡扎爾王朝
+map.wikiLinks	Qajar Persia	Qajar Persia	fallback	en	Qajar Iran
+map.wikiLinks	Qatar	Qatar	primary	zh	卡達
+map.wikiLinks	Qatar	Qatar	fallback	en	Qatar
+map.wikiLinks	Qin	Qin	primary	zh	秦朝
+map.wikiLinks	Qin	Qin	fallback	en	Qin dynasty
+map.wikiLinks	Qing Empire	Qing Empire	primary	zh	清朝
+map.wikiLinks	Qing Empire	Qing Empire	fallback	en	Qing dynasty
+map.wikiLinks	Quapaw	Quapaw	primary	en	Quapaw
+map.wikiLinks	Quazaq Khanate	Quazaq Khanate	primary	en	Quazaq Khanate
+map.wikiLinks	Quebec	Quebec	primary	en	Quebec
+map.wikiLinks	Quechua	Quechua	primary	en	Quechua
+map.wikiLinks	Rapa Nui	Rapa Nui	primary	zh	拉帕努伊
+map.wikiLinks	Rapa Nui	Rapa Nui	fallback	en	Rapa Nui
+map.wikiLinks	Rashidun Caliphate	Rashidun Caliphate	primary	zh	正統哈里發時期
+map.wikiLinks	Rashidun Caliphate	Rashidun Caliphate	fallback	en	Rashidun Caliphate
+map.wikiLinks	Rattanakosin Kingdom	Rattanakosin Kingdom	primary	zh	拉達那哥欣王國
+map.wikiLinks	Rattanakosin Kingdom	Rattanakosin Kingdom	fallback	en	Rattanakosin Kingdom
+map.wikiLinks	Republic of Kraków	Republic of Kraków	primary	en	Republic of Kraków
+map.wikiLinks	Republic of the Seven Zenden	Republic of the Seven Zenden	primary	en	Republic of the Seven Zenden
+map.wikiLinks	Republic of Venice	Republic of Venice	primary	zh	威尼斯共和國
+map.wikiLinks	Republic of Venice	Republic of Venice	fallback	en	Republic of Venice
+map.wikiLinks	Rhodesia	Rhodesia	primary	en	Rhodesia
+map.wikiLinks	Roman Empire	Roman Empire	primary	zh	羅馬帝國
+map.wikiLinks	Roman Empire	Roman Empire	fallback	en	Roman Empire
+map.wikiLinks	Roman Republic	Roman Republic	primary	en	Roman Republic
+map.wikiLinks	Romania	Romania	primary	zh	羅馬尼亞
+map.wikiLinks	Romania	Romania	fallback	en	Romania
+map.wikiLinks	Russia	Russia	primary	zh	俄羅斯
+map.wikiLinks	Russia	Russia	fallback	en	Russia
+map.wikiLinks	Russian Empire	Russian Empire	primary	en	Russian Empire
+map.wikiLinks	Rwanda	Rwanda	primary	zh	盧安達
+map.wikiLinks	Rwanda	Rwanda	fallback	en	Rwanda
+map.wikiLinks	Ryukyu	Ryukyu	primary	zh	琉球國
+map.wikiLinks	Ryukyu	Ryukyu	fallback	en	Ryukyu Kingdom
+map.wikiLinks	Saar Protectorate	Saar Protectorate	primary	en	Saar Protectorate
+map.wikiLinks	Safavid Empire	Safavid Empire	primary	en	Safavid Empire
+map.wikiLinks	Safavid Persia	Safavid Persia	primary	zh	薩非王朝
+map.wikiLinks	Safavid Persia	Safavid Persia	fallback	en	Safavid Iran
+map.wikiLinks	Saint Barthelemy	Saint Barthelemy	primary	zh	聖巴泰勒米
+map.wikiLinks	Saint Barthelemy	Saint Barthelemy	fallback	en	Saint Barthelemy
+map.wikiLinks	Saint Kitts and Nevis	Saint Kitts and Nevis	primary	zh	聖克里斯多福及尼維斯
+map.wikiLinks	Saint Kitts and Nevis	Saint Kitts and Nevis	fallback	en	Saint Kitts and Nevis
+map.wikiLinks	Saint Lucia	Saint Lucia	primary	zh	聖露西亞
+map.wikiLinks	Saint Lucia	Saint Lucia	fallback	en	Saint Lucia
+map.wikiLinks	Saint Martin	Saint Martin	primary	zh	聖馬丁
+map.wikiLinks	Saint Martin	Saint Martin	fallback	en	Saint Martin
+map.wikiLinks	Saint Vincent and the Grenadines	Saint Vincent and the Grenadines	primary	zh	聖文森及格瑞那丁
+map.wikiLinks	Saint Vincent and the Grenadines	Saint Vincent and the Grenadines	fallback	en	Saint Vincent and the Grenadines
+map.wikiLinks	Saka Kingdom	Saka Kingdom	primary	en	Saka Kingdom
+map.wikiLinks	Samanid Emirate	Samanid Emirate	primary	zh	薩曼王朝
+map.wikiLinks	Samanid Emirate	Samanid Emirate	fallback	en	Samanid Empire
+map.wikiLinks	Samanid Empire	Samanid Empire	primary	en	Samanid Empire
+map.wikiLinks	Samoa	Samoa	primary	zh	薩摩亞
+map.wikiLinks	Samoa	Samoa	fallback	en	Samoa
+map.wikiLinks	Sardinia-Piedmont	Sardinia-Piedmont	primary	zh	薩丁尼亞王國
+map.wikiLinks	Sardinia-Piedmont	Sardinia-Piedmont	fallback	en	Kingdom of Sardinia
+map.wikiLinks	Sasanian Empire	Sasanian Empire	primary	zh	薩珊王朝
+map.wikiLinks	Sasanian Empire	Sasanian Empire	fallback	en	Sasanian Empire
+map.wikiLinks	Sassanid Empire	Sassanid Empire	primary	zh	薩珊王朝
+map.wikiLinks	Sassanid Empire	Sassanid Empire	fallback	en	Sasanian Empire
+map.wikiLinks	Saudi Arabia	Saudi Arabia	primary	zh	沙烏地阿拉伯
+map.wikiLinks	Saudi Arabia	Saudi Arabia	fallback	en	Saudi Arabia
+map.wikiLinks	Savoy	Savoy	primary	zh	薩伏依公國
+map.wikiLinks	Savoy	Savoy	fallback	en	Duchy of Savoy
+map.wikiLinks	Scythians	Scythians	primary	en	Scythians
+map.wikiLinks	Second Samori Empire	Second Samori Empire	primary	en	Second Samori Empire
+map.wikiLinks	Seleucid Empire	Seleucid Empire	primary	zh	塞琉古帝國
+map.wikiLinks	Seleucid Empire	Seleucid Empire	fallback	en	Seleucid Empire
+map.wikiLinks	Seleucid Kingdom	Seleucid Kingdom	primary	en	Seleucid Kingdom
+map.wikiLinks	Seljuk Caliphate	Seljuk Caliphate	primary	zh	塞爾柱帝國
+map.wikiLinks	Seljuk Caliphate	Seljuk Caliphate	fallback	en	Seljuk Empire
+map.wikiLinks	Seljuk Empire	Seljuk Empire	primary	zh	塞爾柱帝國
+map.wikiLinks	Seljuk Empire	Seljuk Empire	fallback	en	Seljuk Empire
+map.wikiLinks	Seminole	Seminole	primary	en	Seminole
+map.wikiLinks	Senegal	Senegal	primary	zh	塞內加爾
+map.wikiLinks	Senegal	Senegal	fallback	en	Senegal
+map.wikiLinks	Serbia	Serbia	primary	zh	塞爾維亞
+map.wikiLinks	Serbia	Serbia	fallback	en	Serbia
+map.wikiLinks	Shang	Shang	primary	zh	商朝
+map.wikiLinks	Shang	Shang	fallback	en	Shang dynasty
+map.wikiLinks	Sierra Leone	Sierra Leone	primary	zh	獅子山
+map.wikiLinks	Sierra Leone	Sierra Leone	fallback	en	Sierra Leone
+map.wikiLinks	Silla	Silla	primary	zh	新羅
+map.wikiLinks	Silla	Silla	fallback	en	Silla
+map.wikiLinks	Sintashta	Sintashta	primary	zh	辛塔什塔文化
+map.wikiLinks	Sintashta	Sintashta	fallback	en	Sintashta culture
+map.wikiLinks	Sioux	Sioux	primary	zh	蘇族
+map.wikiLinks	Sioux	Sioux	fallback	en	Sioux
+map.wikiLinks	Slavs	Slavs	primary	en	Slavs
+map.wikiLinks	Slovakia	Slovakia	primary	zh	斯洛伐克
+map.wikiLinks	Slovakia	Slovakia	fallback	en	Slovakia
+map.wikiLinks	Slovenia	Slovenia	primary	zh	斯洛維尼亞
+map.wikiLinks	Slovenia	Slovenia	fallback	en	Slovenia
+map.wikiLinks	Sokoto Caliphate	Sokoto Caliphate	primary	en	Sokoto Caliphate
+map.wikiLinks	Somalia	Somalia	primary	zh	索馬利亞
+map.wikiLinks	Somalia	Somalia	fallback	en	Somalia
+map.wikiLinks	Song	Song	primary	zh	宋朝
+map.wikiLinks	Song	Song	fallback	en	Song dynasty
+map.wikiLinks	Song Empire	Song Empire	primary	zh	宋朝
+map.wikiLinks	Song Empire	Song Empire	fallback	en	Song dynasty
+map.wikiLinks	Songhai	Songhai	primary	en	Songhai
+map.wikiLinks	Soomra Emirate	Soomra Emirate	primary	en	Soomra Emirate
+map.wikiLinks	Sotho	Sotho	primary	en	Sotho
+map.wikiLinks	South Africa	South Africa	primary	zh	南非
+map.wikiLinks	South Africa	South Africa	fallback	en	South Africa
+map.wikiLinks	Soviet Union	Soviet Union	primary	zh	蘇聯
+map.wikiLinks	Soviet Union	Soviet Union	fallback	en	Soviet Union
+map.wikiLinks	Spain	Spain	primary	zh	西班牙
+map.wikiLinks	Spain	Spain	fallback	en	Spain
+map.wikiLinks	Spanish Empire	Spanish Empire	primary	zh	西班牙帝國
+map.wikiLinks	Spanish Empire	Spanish Empire	fallback	en	Spanish Empire
+map.wikiLinks	Sri Lanka	Sri Lanka	primary	zh	斯里蘭卡
+map.wikiLinks	Sri Lanka	Sri Lanka	fallback	en	Sri Lanka
+map.wikiLinks	Srivijaya Empire	Srivijaya Empire	primary	zh	三佛齊
+map.wikiLinks	Srivijaya Empire	Srivijaya Empire	fallback	en	Srivijaya
+map.wikiLinks	Sudan	Sudan	primary	zh	蘇丹
+map.wikiLinks	Sudan	Sudan	fallback	en	Sudan
+map.wikiLinks	Sui Empire	Sui Empire	primary	en	Sui Empire
+map.wikiLinks	Sukhothai	Sukhothai	primary	zh	素可泰王國
+map.wikiLinks	Sukhothai	Sukhothai	fallback	en	Sukhothai Kingdom
+map.wikiLinks	Sultanate of Damagaram	Sultanate of Damagaram	primary	en	Sultanate of Damagaram
+map.wikiLinks	Sultanate of Delhi	Sultanate of Delhi	primary	en	Sultanate of Delhi
+map.wikiLinks	Sultanate of Utetera	Sultanate of Utetera	primary	en	Sultanate of Utetera
+map.wikiLinks	Suren Kingdom	Suren Kingdom	primary	en	Suren Kingdom
+map.wikiLinks	Suriname	Suriname	primary	zh	蘇利南
+map.wikiLinks	Suriname	Suriname	fallback	en	Suriname
+map.wikiLinks	Swaziland	Swaziland	primary	zh	史瓦帝尼
+map.wikiLinks	Swaziland	Swaziland	fallback	en	Swaziland
+map.wikiLinks	Sweden	Sweden	primary	zh	瑞典
+map.wikiLinks	Sweden	Sweden	fallback	en	Sweden
+map.wikiLinks	Switzerland	Switzerland	primary	zh	瑞士
+map.wikiLinks	Switzerland	Switzerland	fallback	en	Switzerland
+map.wikiLinks	Syria	Syria	primary	zh	敘利亞
+map.wikiLinks	Syria	Syria	fallback	en	Syria
+map.wikiLinks	Taino	Taino	primary	zh	泰諾人
+map.wikiLinks	Taino	Taino	fallback	en	Taíno
+map.wikiLinks	Taiwan	Taiwan	primary	zh	臺灣
+map.wikiLinks	Taiwan	Taiwan	fallback	en	Taiwan
+map.wikiLinks	Tajikistan	Tajikistan	primary	zh	塔吉克
+map.wikiLinks	Tajikistan	Tajikistan	fallback	en	Tajikistan
+map.wikiLinks	Tang	Tang	primary	zh	唐朝
+map.wikiLinks	Tang	Tang	fallback	en	Tang dynasty
+map.wikiLinks	Tang Empire	Tang Empire	primary	zh	唐朝
+map.wikiLinks	Tang Empire	Tang Empire	fallback	en	Tang dynasty
+map.wikiLinks	Tanzania, United Republic of	Tanzania, United Republic of	primary	zh	坦尚尼亞聯合共和國
+map.wikiLinks	Tanzania, United Republic of	Tanzania, United Republic of	fallback	en	Tanzania, United Republic of
+map.wikiLinks	Taíno	Taíno	primary	zh	泰諾人
+map.wikiLinks	Taíno	Taíno	fallback	en	Taíno
+map.wikiLinks	Teutonic Order	Teutonic Order	primary	zh	條頓騎士團國
+map.wikiLinks	Teutonic Order	Teutonic Order	fallback	en	State of the Teutonic Order
+map.wikiLinks	Thailand	Thailand	primary	zh	泰國
+map.wikiLinks	Thailand	Thailand	fallback	en	Thailand
+map.wikiLinks	Tiahuanaco Empire	Tiahuanaco Empire	primary	en	Tiahuanaco Empire
+map.wikiLinks	Tibet	Tibet	primary	en	Tibet
+map.wikiLinks	Tibetan Empire	Tibetan Empire	primary	zh	吐蕃
+map.wikiLinks	Tibetan Empire	Tibetan Empire	fallback	en	Tibetan Empire
+map.wikiLinks	Timurid Empire	Timurid Empire	primary	zh	帖木兒帝國
+map.wikiLinks	Timurid Empire	Timurid Empire	fallback	en	Timurid Empire
+map.wikiLinks	Tiwanaku	Tiwanaku	primary	zh	蒂亞瓦納科
+map.wikiLinks	Tiwanaku	Tiwanaku	fallback	en	Tiwanaku empire
+map.wikiLinks	Togo	Togo	primary	zh	多哥
+map.wikiLinks	Togo	Togo	fallback	en	Togo
+map.wikiLinks	Tokugawa Shogunate	Tokugawa Shogunate	primary	en	Tokugawa Shogunate
+map.wikiLinks	Toltec Empire	Toltec Empire	primary	en	Toltec Empire
+map.wikiLinks	Tonga	Tonga	primary	zh	東加
+map.wikiLinks	Tonga	Tonga	fallback	en	Tonga
+map.wikiLinks	Trinidad	Trinidad	primary	zh	千里達
+map.wikiLinks	Trinidad	Trinidad	fallback	en	Trinidad
+map.wikiLinks	Tufan Empire	Tufan Empire	primary	en	Tufan Empire
+map.wikiLinks	Tukular Caliphate	Tukular Caliphate	primary	en	Tukular Caliphate
+map.wikiLinks	Tunisia	Tunisia	primary	zh	突尼西亞
+map.wikiLinks	Tunisia	Tunisia	fallback	en	Tunisia
+map.wikiLinks	Turkey	Turkey	primary	zh	土耳其
+map.wikiLinks	Turkey	Turkey	fallback	en	Turkey
+map.wikiLinks	Turkish Cypriot-administered area	Turkish Cypriot-administered area	primary	zh	土耳其裔賽普勒斯管理區
+map.wikiLinks	Turkish Cypriot-administered area	Turkish Cypriot-administered area	fallback	en	Turkish Cypriot-administered area
+map.wikiLinks	Turkmenistan	Turkmenistan	primary	zh	土庫曼
+map.wikiLinks	Turkmenistan	Turkmenistan	fallback	en	Turkmenistan
+map.wikiLinks	Turks and Caicos Islands	Turks and Caicos Islands	primary	zh	土克斯與開科斯群島
+map.wikiLinks	Turks and Caicos Islands	Turks and Caicos Islands	fallback	en	Turks and Caicos Islands
+map.wikiLinks	Tuʻi Tonga Empire	Tuʻi Tonga Empire	primary	en	Tuʻi Tonga Empire
+map.wikiLinks	Uganda	Uganda	primary	zh	烏干達
+map.wikiLinks	Uganda	Uganda	fallback	en	Uganda
+map.wikiLinks	Ukraine	Ukraine	primary	zh	烏克蘭
+map.wikiLinks	Ukraine	Ukraine	fallback	en	Ukraine
+map.wikiLinks	Umayyad Caliphate	Umayyad Caliphate	primary	zh	倭馬亞王朝
+map.wikiLinks	Umayyad Caliphate	Umayyad Caliphate	fallback	en	Umayyad Caliphate
+map.wikiLinks	United Arab Emirates	United Arab Emirates	primary	zh	阿拉伯聯合大公國
+map.wikiLinks	United Arab Emirates	United Arab Emirates	fallback	en	United Arab Emirates
+map.wikiLinks	United Kingdom	United Kingdom	primary	zh	英國
+map.wikiLinks	United Kingdom	United Kingdom	fallback	en	United Kingdom
+map.wikiLinks	United Kingdom of Great Britain and Ireland	United Kingdom of Great Britain and Ireland	primary	en	United Kingdom of Great Britain and Ireland
+map.wikiLinks	United States	United States	primary	zh	美國
+map.wikiLinks	United States	United States	fallback	en	United States
+map.wikiLinks	United States Virgin Islands	United States Virgin Islands	primary	zh	美屬維京群島
+map.wikiLinks	United States Virgin Islands	United States Virgin Islands	fallback	en	United States Virgin Islands
+map.wikiLinks	Uruguay	Uruguay	primary	zh	烏拉圭
+map.wikiLinks	Uruguay	Uruguay	fallback	en	Uruguay
+map.wikiLinks	USSR	USSR	primary	zh	蘇聯
+map.wikiLinks	USSR	USSR	fallback	en	Soviet Union
+map.wikiLinks	Ute	Ute	primary	en	Ute
+map.wikiLinks	Uzbekistan	Uzbekistan	primary	zh	烏茲別克
+map.wikiLinks	Uzbekistan	Uzbekistan	fallback	en	Uzbekistan
+map.wikiLinks	Vandals	Vandals	primary	en	Vandals
+map.wikiLinks	Venezuela	Venezuela	primary	zh	委內瑞拉
+map.wikiLinks	Venezuela	Venezuela	fallback	en	Venezuela
+map.wikiLinks	Venice	Venice	primary	zh	威尼斯共和國
+map.wikiLinks	Venice	Venice	fallback	en	Republic of Venice
+map.wikiLinks	Veracruz civilization	Veracruz civilization	primary	en	Veracruz civilization
+map.wikiLinks	Vietnam	Vietnam	primary	zh	越南
+map.wikiLinks	Vietnam	Vietnam	fallback	en	Vietnam
+map.wikiLinks	Visigothic Kingdom	Visigothic Kingdom	primary	en	Visigothic Kingdom
+map.wikiLinks	Wabanaki (Dawnland Confederacy)	Wabanaki (Dawnland Confederacy)	primary	en	Wabanaki (Dawnland Confederacy)
+map.wikiLinks	Wadai Empire	Wadai Empire	primary	en	Wadai Empire
+map.wikiLinks	Wallis and Futuna Islands	Wallis and Futuna Islands	primary	zh	瓦利斯和富圖納
+map.wikiLinks	Wallis and Futuna Islands	Wallis and Futuna Islands	fallback	en	Wallis and Futuna Islands
+map.wikiLinks	Wari	Wari	primary	zh	瓦里文化
+map.wikiLinks	Wari	Wari	fallback	en	Wari culture
+map.wikiLinks	Wassoulou Empire	Wassoulou Empire	primary	en	Wassoulou Empire
+map.wikiLinks	Wattasid Caliphate	Wattasid Caliphate	primary	en	Wattasid Caliphate
+map.wikiLinks	West Francia	West Francia	primary	zh	西法蘭克王國
+map.wikiLinks	West Francia	West Francia	fallback	en	West Francia
+map.wikiLinks	West Germany	West Germany	primary	zh	西德
+map.wikiLinks	West Germany	West Germany	fallback	en	West Germany
+map.wikiLinks	Western Roman Empire	Western Roman Empire	primary	en	Western Roman Empire
+map.wikiLinks	Western Sahara	Western Sahara	primary	zh	西撒哈拉
+map.wikiLinks	Western Sahara	Western Sahara	fallback	en	Western Sahara
+map.wikiLinks	Western Xia	Western Xia	primary	zh	西夏
+map.wikiLinks	Western Xia	Western Xia	fallback	en	Western Xia
+map.wikiLinks	White Horde	White Horde	primary	en	White Horde
+map.wikiLinks	Xhosa	Xhosa	primary	en	Xhosa
+map.wikiLinks	Xiongnu	Xiongnu	primary	en	Xiongnu
+map.wikiLinks	Yakima	Yakima	primary	en	Yakima
+map.wikiLinks	Yamnaya	Yamnaya	primary	zh	顏那亞文化
+map.wikiLinks	Yamnaya	Yamnaya	fallback	en	Yamnaya culture
+map.wikiLinks	Yayoi	Yayoi	primary	en	Yayoi
+map.wikiLinks	Yemen	Yemen	primary	zh	葉門
+map.wikiLinks	Yemen	Yemen	fallback	en	Yemen
+map.wikiLinks	Yuan	Yuan	primary	zh	元朝
+map.wikiLinks	Yuan	Yuan	fallback	en	Yuan dynasty
+map.wikiLinks	Yuan Empire	Yuan Empire	primary	zh	元朝
+map.wikiLinks	Yuan Empire	Yuan Empire	fallback	en	Yuan dynasty
+map.wikiLinks	Yuezhi	Yuezhi	primary	en	Yuezhi
+map.wikiLinks	Yugoslavia	Yugoslavia	primary	zh	南斯拉夫
+map.wikiLinks	Yugoslavia	Yugoslavia	fallback	en	Yugoslavia
+map.wikiLinks	Zaire	Zaire	primary	zh	薩伊
+map.wikiLinks	Zaire	Zaire	fallback	en	Zaire
+map.wikiLinks	Zambia	Zambia	primary	zh	尚比亞
+map.wikiLinks	Zambia	Zambia	fallback	en	Zambia
+map.wikiLinks	Zanzibar	Zanzibar	primary	en	Zanzibar
+map.wikiLinks	Zapotec	Zapotec	primary	en	Zapotec
+map.wikiLinks	Zapotec Empire	Zapotec Empire	primary	en	Zapotec Empire
+map.wikiLinks	Zayyanid Caliphate	Zayyanid Caliphate	primary	en	Zayyanid Caliphate
+map.wikiLinks	Zhangzhung Kingdom	Zhangzhung Kingdom	primary	en	Zhangzhung Kingdom
+map.wikiLinks	Zhou	Zhou	primary	zh	周朝
+map.wikiLinks	Zhou	Zhou	fallback	en	Zhou dynasty
+map.wikiLinks	Zimbabwe	Zimbabwe	primary	zh	辛巴威
+map.wikiLinks	Zimbabwe	Zimbabwe	fallback	en	Zimbabwe
+map.wikiLinks	Zulu	Zulu	primary	en	Zulu
+map.wikiLinks	Zuni	Zuni	primary	en	Zuni
+map.wikiLinks	三佛齊帝國	三佛齊帝國	primary	zh	三佛齊
+map.wikiLinks	三佛齊帝國	三佛齊帝國	fallback	en	Srivijaya
+map.wikiLinks	亞述	亞述	primary	zh	亞述
+map.wikiLinks	亞述	亞述	fallback	en	Assyria
+map.wikiLinks	交趾支那	交趾支那	primary	zh	交趾支那
+map.wikiLinks	伊兒汗國	伊兒汗國	primary	zh	伊兒汗國
+map.wikiLinks	伊兒汗國	伊兒汗國	fallback	en	Ilkhanate
+map.wikiLinks	伊德里斯王朝	伊德里斯王朝	primary	zh	伊德里斯王朝
+map.wikiLinks	伊德里斯王朝	伊德里斯王朝	fallback	en	Idrisid dynasty
+map.wikiLinks	伊戈斯拉維	伊戈斯拉維	primary	zh	南斯拉夫
+map.wikiLinks	伊戈斯拉維	伊戈斯拉維	fallback	en	Yugoslavia
+map.wikiLinks	伽色尼埃米爾國	伽色尼埃米爾國	primary	zh	伽色尼王朝
+map.wikiLinks	伽色尼埃米爾國	伽色尼埃米爾國	fallback	en	Ghaznavids
+map.wikiLinks	但澤自由市	但澤自由市	primary	zh	但澤自由市
+map.wikiLinks	但澤自由市	但澤自由市	fallback	en	Free City of Danzig
+map.wikiLinks	倭馬亞哈里發	倭馬亞哈里發	primary	zh	倭馬亞王朝
+map.wikiLinks	僧伽羅／錫蘭	僧伽羅／錫蘭	primary	zh	僧伽羅人
+map.wikiLinks	元	元	primary	zh	元朝
+map.wikiLinks	克爾瑪	克爾瑪	primary	zh	克爾瑪文化
+map.wikiLinks	克爾瑪	克爾瑪	fallback	en	Kerma culture
+map.wikiLinks	党項／西夏	党項／西夏	primary	zh	西夏
+map.wikiLinks	兩西西里王國	兩西西里王國	primary	zh	兩西西里王國
+map.wikiLinks	兩西西里王國	兩西西里王國	fallback	en	Kingdom of the Two Sicilies
+map.wikiLinks	切羅基人	切羅基人	primary	zh	切羅基人
+map.wikiLinks	切羅基人	切羅基人	fallback	en	Cherokee
+map.wikiLinks	利沃尼亞騎士團	利沃尼亞騎士團	primary	zh	利沃尼亞騎士團
+map.wikiLinks	利沃尼亞騎士團	利沃尼亞騎士團	fallback	en	Livonian Order
+map.wikiLinks	加洛林帝國	加洛林帝國	primary	zh	加洛林帝國
+map.wikiLinks	加洛林帝國	加洛林帝國	fallback	en	Carolingian Empire
+map.wikiLinks	努比亞	努比亞	primary	zh	努比亞
+map.wikiLinks	努比亞	努比亞	fallback	en	Nubia
+map.wikiLinks	勃艮第	勃艮第	primary	zh	勃艮第公國
+map.wikiLinks	勃艮第	勃艮第	fallback	en	Duchy of Burgundy
+map.wikiLinks	匈奴	匈奴	primary	zh	匈奴
+map.wikiLinks	北奇科文明	北奇科文明	primary	zh	北奇科文明
+map.wikiLinks	北奇科文明	北奇科文明	fallback	en	Norte Chico civilization
+map.wikiLinks	卓克陶／切羅基	卓克陶／切羅基	primary	zh	切羅基人
+map.wikiLinks	卓克陶／切羅基	卓克陶／切羅基	fallback	en	Cherokee
+map.wikiLinks	南詔	南詔	primary	zh	南詔
+map.wikiLinks	南詔	南詔	fallback	en	Nanzhao
+map.wikiLinks	占婆	占婆	primary	zh	占婆
+map.wikiLinks	印加	印加	primary	zh	印加帝國
+map.wikiLinks	印加帝國	印加帝國	primary	zh	印加帝國
+map.wikiLinks	印加帝國	印加帝國	fallback	en	Inca Empire
+map.wikiLinks	印度河流域文明	印度河流域文明	primary	zh	印度河流域文明
+map.wikiLinks	印度河流域文明	印度河流域文明	fallback	en	Indus Valley Civilisation
+map.wikiLinks	古朝鮮	古朝鮮	primary	zh	古朝鮮
+map.wikiLinks	古朝鮮	古朝鮮	fallback	en	Gojoseon
+map.wikiLinks	吐蕃	吐蕃	primary	zh	吐蕃
+map.wikiLinks	吐蕃帝國	吐蕃帝國	primary	zh	吐蕃
+map.wikiLinks	吐蕃帝國	吐蕃帝國	fallback	en	Tibetan Empire
+map.wikiLinks	周	周	primary	zh	周朝
+map.wikiLinks	唐	唐	primary	zh	唐朝
+map.wikiLinks	唐帝國	唐帝國	primary	zh	唐朝
+map.wikiLinks	商	商	primary	zh	商朝
+map.wikiLinks	回鶻汗國	回鶻汗國	primary	zh	回鶻
+map.wikiLinks	埃蘭	埃蘭	primary	zh	埃蘭
+map.wikiLinks	埃蘭	埃蘭	fallback	en	Elam
+map.wikiLinks	基輔羅斯	基輔羅斯	primary	zh	基輔羅斯
+map.wikiLinks	基輔羅斯	基輔羅斯	fallback	en	Kievan Rus'
+map.wikiLinks	塞爾柱哈里發國	塞爾柱哈里發國	primary	zh	塞爾柱帝國
+map.wikiLinks	塞爾柱哈里發國	塞爾柱哈里發國	fallback	en	Seljuk Empire
+map.wikiLinks	塞爾柱帝國	塞爾柱帝國	primary	zh	塞爾柱帝國
+map.wikiLinks	塞琉古帝國	塞琉古帝國	primary	zh	塞琉古帝國
+map.wikiLinks	塞琉古帝國	塞琉古帝國	fallback	en	Seleucid Empire
+map.wikiLinks	大和	大和	primary	zh	大和時代
+map.wikiLinks	大城王國	大城王國	primary	zh	阿瑜陀耶王國
+map.wikiLinks	大城王國	大城王國	fallback	en	Ayutthaya Kingdom
+map.wikiLinks	大越	大越	primary	zh	大越
+map.wikiLinks	大越	大越	fallback	en	Đại Việt
+map.wikiLinks	奧爾梅克	奧爾梅克	primary	zh	奧爾梅克文明
+map.wikiLinks	威尼斯	威尼斯	primary	zh	威尼斯共和國
+map.wikiLinks	威尼斯	威尼斯	fallback	en	Republic of Venice
+map.wikiLinks	孔雀王朝	孔雀王朝	primary	zh	孔雀王朝
+map.wikiLinks	安南	安南	primary	zh	安南
+map.wikiLinks	安德羅諾沃文化	安德羅諾沃文化	primary	zh	安德羅諾沃文化
+map.wikiLinks	安德羅諾沃文化	安德羅諾沃文化	fallback	en	Andronovo culture
+map.wikiLinks	宋	宋	primary	zh	宋朝
+map.wikiLinks	察合台汗國	察合台汗國	primary	zh	察合台汗國
+map.wikiLinks	察合台汗國	察合台汗國	fallback	en	Chagatai Khanate
+map.wikiLinks	巴比倫	巴比倫	primary	zh	巴比倫尼亞
+map.wikiLinks	巴比倫	巴比倫	fallback	en	Babylonia
+map.wikiLinks	布列塔尼	布列塔尼	primary	zh	布列塔尼公國
+map.wikiLinks	布列塔尼	布列塔尼	fallback	en	Duchy of Brittany
+map.wikiLinks	帕提亞	帕提亞	primary	zh	安息
+map.wikiLinks	帕提亞帝國	帕提亞帝國	primary	zh	安息
+map.wikiLinks	帖木兒帝國	帖木兒帝國	primary	zh	帖木兒帝國
+map.wikiLinks	帖木兒帝國	帖木兒帝國	fallback	en	Timurid Empire
+map.wikiLinks	德屬西南非	德屬西南非	primary	zh	德屬西南非
+map.wikiLinks	德屬西南非	德屬西南非	fallback	en	German South West Africa
+map.wikiLinks	德里蘇丹國	德里蘇丹國	primary	zh	德里蘇丹國
+map.wikiLinks	德里蘇丹國	德里蘇丹國	fallback	en	Delhi Sultanate
+map.wikiLinks	托勒密埃及	托勒密埃及	primary	zh	托勒密王國
+map.wikiLinks	托勒密埃及	托勒密埃及	fallback	en	Ptolemaic Kingdom
+map.wikiLinks	扶南	扶南	primary	zh	扶南
+map.wikiLinks	拉達那哥欣王國	拉達那哥欣王國	primary	zh	拉達那哥欣王國
+map.wikiLinks	拉達那哥欣王國	拉達那哥欣王國	fallback	en	Rattanakosin Kingdom
+map.wikiLinks	拜占庭帝國	拜占庭帝國	primary	zh	拜占庭帝國
+map.wikiLinks	捷克斯洛伐克	捷克斯洛伐克	primary	zh	捷克斯洛伐克
+map.wikiLinks	捷克斯洛伐克	捷克斯洛伐克	fallback	en	Czechoslovakia
+map.wikiLinks	教宗國	教宗國	primary	zh	教宗國
+map.wikiLinks	新亞述帝國	新亞述帝國	primary	zh	新亞述帝國
+map.wikiLinks	新亞述帝國	新亞述帝國	fallback	en	Neo-Assyrian Empire
+map.wikiLinks	新法蘭西	新法蘭西	primary	zh	新法蘭西
+map.wikiLinks	新法蘭西	新法蘭西	fallback	en	New France
+map.wikiLinks	新羅	新羅	primary	zh	新羅
+map.wikiLinks	明	明	primary	zh	明朝
+map.wikiLinks	明帝國	明帝國	primary	zh	明朝
+map.wikiLinks	晉	晉	primary	zh	晉朝
+map.wikiLinks	朝鮮	朝鮮	primary	zh	朝鮮王朝
+map.wikiLinks	朱羅	朱羅	primary	zh	朱羅王朝
+map.wikiLinks	東德	東德	primary	zh	德意志民主共和國
+map.wikiLinks	東德	東德	fallback	en	East Germany
+map.wikiLinks	東法蘭克	東法蘭克	primary	zh	東法蘭克王國
+map.wikiLinks	東法蘭克	東法蘭克	fallback	en	East Francia
+map.wikiLinks	東羅馬帝國	東羅馬帝國	primary	zh	拜占庭帝國
+map.wikiLinks	東羅馬帝國	東羅馬帝國	fallback	en	Byzantine Empire
+map.wikiLinks	桑海帝國	桑海帝國	primary	zh	桑海帝國
+map.wikiLinks	條頓騎士團	條頓騎士團	primary	zh	條頓騎士團國
+map.wikiLinks	條頓騎士團	條頓騎士團	fallback	en	State of the Teutonic Order
+map.wikiLinks	正統哈里發	正統哈里發	primary	zh	正統哈里發時期
+map.wikiLinks	正統哈里發	正統哈里發	fallback	en	Rashidun Caliphate
+map.wikiLinks	比屬剛果	比屬剛果	primary	zh	比屬剛果
+map.wikiLinks	比屬剛果	比屬剛果	fallback	en	Belgian Congo
+map.wikiLinks	法屬印度支那	法屬印度支那	primary	zh	法屬印度支那
+map.wikiLinks	法屬印度支那	法屬印度支那	fallback	en	French Indochina
+map.wikiLinks	法蒂瑪哈里發	法蒂瑪哈里發	primary	zh	法蒂瑪王朝
+map.wikiLinks	法蘭克王國	法蘭克王國	primary	zh	法蘭克王國
+map.wikiLinks	波蘭立陶宛	波蘭立陶宛	primary	zh	波蘭立陶宛聯邦
+map.wikiLinks	波蘭立陶宛	波蘭立陶宛	fallback	en	Polish–Lithuanian Commonwealth
+map.wikiLinks	波蘭立陶宛聯邦	波蘭立陶宛聯邦	primary	zh	波蘭立陶宛聯邦
+map.wikiLinks	波蘭立陶宛聯邦	波蘭立陶宛聯邦	fallback	en	Polish–Lithuanian Commonwealth
+map.wikiLinks	泰諾人	泰諾人	primary	zh	泰諾人
+map.wikiLinks	泰諾人	泰諾人	fallback	en	Taíno
+map.wikiLinks	清帝國	清帝國	primary	zh	清朝
+map.wikiLinks	渤海	渤海	primary	zh	渤海國
+map.wikiLinks	渤海	渤海	fallback	en	Balhae
+map.wikiLinks	渤海國	渤海國	primary	zh	渤海國
+map.wikiLinks	渤海國	渤海國	fallback	en	Balhae
+map.wikiLinks	滿者伯夷	滿者伯夷	primary	zh	滿者伯夷
+map.wikiLinks	滿者伯夷	滿者伯夷	fallback	en	Majapahit
+map.wikiLinks	漢	漢	primary	zh	漢朝
+map.wikiLinks	漢帝國	漢帝國	primary	zh	漢朝
+map.wikiLinks	熱那亞	熱那亞	primary	zh	熱那亞共和國
+map.wikiLinks	熱那亞	熱那亞	fallback	en	Republic of Genoa
+map.wikiLinks	琉球	琉球	primary	zh	琉球國
+map.wikiLinks	琉球	琉球	fallback	en	Ryukyu Kingdom
+map.wikiLinks	瑪雅人	瑪雅人	primary	zh	瑪雅人
+map.wikiLinks	瑪雅人	瑪雅人	fallback	en	Maya peoples
+map.wikiLinks	瑪雅諸邦	瑪雅諸邦	primary	zh	瑪雅文明
+map.wikiLinks	瑪雅諸邦	瑪雅諸邦	fallback	en	Maya civilization
+map.wikiLinks	瓦里	瓦里	primary	zh	瓦里文化
+map.wikiLinks	瓦里	瓦里	fallback	en	Wari culture
+map.wikiLinks	白益王朝埃米爾國	白益王朝埃米爾國	primary	zh	白益王朝
+map.wikiLinks	白益王朝埃米爾國	白益王朝埃米爾國	fallback	en	Buyid dynasty
+map.wikiLinks	百濟	百濟	primary	zh	百濟
+map.wikiLinks	百濟	百濟	fallback	en	Baekje
+map.wikiLinks	盧薩蒂亞文化	盧薩蒂亞文化	primary	zh	盧薩蒂亞文化
+map.wikiLinks	盧薩蒂亞文化	盧薩蒂亞文化	fallback	en	Lusatian culture
+map.wikiLinks	真臘	真臘	primary	zh	真臘
+map.wikiLinks	神聖羅馬帝國	神聖羅馬帝國	primary	zh	神聖羅馬帝國
+map.wikiLinks	科曼奇	科曼奇	primary	zh	科曼奇人
+map.wikiLinks	科曼奇	科曼奇	fallback	en	Comanche
+map.wikiLinks	秦	秦	primary	zh	秦朝
+map.wikiLinks	穆伊斯卡	穆伊斯卡	primary	zh	穆伊斯卡人
+map.wikiLinks	穆伊斯卡	穆伊斯卡	fallback	en	Muisca
+map.wikiLinks	穆拉比特王朝	穆拉比特王朝	primary	zh	穆拉比特王朝
+map.wikiLinks	穆拉比特王朝	穆拉比特王朝	fallback	en	Almoravid dynasty
+map.wikiLinks	穆瓦希德	穆瓦希德	primary	zh	穆瓦希德王朝
+map.wikiLinks	穆瓦希德	穆瓦希德	fallback	en	Almohad Caliphate
+map.wikiLinks	突厥汗國	突厥汗國	primary	zh	突厥
+map.wikiLinks	笈多王朝	笈多王朝	primary	zh	笈多王朝
+map.wikiLinks	米坦尼	米坦尼	primary	zh	米坦尼
+map.wikiLinks	米坦尼	米坦尼	fallback	en	Mitanni
+map.wikiLinks	米諾斯文明	米諾斯文明	primary	zh	米諾斯文明
+map.wikiLinks	米諾斯文明	米諾斯文明	fallback	en	Minoan civilization
+map.wikiLinks	納瓦荷	納瓦荷	primary	zh	納瓦荷人
+map.wikiLinks	納瓦荷	納瓦荷	fallback	en	Navajo
+map.wikiLinks	納瓦霍人	納瓦霍人	primary	zh	納瓦荷人
+map.wikiLinks	納瓦霍人	納瓦霍人	fallback	en	Navajo
+map.wikiLinks	素可泰	素可泰	primary	zh	素可泰王國
+map.wikiLinks	素可泰	素可泰	fallback	en	Sukhothai Kingdom
+map.wikiLinks	羅馬帝國	羅馬帝國	primary	zh	羅馬帝國
+map.wikiLinks	義屬索馬利蘭	義屬索馬利蘭	primary	zh	義屬索馬利蘭
+map.wikiLinks	義屬索馬利蘭	義屬索馬利蘭	fallback	en	Italian Somaliland
+map.wikiLinks	艾馬拉人	艾馬拉人	primary	zh	艾馬拉人
+map.wikiLinks	艾馬拉人	艾馬拉人	fallback	en	Aymara people
+map.wikiLinks	花剌子模	花剌子模	primary	zh	花剌子模王朝
+map.wikiLinks	花剌子模	花剌子模	fallback	en	Khwarazmian Empire
+map.wikiLinks	花剌子模沙朝	花剌子模沙朝	primary	zh	花剌子模王朝
+map.wikiLinks	花剌子模沙朝	花剌子模沙朝	fallback	en	Khwarazmian Empire
+map.wikiLinks	英國東印度公司	英國東印度公司	primary	zh	英國東印度公司
+map.wikiLinks	英國東印度公司	英國東印度公司	fallback	en	East India Company
+map.wikiLinks	英國託管巴勒斯坦	英國託管巴勒斯坦	primary	zh	英國託管巴勒斯坦
+map.wikiLinks	英國託管巴勒斯坦	英國託管巴勒斯坦	fallback	en	Mandatory Palestine
+map.wikiLinks	英國託管美索不達米亞	英國託管美索不達米亞	primary	zh	英屬美索不達米亞託管地
+map.wikiLinks	英國託管美索不達米亞	英國託管美索不達米亞	fallback	en	Mandatory Iraq
+map.wikiLinks	英屬印度	英屬印度	primary	zh	英屬印度
+map.wikiLinks	英屬印度	英屬印度	fallback	en	British Raj
+map.wikiLinks	荷屬巴西	荷屬巴西	primary	zh	荷屬巴西
+map.wikiLinks	荷屬巴西	荷屬巴西	fallback	en	Dutch Brazil
+map.wikiLinks	荷屬福爾摩沙	荷屬福爾摩沙	primary	zh	荷屬福爾摩沙
+map.wikiLinks	荷屬福爾摩沙	荷屬福爾摩沙	fallback	en	Dutch Formosa
+map.wikiLinks	荷蘭共和國	荷蘭共和國	primary	zh	荷蘭共和國
+map.wikiLinks	荷蘭共和國	荷蘭共和國	fallback	en	Dutch Republic
+map.wikiLinks	莫戈隆文化	莫戈隆文化	primary	zh	莫戈隆文化
+map.wikiLinks	莫戈隆文化	莫戈隆文化	fallback	en	Mogollon culture
+map.wikiLinks	莫斯科大公國	莫斯科大公國	primary	zh	莫斯科大公國
+map.wikiLinks	莫斯科大公國	莫斯科大公國	fallback	en	Grand Duchy of Moscow
+map.wikiLinks	葡屬巴西	葡屬巴西	primary	zh	葡屬巴西
+map.wikiLinks	葡屬巴西	葡屬巴西	fallback	en	Colonial Brazil
+map.wikiLinks	蒂瓦納庫	蒂瓦納庫	primary	zh	蒂亞瓦納科
+map.wikiLinks	蒂瓦納庫	蒂瓦納庫	fallback	en	Tiwanaku empire
+map.wikiLinks	蒙兀兒帝國	蒙兀兒帝國	primary	zh	蒙兀兒帝國
+map.wikiLinks	蒙古帝國	蒙古帝國	primary	zh	蒙古帝國
+map.wikiLinks	蒲甘	蒲甘	primary	zh	蒲甘王國
+map.wikiLinks	蒲甘	蒲甘	fallback	en	Pagan Kingdom
+map.wikiLinks	薩丁尼亞-皮埃蒙特	薩丁尼亞-皮埃蒙特	primary	zh	薩丁尼亞王國
+map.wikiLinks	薩丁尼亞-皮埃蒙特	薩丁尼亞-皮埃蒙特	fallback	en	Kingdom of Sardinia
+map.wikiLinks	薩伏依	薩伏依	primary	zh	薩伏依公國
+map.wikiLinks	薩伏依	薩伏依	fallback	en	Duchy of Savoy
+map.wikiLinks	薩珊波斯	薩珊波斯	primary	zh	薩珊王朝
+map.wikiLinks	蘇族	蘇族	primary	zh	蘇族
+map.wikiLinks	蘇族	蘇族	fallback	en	Sioux
+map.wikiLinks	蘇聯	蘇聯	primary	zh	蘇聯
+map.wikiLinks	蘇聯	蘇聯	fallback	en	Soviet Union
+map.wikiLinks	西夏	西夏	primary	zh	西夏
+map.wikiLinks	西德	西德	primary	zh	西德
+map.wikiLinks	西德	西德	fallback	en	West Germany
+map.wikiLinks	西法蘭克	西法蘭克	primary	zh	西法蘭克王國
+map.wikiLinks	西法蘭克	西法蘭克	fallback	en	West Francia
+map.wikiLinks	諾夫哥羅德	諾夫哥羅德	primary	zh	諾夫哥羅德共和國
+map.wikiLinks	諾夫哥羅德	諾夫哥羅德	fallback	en	Novgorod Republic
+map.wikiLinks	諾曼第	諾曼第	primary	zh	諾曼第公國
+map.wikiLinks	諾曼第	諾曼第	fallback	en	Duchy of Normandy
+map.wikiLinks	貴霜帝國	貴霜帝國	primary	zh	貴霜帝國
+map.wikiLinks	赫梯	赫梯	primary	zh	赫梯
+map.wikiLinks	赫梯	赫梯	fallback	en	Hittites
+map.wikiLinks	赫梯帝國	赫梯帝國	primary	zh	赫梯帝國
+map.wikiLinks	赫梯帝國	赫梯帝國	fallback	en	Hittite Empire
+map.wikiLinks	軍閥割據	軍閥割據	primary	zh	軍閥時期
+map.wikiLinks	辛塔什塔文化	辛塔什塔文化	primary	zh	辛塔什塔文化
+map.wikiLinks	辛塔什塔文化	辛塔什塔文化	fallback	en	Sintashta culture
+map.wikiLinks	迦太基	迦太基	primary	zh	迦太基
+map.wikiLinks	迦太基	迦太基	fallback	en	Carthage
+map.wikiLinks	遼	遼	primary	zh	遼朝
+map.wikiLinks	鄂圖曼帝國	鄂圖曼帝國	primary	zh	鄂圖曼帝國
+map.wikiLinks	金	金	primary	zh	金朝
+map.wikiLinks	金帳汗國	金帳汗國	primary	zh	金帳汗國
+map.wikiLinks	金／晉	金／晉	primary	zh	金朝
+map.wikiLinks	金／晉	金／晉	fallback	en	Jin dynasty (1115–1234)
+map.wikiLinks	錫蘭	錫蘭	primary	zh	錫蘭
+map.wikiLinks	阿克蘇姆	阿克蘇姆	primary	zh	阿克蘇姆王國
+map.wikiLinks	阿凡納謝沃文化	阿凡納謝沃文化	primary	zh	阿凡納謝沃文化
+map.wikiLinks	阿凡納謝沃文化	阿凡納謝沃文化	fallback	en	Afanasievo culture
+map.wikiLinks	阿契美尼德波斯	阿契美尼德波斯	primary	zh	阿契美尼德王朝
+map.wikiLinks	阿帕契	阿帕契	primary	zh	阿帕契族
+map.wikiLinks	阿帕契	阿帕契	fallback	en	Apache
+map.wikiLinks	阿德納文化	阿德納文化	primary	zh	阿德納文化
+map.wikiLinks	阿德納文化	阿德納文化	fallback	en	Adena culture
+map.wikiLinks	阿拔斯哈里發	阿拔斯哈里發	primary	zh	阿拔斯王朝
+map.wikiLinks	阿格赫拉比德埃米爾國	阿格赫拉比德埃米爾國	primary	zh	阿格拉布王朝
+map.wikiLinks	阿格赫拉比德埃米爾國	阿格赫拉比德埃米爾國	fallback	en	Aghlabids
+map.wikiLinks	阿納薩齊	阿納薩齊	primary	zh	阿那薩吉
+map.wikiLinks	阿納薩齊	阿納薩齊	fallback	en	Ancestral Puebloans
+map.wikiLinks	阿茲特克	阿茲特克	primary	zh	阿茲特克
+map.wikiLinks	阿茲特克帝國	阿茲特克帝國	primary	zh	阿茲特克帝國
+map.wikiLinks	阿茲特克帝國	阿茲特克帝國	fallback	en	Aztec Empire
+map.wikiLinks	隋	隋	primary	zh	隋朝
+map.wikiLinks	霍普韋爾文化	霍普韋爾文化	primary	zh	霍普韋爾文化
+map.wikiLinks	霍普韋爾文化	霍普韋爾文化	fallback	en	Hopewell tradition
+map.wikiLinks	霍霍卡姆人	霍霍卡姆人	primary	zh	霍霍坎文化
+map.wikiLinks	霍霍卡姆人	霍霍卡姆人	fallback	en	Hohokam
+map.wikiLinks	馬利帝國	馬利帝國	primary	zh	馬利帝國
+map.wikiLinks	馬普切	馬普切	primary	zh	馬普切人
+map.wikiLinks	馬普切	馬普切	fallback	en	Mapuche
+map.wikiLinks	馬穆魯克蘇丹國	馬穆魯克蘇丹國	primary	zh	馬木留克蘇丹國
+map.wikiLinks	馬穆魯克蘇丹國	馬穆魯克蘇丹國	fallback	en	Mamluk Sultanate
+map.wikiLinks	馬雅	馬雅	primary	zh	馬雅文明
+map.wikiLinks	高句麗	高句麗	primary	zh	高句麗
+map.wikiLinks	高句麗	高句麗	fallback	en	Goguryeo
+map.wikiLinks	高棉帝國	高棉帝國	primary	zh	高棉帝國
+map.wikiLinks	高棉帝國	高棉帝國	fallback	en	Khmer Empire
+map.wikiLinks	高麗	高麗	primary	zh	高麗
+map.wikiLinks	麥羅埃	麥羅埃	primary	zh	麥羅埃
+map.wikiLinks	麥羅埃	麥羅埃	fallback	en	Meroë
+map.wikiLinks	Homo erectus	Homo erectus	primary	zh	直立人
+map.wikiLinks	Homo erectus	Homo erectus	fallback	en	Homo erectus
+map.wikiLinks	Homo heidelbergensis	Homo heidelbergensis	primary	zh	海德堡人
+map.wikiLinks	Homo heidelbergensis	Homo heidelbergensis	fallback	en	Homo heidelbergensis
+map.wikiLinks	Neanderthal	Neanderthal	primary	zh	尼安德塔人
+map.wikiLinks	Neanderthal	Neanderthal	fallback	en	Neanderthal
+map.wikiLinks	Aboriginal Tasmanians	Aboriginal Tasmanians	primary	zh	塔斯馬尼亞原住民
+map.wikiLinks	Aboriginal Tasmanians	Aboriginal Tasmanians	fallback	en	Aboriginal Tasmanians
+map.wikiLinks	Australian aboriginal hunter-gatherers	Australian aboriginal hunter-gatherers	primary	zh	澳洲原住民
+map.wikiLinks	Australian aboriginal hunter-gatherers	Australian aboriginal hunter-gatherers	fallback	en	Aboriginal Australians
+map.wikiLinks	Aboriginal tribes	Aboriginal tribes	primary	zh	澳洲原住民
+map.wikiLinks	Aboriginal tribes	Aboriginal tribes	fallback	en	Aboriginal Australians
+map.wikiLinks	Dravidians	Dravidians	primary	zh	達羅毗荼人
+map.wikiLinks	Dravidians	Dravidians	fallback	en	Dravidian peoples
+map.wikiLinks	Semites	Semites	primary	zh	閃族
+map.wikiLinks	Semites	Semites	fallback	en	Semitic people
+map.wikiLinks	Arameans	Arameans	primary	zh	亞蘭人
+map.wikiLinks	Arameans	Arameans	fallback	en	Arameans
+map.wikiLinks	Celtiberians	Celtiberians	primary	zh	凱爾特伊比利亞人
+map.wikiLinks	Celtiberians	Celtiberians	fallback	en	Celtiberians
+map.wikiLinks	Cimerians	Cimerians	primary	zh	辛梅里安人
+map.wikiLinks	Cimerians	Cimerians	fallback	en	Cimmerians
+map.wikiLinks	Illyrians	Illyrians	primary	zh	伊利里亞人
+map.wikiLinks	Illyrians	Illyrians	fallback	en	Illyrians
+map.wikiLinks	Phrygians	Phrygians	primary	zh	弗里吉亞人
+map.wikiLinks	Phrygians	Phrygians	fallback	en	Phrygians
+map.wikiLinks	Blemmyes	Blemmyes	primary	zh	布萊米耶人
+map.wikiLinks	Blemmyes	Blemmyes	fallback	en	Blemmyes
+map.wikiLinks	Boii	Boii	primary	zh	博伊人
+map.wikiLinks	Boii	Boii	fallback	en	Boii
+map.wikiLinks	Etrurians	Etrurians	primary	zh	伊特拉斯坎文明
+map.wikiLinks	Etrurians	Etrurians	fallback	en	Etruscan civilization
+map.wikiLinks	Sabini	Sabini	primary	zh	薩賓人
+map.wikiLinks	Sabini	Sabini	fallback	en	Sabines
+map.wikiLinks	Samnites	Samnites	primary	zh	薩莫奈人
+map.wikiLinks	Samnites	Samnites	fallback	en	Samnites
+map.wikiLinks	Curonians	Curonians	primary	zh	庫爾斯人
+map.wikiLinks	Curonians	Curonians	fallback	en	Curonians
+map.wikiLinks	Prussians	Prussians	primary	zh	古普魯士人
+map.wikiLinks	Prussians	Prussians	fallback	en	Old Prussians
+map.wikiLinks	Permians	Permians	primary	en	Permians
+map.wikiLinks	Burgunds	Burgunds	primary	zh	勃艮第人
+map.wikiLinks	Burgunds	Burgunds	fallback	en	Burgundians
+map.wikiLinks	Franks	Franks	primary	zh	法蘭克人
+map.wikiLinks	Franks	Franks	fallback	en	Franks
+map.wikiLinks	Ostrogoths	Ostrogoths	primary	zh	東哥德人
+map.wikiLinks	Ostrogoths	Ostrogoths	fallback	en	Ostrogoths
+map.wikiLinks	Visigoths	Visigoths	primary	zh	西哥德人
+map.wikiLinks	Visigoths	Visigoths	fallback	en	Visigoths
+map.wikiLinks	Heruli	Heruli	primary	zh	赫魯利人
+map.wikiLinks	Heruli	Heruli	fallback	en	Heruli
+map.wikiLinks	Saxons	Saxons	primary	zh	撒克遜人
+map.wikiLinks	Saxons	Saxons	fallback	en	Saxons
+map.wikiLinks	Bulgars	Bulgars	primary	zh	保加爾人
+map.wikiLinks	Bulgars	Bulgars	fallback	en	Bulgars
+map.wikiLinks	Göktürks	Göktürks	primary	zh	突厥汗國
+map.wikiLinks	Göktürks	Göktürks	fallback	en	First Turkic Khaganate
+map.wikiLinks	Ruanruan	Ruanruan	primary	zh	柔然
+map.wikiLinks	Ruanruan	Ruanruan	fallback	en	Rouran Khaganate
+map.wikiLinks	Jurchens	Jurchens	primary	zh	女真人
+map.wikiLinks	Jurchens	Jurchens	fallback	en	Jurchen people
+map.wikiLinks	Khanty	Khanty	primary	zh	漢特人
+map.wikiLinks	Khanty	Khanty	fallback	en	Khanty
+map.wikiLinks	Mansi	Mansi	primary	zh	曼西人
+map.wikiLinks	Mansi	Mansi	fallback	en	Mansi people
+map.wikiLinks	Nenets	Nenets	primary	zh	涅涅茨人
+map.wikiLinks	Nenets	Nenets	fallback	en	Nenets people
+map.wikiLinks	Tungus	Tungus	primary	zh	通古斯民族
+map.wikiLinks	Tungus	Tungus	fallback	en	Tungusic peoples
+map.wikiLinks	Tibetans	Tibetans	primary	zh	藏族
+map.wikiLinks	Tibetans	Tibetans	fallback	en	Tibetan people
+map.wikiLinks	Koreans	Koreans	primary	zh	韓民族
+map.wikiLinks	Koreans	Koreans	fallback	en	Koreans
+map.wikiLinks	Malays	Malays	primary	zh	馬來人
+map.wikiLinks	Malays	Malays	fallback	en	Malays (ethnic group)
+map.wikiLinks	Arabs	Arabs	primary	zh	阿拉伯人
+map.wikiLinks	Arabs	Arabs	fallback	en	Arabs
+map.wikiLinks	Bantou	Bantou	primary	zh	班圖人
+map.wikiLinks	Bantou	Bantou	fallback	en	Bantu peoples
+map.wikiLinks	Papou	Papou	primary	zh	巴布亞人
+map.wikiLinks	Papou	Papou	fallback	en	Papuan peoples
+map.wikiLinks	Papous	Papous	primary	zh	巴布亞人
+map.wikiLinks	Papous	Papous	fallback	en	Papuan peoples
+map.wikiLinks	Polynesians	Polynesians	primary	zh	玻里尼西亞人
+map.wikiLinks	Polynesians	Polynesians	fallback	en	Polynesians
+map.wikiLinks	Maori	Maori	primary	zh	毛利人
+map.wikiLinks	Maori	Maori	fallback	en	Māori people
+map.wikiLinks	M?ori	M?ori	primary	zh	毛利人
+map.wikiLinks	M?ori	M?ori	fallback	en	Māori people
+map.wikiLinks	Minang	Minang	primary	zh	米南佳保人
+map.wikiLinks	Minang	Minang	fallback	en	Minangkabau people
+map.wikiLinks	Oromo	Oromo	primary	zh	奧羅莫人
+map.wikiLinks	Oromo	Oromo	fallback	en	Oromo people
+map.wikiLinks	Shwar	Shwar	primary	zh	舒阿爾人
+map.wikiLinks	Shwar	Shwar	fallback	en	Shuar
+map.wikiLinks	Shuar	Shuar	primary	zh	舒阿爾人
+map.wikiLinks	Shuar	Shuar	fallback	en	Shuar
+map.wikiLinks	Guanches	Guanches	primary	zh	關切人
+map.wikiLinks	Guanches	Guanches	fallback	en	Guanches
+map.wikiLinks	Saami	Saami	primary	zh	薩米人
+map.wikiLinks	Saami	Saami	fallback	en	Sámi peoples
+map.wikiLinks	Sámi	Sámi	primary	zh	薩米人
+map.wikiLinks	Sámi	Sámi	fallback	en	Sámi peoples
+map.wikiLinks	Innu	Innu	primary	zh	因努人
+map.wikiLinks	Innu	Innu	fallback	en	Innu
+map.wikiLinks	Athabaskan	Athabaskan	primary	zh	阿薩巴斯卡人
+map.wikiLinks	Athabaskan	Athabaskan	fallback	en	Athabaskan peoples
+map.wikiLinks	Athabascan	Athabascan	primary	zh	阿薩巴斯卡人
+map.wikiLinks	Athabascan	Athabascan	fallback	en	Athabaskan peoples
+map.wikiLinks	Beothuk	Beothuk	primary	zh	貝奧圖克人
+map.wikiLinks	Beothuk	Beothuk	fallback	en	Beothuk
+map.wikiLinks	Iroquois	Iroquois	primary	zh	易洛魁聯盟
+map.wikiLinks	Iroquois	Iroquois	fallback	en	Iroquois
+map.wikiLinks	Pomo	Pomo	primary	zh	波莫人
+map.wikiLinks	Pomo	Pomo	fallback	en	Pomo
+map.wikiLinks	Natchez	Natchez	primary	zh	納奇茲人
+map.wikiLinks	Natchez	Natchez	fallback	en	Natchez people
+map.wikiLinks	Erie	Erie	primary	zh	伊利人
+map.wikiLinks	Erie	Erie	fallback	en	Erie people
+map.wikiLinks	Iowa	Iowa	primary	zh	艾奧瓦族
+map.wikiLinks	Iowa	Iowa	fallback	en	Iowa people
+map.wikiLinks	Modoc	Modoc	primary	zh	莫多克人
+map.wikiLinks	Modoc	Modoc	fallback	en	Modoc people
+map.wikiLinks	Ponca	Ponca	primary	zh	龐卡人
+map.wikiLinks	Ponca	Ponca	fallback	en	Ponca
+map.wikiLinks	Tonkawa	Tonkawa	primary	zh	通卡瓦人
+map.wikiLinks	Tonkawa	Tonkawa	fallback	en	Tonkawa
+map.wikiLinks	Tunica	Tunica	primary	zh	圖尼卡人
+map.wikiLinks	Tunica	Tunica	fallback	en	Tunica people
+map.wikiLinks	Wichita	Wichita	primary	zh	威奇托人
+map.wikiLinks	Wichita	Wichita	fallback	en	Wichita people
+map.wikiLinks	Yokuts	Yokuts	primary	zh	約庫特人
+map.wikiLinks	Yokuts	Yokuts	fallback	en	Yokuts
+map.wikiLinks	Kalapuya	Kalapuya	primary	zh	卡拉普亞人
+map.wikiLinks	Kalapuya	Kalapuya	fallback	en	Kalapuya
+map.wikiLinks	Kalispel	Kalispel	primary	zh	卡利斯佩爾人
+map.wikiLinks	Kalispel	Kalispel	fallback	en	Kalispel people
+map.wikiLinks	Atakapa	Atakapa	primary	zh	阿塔卡帕人
+map.wikiLinks	Atakapa	Atakapa	fallback	en	Atakapa
+map.wikiLinks	Inupiaq	Inupiaq	primary	zh	伊努皮亞特人
+map.wikiLinks	Inupiaq	Inupiaq	fallback	en	Iñupiat
+map.wikiLinks	Yup'ik & Cup'ik	Yup'ik & Cup'ik	primary	zh	尤皮克人
+map.wikiLinks	Yup'ik & Cup'ik	Yup'ik & Cup'ik	fallback	en	Yupik peoples
+map.wikiLinks	T'atsaot'ine	T'atsaot'ine	primary	en	Yellowknives
+map.wikiLinks	Potawatomi	Potawatomi	primary	zh	波塔瓦托米人
+map.wikiLinks	Potawatomi	Potawatomi	fallback	en	Potawatomi
+map.wikiLinks	Shawnee	Shawnee	primary	zh	肖尼族
+map.wikiLinks	Shawnee	Shawnee	fallback	en	Shawnee
+map.wikiLinks	Shoshoni	Shoshoni	primary	zh	肖肖尼人
+map.wikiLinks	Shoshoni	Shoshoni	fallback	en	Shoshone
+map.wikiLinks	Southern Paiute	Southern Paiute	primary	zh	南派尤特人
+map.wikiLinks	Southern Paiute	Southern Paiute	fallback	en	Southern Paiute people
+map.wikiLinks	Susquehanna	Susquehanna	primary	zh	薩斯奎哈諾克人
+map.wikiLinks	Susquehanna	Susquehanna	fallback	en	Susquehannock
+map.wikiLinks	Teton	Teton	primary	zh	拉科塔人
+map.wikiLinks	Teton	Teton	fallback	en	Lakota people
+map.wikiLinks	Yuchi	Yuchi	primary	zh	尤奇人
+map.wikiLinks	Yuchi	Yuchi	fallback	en	Yuchi
+map.wikiLinks	Yavapai	Yavapai	primary	zh	亞瓦派人
+map.wikiLinks	Yavapai	Yavapai	fallback	en	Yavapai
+map.wikiLinks	Yuma	Yuma	primary	zh	奎昌人
+map.wikiLinks	Yuma	Yuma	fallback	en	Quechan
+map.wikiLinks	Zacatecs	Zacatecs	primary	zh	薩卡特科人
+map.wikiLinks	Zacatecs	Zacatecs	fallback	en	Zacateco
+map.wikiLinks	Yukagir	Yukagir	primary	zh	尤卡吉爾人
+map.wikiLinks	Yukagir	Yukagir	fallback	en	Yukaghir people
+map.wikiLinks	Dapenkeng culture	Dapenkeng culture	primary	zh	大坌坑文化
+map.wikiLinks	Dapenkeng culture	Dapenkeng culture	fallback	en	Dapenkeng culture
+map.wikiLinks	Dakapeng culture	Dakapeng culture	primary	zh	大坌坑文化
+map.wikiLinks	Dakapeng culture	Dakapeng culture	fallback	en	Dapenkeng culture
+map.wikiLinks	Dimini	Dimini	primary	zh	迪米尼
+map.wikiLinks	Dimini	Dimini	fallback	en	Dimini
+map.wikiLinks	Funnel-Beaker	Funnel-Beaker	primary	zh	漏斗杯文化
+map.wikiLinks	Funnel-Beaker	Funnel-Beaker	fallback	en	Funnelbeaker culture
+map.wikiLinks	Ghassul	Ghassul	primary	zh	迦蘇勒文化
+map.wikiLinks	Ghassul	Ghassul	fallback	en	Ghassulian
+map.wikiLinks	Kelteminar	Kelteminar	primary	zh	克爾捷米納爾文化
+map.wikiLinks	Kelteminar	Kelteminar	fallback	en	Kelteminar culture
+map.wikiLinks	Kelteminar culture	Kelteminar culture	primary	zh	克爾捷米納爾文化
+map.wikiLinks	Kelteminar culture	Kelteminar culture	fallback	en	Kelteminar culture
+map.wikiLinks	La Almagra culture	La Almagra culture	primary	en	La Almagra pottery
+map.wikiLinks	Namazga	Namazga	primary	zh	納馬茲加文化
+map.wikiLinks	Namazga	Namazga	fallback	en	Namazga culture
+map.wikiLinks	Naquada I	Naquada I	primary	zh	涅伽達文化
+map.wikiLinks	Naquada I	Naquada I	fallback	en	Naqada culture
+map.wikiLinks	Narva	Narva	primary	zh	納爾瓦文化
+map.wikiLinks	Narva	Narva	fallback	en	Narva culture
+map.wikiLinks	Stentinello culture	Stentinello culture	primary	en	Stentinello culture
+map.wikiLinks	Ubaid	Ubaid	primary	zh	歐貝德時期
+map.wikiLinks	Ubaid	Ubaid	fallback	en	Ubaid period
+map.wikiLinks	Valdivia	Valdivia	primary	zh	瓦爾迪維亞文化
+map.wikiLinks	Valdivia	Valdivia	fallback	en	Valdivia culture
+map.wikiLinks	Volga-Kamm	Volga-Kamm	primary	en	Volga-Kama culture
+map.wikiLinks	Cycladic	Cycladic	primary	zh	基克拉澤斯文明
+map.wikiLinks	Cycladic	Cycladic	fallback	en	Cycladic culture
+map.wikiLinks	Ur	Ur	primary	zh	烏爾
+map.wikiLinks	Ur	Ur	fallback	en	Ur
+map.wikiLinks	Yamnaya culture	Yamnaya culture	primary	zh	顏那亞文化
+map.wikiLinks	Yamnaya culture	Yamnaya culture	fallback	en	Yamnaya culture
+map.wikiLinks	Catacomb culture	Catacomb culture	primary	zh	地下墓穴文化
+map.wikiLinks	Catacomb culture	Catacomb culture	fallback	en	Catacomb culture
+map.wikiLinks	Chinchorro culture	Chinchorro culture	primary	zh	欽喬羅文化
+map.wikiLinks	Chinchorro culture	Chinchorro culture	fallback	en	Chinchorro culture
+map.wikiLinks	Chinchoros	Chinchoros	primary	zh	欽喬羅文化
+map.wikiLinks	Chinchoros	Chinchoros	fallback	en	Chinchorro culture
+map.wikiLinks	Canaan	Canaan	primary	zh	迦南
+map.wikiLinks	Canaan	Canaan	fallback	en	Canaan
+map.wikiLinks	Oxus	Oxus	primary	zh	巴克特里亞-馬爾吉阿納文明體
+map.wikiLinks	Oxus	Oxus	fallback	en	Bactria–Margiana Archaeological Complex
+map.wikiLinks	Únětice	Únětice	primary	zh	烏涅蒂采文化
+map.wikiLinks	Únětice	Únětice	fallback	en	Únětice culture
+map.wikiLinks	Austroasian rice cultures	Austroasian rice cultures	primary	zh	南亞語系
+map.wikiLinks	Austroasian rice cultures	Austroasian rice cultures	fallback	en	Austroasiatic languages
+map.wikiLinks	Austro-Asiatic rice farmers	Austro-Asiatic rice farmers	primary	zh	南亞語系
+map.wikiLinks	Austro-Asiatic rice farmers	Austro-Asiatic rice farmers	fallback	en	Austroasiatic languages
+map.wikiLinks	Chorrera	Chorrera	primary	zh	喬雷拉文化
+map.wikiLinks	Chorrera	Chorrera	fallback	en	Chorrera culture
+map.wikiLinks	El Paraiso	El Paraiso	primary	zh	埃爾帕拉伊索
+map.wikiLinks	El Paraiso	El Paraiso	fallback	en	El Paraíso, Peru
+map.wikiLinks	Karasuk culture	Karasuk culture	primary	zh	卡拉蘇克文化
+map.wikiLinks	Karasuk culture	Karasuk culture	fallback	en	Karasuk culture
+map.wikiLinks	Kush	Kush	primary	zh	庫施王國
+map.wikiLinks	Kush	Kush	fallback	en	Kingdom of Kush
+map.wikiLinks	Late Jomon culture	Late Jomon culture	primary	zh	繩紋時代
+map.wikiLinks	Late Jomon culture	Late Jomon culture	fallback	en	Jōmon period
+map.wikiLinks	N. European Bronze Age cultures	N. European Bronze Age cultures	primary	zh	北歐青銅時代
+map.wikiLinks	N. European Bronze Age cultures	N. European Bronze Age cultures	fallback	en	Nordic Bronze Age
+map.wikiLinks	Poverty point culture	Poverty point culture	primary	zh	波弗蒂角文化
+map.wikiLinks	Poverty point culture	Poverty point culture	fallback	en	Poverty Point culture
+map.wikiLinks	Urartu	Urartu	primary	zh	烏拉爾圖
+map.wikiLinks	Urartu	Urartu	fallback	en	Urartu
+map.wikiLinks	Urnfield cultures	Urnfield cultures	primary	zh	甕棺文化
+map.wikiLinks	Urnfield cultures	Urnfield cultures	fallback	en	Urnfield culture
+map.wikiLinks	Vedic Aryans	Vedic Aryans	primary	zh	吠陀時期
+map.wikiLinks	Vedic Aryans	Vedic Aryans	fallback	en	Vedic period
+map.wikiLinks	Chavin	Chavin	primary	zh	查文文化
+map.wikiLinks	Chavin	Chavin	fallback	en	Chavín culture
+map.wikiLinks	Gandhara grave culture	Gandhara grave culture	primary	zh	犍陀羅墓葬文化
+map.wikiLinks	Gandhara grave culture	Gandhara grave culture	fallback	en	Gandhara grave culture
+map.wikiLinks	Chernoles culture	Chernoles culture	primary	en	Chernoles culture
+map.wikiLinks	La Tène culture	La Tène culture	primary	zh	拉坦諾文化
+map.wikiLinks	La Tène culture	La Tène culture	fallback	en	La Tène culture
+map.wikiLinks	Milograd culture	Milograd culture	primary	en	Milograd culture
+map.wikiLinks	Proto-Scythian culture	Proto-Scythian culture	primary	en	Proto-Scythian culture
+map.wikiLinks	Bell-shaped burials culture	Bell-shaped burials culture	primary	en	Bell-shaped graves culture
+map.wikiLinks	Brushed Pottery culture	Brushed Pottery culture	primary	en	Brushed Pottery culture
+map.wikiLinks	Eastern Masurian culture	Eastern Masurian culture	primary	en	West Baltic culture
+map.wikiLinks	Western Masurian culture	Western Masurian culture	primary	en	West Baltic culture
+map.wikiLinks	Pomeranian culture	Pomeranian culture	primary	zh	波美拉尼亞文化
+map.wikiLinks	Pomeranian culture	Pomeranian culture	fallback	en	Pomeranian culture
+map.wikiLinks	Glades Culture	Glades Culture	primary	en	Glades culture
+map.wikiLinks	Paleo-Inuit	Paleo-Inuit	primary	zh	古愛斯基摩人
+map.wikiLinks	Paleo-Inuit	Paleo-Inuit	fallback	en	Paleo-Inuit
+map.wikiLinks	Copena	Copena	primary	en	Copena culture
+map.wikiLinks	Couture Complex	Couture Complex	primary	en	Couture complex
+map.wikiLinks	Fourche Maline Culture	Fourche Maline Culture	primary	en	Fourche Maline culture
+map.wikiLinks	Laurel complex	Laurel complex	primary	en	Laurel complex
+map.wikiLinks	Marksville Culture	Marksville Culture	primary	en	Marksville culture
+map.wikiLinks	Mill Creek Culture	Mill Creek Culture	primary	en	Mill Creek culture
+map.wikiLinks	Point Peninsula	Point Peninsula	primary	en	Point Peninsula complex
+map.wikiLinks	Saugeen Complex	Saugeen Complex	primary	en	Saugeen complex
+map.wikiLinks	Swift Creek Culture	Swift Creek Culture	primary	en	Swift Creek culture
+map.wikiLinks	Teotihuacán	Teotihuacán	primary	zh	特奧蒂瓦坎
+map.wikiLinks	Teotihuacán	Teotihuacán	fallback	en	Teotihuacan
+map.wikiLinks	Teotihuacàn	Teotihuacàn	primary	zh	特奧蒂瓦坎
+map.wikiLinks	Teotihuacàn	Teotihuacàn	fallback	en	Teotihuacan
+map.wikiLinks	Wankarani	Wankarani	primary	en	Wankarani culture
+map.wikiLinks	Maya chiefdoms and states	Maya chiefdoms and states	primary	zh	瑪雅文明
+map.wikiLinks	Maya chiefdoms and states	Maya chiefdoms and states	fallback	en	Maya civilization
+map.wikiLinks	Maya city-states	Maya city-states	primary	zh	瑪雅文明
+map.wikiLinks	Maya city-states	Maya city-states	fallback	en	Maya civilization
+map.wikiLinks	Greek city-states	Greek city-states	primary	zh	古希臘城邦
+map.wikiLinks	Greek city-states	Greek city-states	fallback	en	Polis
+map.wikiLinks	Greek colonies	Greek colonies	primary	zh	希臘殖民地
+map.wikiLinks	Greek colonies	Greek colonies	fallback	en	Greek colonisation
+map.wikiLinks	Rome	Rome	primary	zh	古羅馬
+map.wikiLinks	Rome	Rome	fallback	en	Ancient Rome
+map.wikiLinks	Zhou states	Zhou states	primary	zh	春秋戰國
+map.wikiLinks	Zhou states	Zhou states	fallback	en	Spring and Autumn period
+map.wikiLinks	Zhow states	Zhow states	primary	zh	春秋戰國
+map.wikiLinks	Zhow states	Zhow states	fallback	en	Spring and Autumn period
+map.wikiLinks	Wu	Wu	primary	zh	吳國
+map.wikiLinks	Wu	Wu	fallback	en	Wu (state)
+map.wikiLinks	Yue	Yue	primary	zh	越國
+map.wikiLinks	Yue	Yue	fallback	en	Yue (state)
+map.wikiLinks	Min-Yue	Min-Yue	primary	zh	閩越
+map.wikiLinks	Min-Yue	Min-Yue	fallback	en	Minyue
+map.wikiLinks	Nan-Yue	Nan-Yue	primary	zh	南越國
+map.wikiLinks	Nan-Yue	Nan-Yue	fallback	en	Nanyue
+map.wikiLinks	Sinic	Sinic	primary	zh	華夏
+map.wikiLinks	Sinic	Sinic	fallback	en	Huaxia
+map.wikiLinks	Magadha	Magadha	primary	zh	摩揭陀
+map.wikiLinks	Magadha	Magadha	fallback	en	Magadha
+map.wikiLinks	Avanti	Avanti	primary	zh	阿槃提
+map.wikiLinks	Avanti	Avanti	fallback	en	Avanti (ancient India)
+map.wikiLinks	Kalinga	Kalinga	primary	zh	羯陵伽
+map.wikiLinks	Kalinga	Kalinga	fallback	en	Kalinga (historical region)
+map.wikiLinks	Satavahanihara	Satavahanihara	primary	zh	百乘王朝
+map.wikiLinks	Satavahanihara	Satavahanihara	fallback	en	Satavahana dynasty
+map.wikiLinks	Gaya	Gaya	primary	zh	伽倻
+map.wikiLinks	Gaya	Gaya	fallback	en	Gaya confederacy
+map.wikiLinks	Cheras	Cheras	primary	zh	哲羅王朝
+map.wikiLinks	Cheras	Cheras	fallback	en	Chera dynasty
+map.wikiLinks	Pallavas	Pallavas	primary	zh	帕拉瓦王朝
+map.wikiLinks	Pallavas	Pallavas	fallback	en	Pallava dynasty
+map.wikiLinks	Pandyas	Pandyas	primary	zh	潘地亞王朝
+map.wikiLinks	Pandyas	Pandyas	fallback	en	Pandya dynasty
+map.wikiLinks	Western Gangas	Western Gangas	primary	zh	西恆伽王朝
+map.wikiLinks	Western Gangas	Western Gangas	fallback	en	Western Ganga dynasty
+map.wikiLinks	Chalukyas	Chalukyas	primary	zh	遮婁其王朝
+map.wikiLinks	Chalukyas	Chalukyas	fallback	en	Chalukya dynasty
+map.wikiLinks	Chauhans	Chauhans	primary	zh	喬漢王朝
+map.wikiLinks	Chauhans	Chauhans	fallback	en	Chahamanas of Shakambhari
+map.wikiLinks	Rajputana	Rajputana	primary	zh	拉傑普塔納
+map.wikiLinks	Rajputana	Rajputana	fallback	en	Rajputana
+map.wikiLinks	Hindu kingdoms	Hindu kingdoms	primary	zh	印度教
+map.wikiLinks	Hindu kingdoms	Hindu kingdoms	fallback	en	Hinduism
+map.wikiLinks	Hindu kingdoms and republics	Hindu kingdoms and republics	primary	zh	印度教
+map.wikiLinks	Hindu kingdoms and republics	Hindu kingdoms and republics	fallback	en	Hinduism
+map.wikiLinks	Arakan	Arakan	primary	zh	若開邦
+map.wikiLinks	Arakan	Arakan	fallback	en	Arakan
+map.wikiLinks	Arakan (Indian princely state)	Arakan (Indian princely state)	primary	zh	若開邦
+map.wikiLinks	Arakan (Indian princely state)	Arakan (Indian princely state)	fallback	en	Arakan
+map.wikiLinks	Pagan principalities	Pagan principalities	primary	zh	蒲甘王朝
+map.wikiLinks	Pagan principalities	Pagan principalities	fallback	en	Pagan Kingdom
+map.wikiLinks	Dvaravati	Dvaravati	primary	zh	墮羅缽底
+map.wikiLinks	Dvaravati	Dvaravati	fallback	en	Dvaravati
+map.wikiLinks	Mataram	Mataram	primary	zh	古馬打蘭王國
+map.wikiLinks	Mataram	Mataram	fallback	en	Mataram Kingdom
+map.wikiLinks	Lan Na	Lan Na	primary	zh	蘭納王國
+map.wikiLinks	Lan Na	Lan Na	fallback	en	Lan Na
+map.wikiLinks	Aceh	Aceh	primary	zh	亞齊蘇丹國
+map.wikiLinks	Aceh	Aceh	fallback	en	Aceh Sultanate
+map.wikiLinks	Shan states	Shan states	primary	zh	撣邦
+map.wikiLinks	Shan states	Shan states	fallback	en	Shan States
+map.wikiLinks	Laotian states	Laotian states	primary	zh	瀾滄王國
+map.wikiLinks	Laotian states	Laotian states	fallback	en	Lan Xang
+map.wikiLinks	Kamarupa	Kamarupa	primary	zh	迦摩縷波
+map.wikiLinks	Kamarupa	Kamarupa	fallback	en	Kamarupa
+map.wikiLinks	Kanauj	Kanauj	primary	zh	曲女城
+map.wikiLinks	Kanauj	Kanauj	fallback	en	Kannauj
+map.wikiLinks	Sindh	Sindh	primary	zh	信德
+map.wikiLinks	Sindh	Sindh	fallback	en	Sindh
+map.wikiLinks	Mysore	Mysore	primary	zh	邁索爾王國
+map.wikiLinks	Mysore	Mysore	fallback	en	Kingdom of Mysore
+map.wikiLinks	Travancore	Travancore	primary	zh	特拉凡哥爾王國
+map.wikiLinks	Travancore	Travancore	fallback	en	Travancore
+map.wikiLinks	Oudh	Oudh	primary	zh	阿瓦德
+map.wikiLinks	Oudh	Oudh	fallback	en	Oudh State
+map.wikiLinks	Cochin	Cochin	primary	zh	科欽王國
+map.wikiLinks	Cochin	Cochin	fallback	en	Kingdom of Cochin
+map.wikiLinks	Carnatic	Carnatic	primary	zh	卡納提克蘇巴
+map.wikiLinks	Carnatic	Carnatic	fallback	en	Carnatic Sultanate
+map.wikiLinks	Hejaz	Hejaz	primary	zh	漢志
+map.wikiLinks	Hejaz	Hejaz	fallback	en	Hejaz
+map.wikiLinks	Hadramaut	Hadramaut	primary	zh	哈德拉毛
+map.wikiLinks	Hadramaut	Hadramaut	fallback	en	Hadhramaut
+map.wikiLinks	Qataban	Qataban	primary	zh	卡塔班
+map.wikiLinks	Qataban	Qataban	fallback	en	Qataban
+map.wikiLinks	Saba	Saba	primary	zh	示巴王國
+map.wikiLinks	Saba	Saba	fallback	en	Sabaeans
+map.wikiLinks	Maan	Maan	primary	zh	馬因王國
+map.wikiLinks	Maan	Maan	fallback	en	Minaeans
+map.wikiLinks	Mauretania	Mauretania	primary	zh	毛里塔尼亞王國
+map.wikiLinks	Mauretania	Mauretania	fallback	en	Mauretania
+map.wikiLinks	Atropatene	Atropatene	primary	zh	阿特羅帕特尼
+map.wikiLinks	Atropatene	Atropatene	fallback	en	Atropatene
+map.wikiLinks	Cappadocia	Cappadocia	primary	zh	卡帕多細亞王國
+map.wikiLinks	Cappadocia	Cappadocia	fallback	en	Kingdom of Cappadocia
+map.wikiLinks	Colchis	Colchis	primary	zh	科爾基斯
+map.wikiLinks	Colchis	Colchis	fallback	en	Colchis
+map.wikiLinks	Dacia	Dacia	primary	zh	達契亞
+map.wikiLinks	Dacia	Dacia	fallback	en	Dacia
+map.wikiLinks	Boihaenum	Boihaenum	primary	zh	波希米亞
+map.wikiLinks	Boihaenum	Boihaenum	fallback	en	Bohemia
+map.wikiLinks	Neustria	Neustria	primary	zh	紐斯特里亞
+map.wikiLinks	Neustria	Neustria	fallback	en	Neustria
+map.wikiLinks	Broërec	Broërec	primary	en	Broërec
+map.wikiLinks	Dumnonia	Dumnonia	primary	zh	杜姆諾尼亞
+map.wikiLinks	Dumnonia	Dumnonia	fallback	en	Dumnonia
+map.wikiLinks	Frisians	Frisians	primary	zh	弗里斯蘭人
+map.wikiLinks	Frisians	Frisians	fallback	en	Frisians
+map.wikiLinks	Lombard principalities	Lombard principalities	primary	zh	倫巴底人
+map.wikiLinks	Lombard principalities	Lombard principalities	fallback	en	Lombards
+map.wikiLinks	Nobatia	Nobatia	primary	zh	諾巴提亞
+map.wikiLinks	Nobatia	Nobatia	fallback	en	Nobatia
+map.wikiLinks	Makkura	Makkura	primary	zh	馬庫里亞
+map.wikiLinks	Makkura	Makkura	fallback	en	Makuria
+map.wikiLinks	Alwa	Alwa	primary	zh	阿洛迪亞
+map.wikiLinks	Alwa	Alwa	fallback	en	Alodia
+map.wikiLinks	Bornu-Kanem	Bornu-Kanem	primary	zh	卡涅姆-博爾努帝國
+map.wikiLinks	Bornu-Kanem	Bornu-Kanem	fallback	en	Kanem–Bornu Empire
+map.wikiLinks	Bagirmi	Bagirmi	primary	zh	巴吉爾米蘇丹國
+map.wikiLinks	Bagirmi	Bagirmi	fallback	en	Sultanate of Bagirmi
+map.wikiLinks	Wadai	Wadai	primary	zh	瓦達伊帝國
+map.wikiLinks	Wadai	Wadai	fallback	en	Wadai Empire
+map.wikiLinks	Air	Air	primary	zh	阿伊爾蘇丹國
+map.wikiLinks	Air	Air	fallback	en	Sultanate of Agadez
+map.wikiLinks	Segu	Segu	primary	zh	塞古王國
+map.wikiLinks	Segu	Segu	fallback	en	Bamana Empire
+map.wikiLinks	Hausa States	Hausa States	primary	zh	豪薩王國
+map.wikiLinks	Hausa States	Hausa States	fallback	en	Hausa Kingdoms
+map.wikiLinks	Mossi States	Mossi States	primary	zh	莫西王國
+map.wikiLinks	Mossi States	Mossi States	fallback	en	Mossi Kingdoms
+map.wikiLinks	Luba	Luba	primary	zh	盧巴王國
+map.wikiLinks	Luba	Luba	fallback	en	Kingdom of Luba
+map.wikiLinks	Lunda	Lunda	primary	zh	隆達王國
+map.wikiLinks	Lunda	Lunda	fallback	en	Kingdom of Lunda
+map.wikiLinks	Rozwi	Rozwi	primary	zh	羅茲維帝國
+map.wikiLinks	Rozwi	Rozwi	fallback	en	Rozvi Empire
+map.wikiLinks	Awsa	Awsa	primary	zh	奧薩蘇丹國
+map.wikiLinks	Awsa	Awsa	fallback	en	Sultanate of Aussa
+map.wikiLinks	Algiers	Algiers	primary	zh	阿爾及爾攝政國
+map.wikiLinks	Algiers	Algiers	fallback	en	Regency of Algiers
+map.wikiLinks	Tunis	Tunis	primary	zh	突尼斯攝政國
+map.wikiLinks	Tunis	Tunis	fallback	en	Beylik of Tunis
+map.wikiLinks	Tripolitania	Tripolitania	primary	zh	的黎波里塔尼亞
+map.wikiLinks	Tripolitania	Tripolitania	fallback	en	Tripolitania
+map.wikiLinks	Cyrenaica	Cyrenaica	primary	zh	昔蘭尼加
+map.wikiLinks	Cyrenaica	Cyrenaica	fallback	en	Cyrenaica
+map.wikiLinks	Rus' Khaganate	Rus' Khaganate	primary	zh	羅斯汗國
+map.wikiLinks	Rus' Khaganate	Rus' Khaganate	fallback	en	Rus' Khaganate
+map.wikiLinks	Other Rus Principalities	Other Rus Principalities	primary	zh	基輔羅斯諸公國
+map.wikiLinks	Other Rus Principalities	Other Rus Principalities	fallback	en	Principalities of Kievan Rus'
+map.wikiLinks	Ryazan	Ryazan	primary	zh	梁赞大公国
+map.wikiLinks	Ryazan	Ryazan	fallback	en	Grand Duchy of Ryazan
+map.wikiLinks	Pskov	Pskov	primary	zh	普斯科夫共和國
+map.wikiLinks	Pskov	Pskov	fallback	en	Pskov Republic
+map.wikiLinks	Novgorod-Seversky	Novgorod-Seversky	primary	zh	諾夫哥羅德-謝韋爾斯基公國
+map.wikiLinks	Novgorod-Seversky	Novgorod-Seversky	fallback	en	Principality of Novgorod-Seversk
+map.wikiLinks	Tsardom of Muscovy	Tsardom of Muscovy	primary	zh	俄羅斯沙皇國
+map.wikiLinks	Tsardom of Muscovy	Tsardom of Muscovy	fallback	en	Tsardom of Russia
+map.wikiLinks	Cuman Khanates	Cuman Khanates	primary	zh	欽察人
+map.wikiLinks	Cuman Khanates	Cuman Khanates	fallback	en	Cumans
+map.wikiLinks	central Asian khanates	central Asian khanates	primary	zh	中亞汗國
+map.wikiLinks	central Asian khanates	central Asian khanates	fallback	en	Khanates of Central Asia
+map.wikiLinks	East Prussia	East Prussia	primary	zh	東普魯士
+map.wikiLinks	East Prussia	East Prussia	fallback	en	East Prussia
+map.wikiLinks	South Russia	South Russia	primary	zh	南俄羅斯
+map.wikiLinks	South Russia	South Russia	fallback	en	South Russia
+map.wikiLinks	White Russia	White Russia	primary	zh	白俄羅斯
+map.wikiLinks	White Russia	White Russia	fallback	en	Belarus
+map.wikiLinks	Denmark-Norway	Denmark-Norway	primary	zh	丹麥-挪威
+map.wikiLinks	Denmark-Norway	Denmark-Norway	fallback	en	Denmark–Norway
+map.wikiLinks	Sardinia	Sardinia	primary	zh	薩丁尼亞王國
+map.wikiLinks	Sardinia	Sardinia	fallback	en	Kingdom of Sardinia
+map.wikiLinks	Sicily	Sicily	primary	zh	西西里王國
+map.wikiLinks	Sicily	Sicily	fallback	en	Kingdom of Sicily
+map.wikiLinks	Aragón	Aragón	primary	zh	阿拉貢王國
+map.wikiLinks	Aragón	Aragón	fallback	en	Crown of Aragon
+map.wikiLinks	Navarre	Navarre	primary	zh	納瓦拉王國
+map.wikiLinks	Navarre	Navarre	fallback	en	Kingdom of Navarre
+map.wikiLinks	Swiss Confederation	Swiss Confederation	primary	zh	舊瑞士邦聯
+map.wikiLinks	Swiss Confederation	Swiss Confederation	fallback	en	Old Swiss Confederacy
+map.wikiLinks	England and Ireland	England and Ireland	primary	zh	英格蘭王國
+map.wikiLinks	England and Ireland	England and Ireland	fallback	en	Kingdom of England
+map.wikiLinks	Finnmark	Finnmark	primary	zh	芬馬克
+map.wikiLinks	Finnmark	Finnmark	fallback	en	Finnmark
+map.wikiLinks	Franche-Comté	Franche-Comté	primary	zh	弗朗什-孔泰
+map.wikiLinks	Franche-Comté	Franche-Comté	fallback	en	Franche-Comté
+map.wikiLinks	Lombardy	Lombardy	primary	zh	倫巴第
+map.wikiLinks	Lombardy	Lombardy	fallback	en	Lombardy
+map.wikiLinks	Lucca	Lucca	primary	zh	盧卡共和國
+map.wikiLinks	Lucca	Lucca	fallback	en	Republic of Lucca
+map.wikiLinks	Modena	Modena	primary	zh	摩德納和雷焦公國
+map.wikiLinks	Modena	Modena	fallback	en	Duchy of Modena and Reggio
+map.wikiLinks	Parma	Parma	primary	zh	帕爾馬和皮亞琴察公國
+map.wikiLinks	Parma	Parma	fallback	en	Duchy of Parma and Piacenza
+map.wikiLinks	Tuscany	Tuscany	primary	zh	托斯卡納大公國
+map.wikiLinks	Tuscany	Tuscany	fallback	en	Grand Duchy of Tuscany
+map.wikiLinks	Geneva	Geneva	primary	zh	日內瓦共和國
+map.wikiLinks	Geneva	Geneva	fallback	en	Republic of Geneva
+map.wikiLinks	Austrian Netherlands	Austrian Netherlands	primary	zh	奧屬尼德蘭
+map.wikiLinks	Austrian Netherlands	Austrian Netherlands	fallback	en	Austrian Netherlands
+map.wikiLinks	Baden	Baden	primary	zh	巴登大公國
+map.wikiLinks	Baden	Baden	fallback	en	Grand Duchy of Baden
+map.wikiLinks	Bremen	Bremen	primary	zh	不來梅
+map.wikiLinks	Bremen	Bremen	fallback	en	Bremen
+map.wikiLinks	Hamburg	Hamburg	primary	zh	漢堡
+map.wikiLinks	Hamburg	Hamburg	fallback	en	Hamburg
+map.wikiLinks	Hanover	Hanover	primary	zh	漢諾威選侯國
+map.wikiLinks	Hanover	Hanover	fallback	en	Electorate of Hanover
+map.wikiLinks	Hohenzollern	Hohenzollern	primary	zh	霍亨索倫
+map.wikiLinks	Hohenzollern	Hohenzollern	fallback	en	Hohenzollern
+map.wikiLinks	Lübeck	Lübeck	primary	zh	呂貝克
+map.wikiLinks	Lübeck	Lübeck	fallback	en	Lübeck
+map.wikiLinks	Oldenburg	Oldenburg	primary	zh	奧爾登堡大公國
+map.wikiLinks	Oldenburg	Oldenburg	fallback	en	Grand Duchy of Oldenburg
+map.wikiLinks	Anhalt	Anhalt	primary	zh	安哈特公國
+map.wikiLinks	Anhalt	Anhalt	fallback	en	Duchy of Anhalt
+map.wikiLinks	Bavaria	Bavaria	primary	zh	巴伐利亞王國
+map.wikiLinks	Bavaria	Bavaria	fallback	en	Kingdom of Bavaria
+map.wikiLinks	Brunswick	Brunswick	primary	zh	布倫瑞克公國
+map.wikiLinks	Brunswick	Brunswick	fallback	en	Duchy of Brunswick
+map.wikiLinks	Saxony	Saxony	primary	zh	薩克森王國
+map.wikiLinks	Saxony	Saxony	fallback	en	Kingdom of Saxony
+map.wikiLinks	Schaumburg-Lippe	Schaumburg-Lippe	primary	zh	紹姆堡-利珀
+map.wikiLinks	Schaumburg-Lippe	Schaumburg-Lippe	fallback	en	Schaumburg-Lippe
+map.wikiLinks	Thuringia	Thuringia	primary	zh	圖林根
+map.wikiLinks	Thuringia	Thuringia	fallback	en	Thuringia
+map.wikiLinks	Mecklenburg-Schwerin	Mecklenburg-Schwerin	primary	zh	梅克倫堡-什未林大公國
+map.wikiLinks	Mecklenburg-Schwerin	Mecklenburg-Schwerin	fallback	en	Grand Duchy of Mecklenburg-Schwerin
+map.wikiLinks	Mecklenburg-Strelitz	Mecklenburg-Strelitz	primary	zh	梅克倫堡-施特雷利茨大公國
+map.wikiLinks	Mecklenburg-Strelitz	Mecklenburg-Strelitz	fallback	en	Grand Duchy of Mecklenburg-Strelitz
+map.wikiLinks	Holstein	Holstein	primary	zh	荷爾斯泰因公國
+map.wikiLinks	Holstein	Holstein	fallback	en	Duchy of Holstein
+map.wikiLinks	Lippe-Detmold	Lippe-Detmold	primary	zh	利珀親王國
+map.wikiLinks	Lippe-Detmold	Lippe-Detmold	fallback	en	Principality of Lippe
+map.wikiLinks	Dutch East Indies	Dutch East Indies	primary	zh	荷屬東印度
+map.wikiLinks	Dutch East Indies	Dutch East Indies	fallback	en	Dutch East Indies
+map.wikiLinks	Portuguese East Africa	Portuguese East Africa	primary	zh	葡屬東非
+map.wikiLinks	Portuguese East Africa	Portuguese East Africa	fallback	en	Portuguese East Africa
+map.wikiLinks	Portuguese Guinea	Portuguese Guinea	primary	zh	葡屬幾內亞
+map.wikiLinks	Portuguese Guinea	Portuguese Guinea	fallback	en	Portuguese Guinea
+map.wikiLinks	Malaya	Malaya	primary	zh	馬來亞
+map.wikiLinks	Malaya	Malaya	fallback	en	Malaya
+map.wikiLinks	Ceylon (Dutch)	Ceylon (Dutch)	primary	zh	荷屬錫蘭
+map.wikiLinks	Ceylon (Dutch)	Ceylon (Dutch)	fallback	en	Dutch Ceylon
+map.wikiLinks	Kandy	Kandy	primary	zh	康提王國
+map.wikiLinks	Kandy	Kandy	fallback	en	Kingdom of Kandy
+map.wikiLinks	Essequibo	Essequibo	primary	zh	埃塞奎博殖民地
+map.wikiLinks	Essequibo	Essequibo	fallback	en	Colony of Essequibo
+map.wikiLinks	Massachusetts Bay	Massachusetts Bay	primary	zh	麻薩諸塞灣殖民地
+map.wikiLinks	Massachusetts Bay	Massachusetts Bay	fallback	en	Massachusetts Bay Colony
+map.wikiLinks	New Amsterdam	New Amsterdam	primary	zh	新阿姆斯特丹
+map.wikiLinks	New Amsterdam	New Amsterdam	fallback	en	New Amsterdam
+map.wikiLinks	South Carolina	South Carolina	primary	zh	南卡羅萊納省
+map.wikiLinks	South Carolina	South Carolina	fallback	en	Province of South Carolina
+map.wikiLinks	Surinam	Surinam	primary	zh	蘇利南殖民地
+map.wikiLinks	Surinam	Surinam	fallback	en	Surinam (Dutch colony)
+map.wikiLinks	Vice Royalty of Peru	Vice Royalty of Peru	primary	zh	秘魯總督區
+map.wikiLinks	Vice Royalty of Peru	Vice Royalty of Peru	fallback	en	Viceroyalty of Peru
+map.wikiLinks	Vice-Royalty of Peru	Vice-Royalty of Peru	primary	zh	秘魯總督區
+map.wikiLinks	Vice-Royalty of Peru	Vice-Royalty of Peru	fallback	en	Viceroyalty of Peru
+map.wikiLinks	Vice-Royalty of New Spain	Vice-Royalty of New Spain	primary	zh	新西班牙總督區
+map.wikiLinks	Vice-Royalty of New Spain	Vice-Royalty of New Spain	fallback	en	Viceroyalty of New Spain
+map.wikiLinks	Vice Royalty of New Spain	Vice Royalty of New Spain	primary	zh	新西班牙總督區
+map.wikiLinks	Vice Royalty of New Spain	Vice Royalty of New Spain	fallback	en	Viceroyalty of New Spain
+map.wikiLinks	Vice-Royalty of Brazil	Vice-Royalty of Brazil	primary	zh	巴西國
+map.wikiLinks	Vice-Royalty of Brazil	Vice-Royalty of Brazil	fallback	en	State of Brazil
+map.wikiLinks	British Guiana	British Guiana	primary	zh	英屬圭亞那
+map.wikiLinks	British Guiana	British Guiana	fallback	en	British Guiana
+map.wikiLinks	Rupert's Land	Rupert's Land	primary	zh	魯珀特地
+map.wikiLinks	Rupert's Land	Rupert's Land	fallback	en	Rupert's Land
+map.wikiLinks	Luisiana	Luisiana	primary	zh	路易斯安那
+map.wikiLinks	Luisiana	Luisiana	fallback	en	Louisiana (New Spain)
+map.wikiLinks	Jamaica (UK)	Jamaica (UK)	primary	zh	英屬牙買加
+map.wikiLinks	Jamaica (UK)	Jamaica (UK)	fallback	en	Colony of Jamaica
+map.wikiLinks	Cayenne	Cayenne	primary	zh	法屬圭亞那
+map.wikiLinks	Cayenne	Cayenne	fallback	en	French Guiana
+map.wikiLinks	Goa	Goa	primary	zh	葡屬印度
+map.wikiLinks	Goa	Goa	fallback	en	Portuguese India
+map.wikiLinks	Madras	Madras	primary	zh	馬德拉斯省
+map.wikiLinks	Madras	Madras	fallback	en	Madras Presidency
+map.wikiLinks	Malabar	Malabar	primary	zh	馬拉巴爾海岸
+map.wikiLinks	Malabar	Malabar	fallback	en	Malabar Coast
+map.wikiLinks	Scottalnd	Scottalnd	primary	zh	蘇格蘭王國
+map.wikiLinks	Scottalnd	Scottalnd	fallback	en	Kingdom of Scotland
+map.wikiLinks	Watassid Morocco	Watassid Morocco	primary	zh	瓦塔斯王朝
+map.wikiLinks	Watassid Morocco	Watassid Morocco	fallback	en	Wattasid dynasty
+map.wikiLinks	Post-Ming Warlords	Post-Ming Warlords	primary	zh	南明
+map.wikiLinks	Post-Ming Warlords	Post-Ming Warlords	fallback	en	Southern Ming
+map.wikiLinks	Asturias	Asturias	primary	zh	阿斯圖里亞斯王國
+map.wikiLinks	Asturias	Asturias	fallback	en	Kingdom of Asturias
+map.wikiLinks	Baltic tribes	Baltic tribes	primary	zh	波羅的部落
+map.wikiLinks	Baltic tribes	Baltic tribes	fallback	en	Balts
+map.wikiLinks	Celtic kingdoms	Celtic kingdoms	primary	zh	凱爾特人
+map.wikiLinks	Celtic kingdoms	Celtic kingdoms	fallback	en	Celts
+map.wikiLinks	Ciboney	Ciboney	primary	zh	西波內人
+map.wikiLinks	Ciboney	Ciboney	fallback	en	Ciboney
+map.wikiLinks	Essex	Essex	primary	zh	埃塞克斯王國
+map.wikiLinks	Essex	Essex	fallback	en	Kingdom of Essex
+map.wikiLinks	Gurjara Pratihara	Gurjara Pratihara	primary	zh	瞿折羅-普臘蒂哈拉王朝
+map.wikiLinks	Gurjara Pratihara	Gurjara Pratihara	fallback	en	Gurjara-Pratihara dynasty
+map.wikiLinks	Irlanda	Irlanda	primary	zh	愛爾蘭王國
+map.wikiLinks	Irlanda	Irlanda	fallback	en	Kingdom of Ireland
+map.wikiLinks	Karelians	Karelians	primary	zh	卡累利阿人
+map.wikiLinks	Karelians	Karelians	fallback	en	Karelians
+map.wikiLinks	Kent	Kent	primary	zh	肯特王國
+map.wikiLinks	Kent	Kent	fallback	en	Kingdom of Kent
+map.wikiLinks	Lombard duchies	Lombard duchies	primary	zh	倫巴底人
+map.wikiLinks	Lombard duchies	Lombard duchies	fallback	en	Lombards
+map.wikiLinks	Malagasy	Malagasy	primary	zh	馬達加斯加人
+map.wikiLinks	Malagasy	Malagasy	fallback	en	Malagasy people
+map.wikiLinks	Malay	Malay	primary	zh	馬來人
+map.wikiLinks	Malay	Malay	fallback	en	Malays (ethnic group)
+map.wikiLinks	Mercia	Mercia	primary	zh	麥西亞王國
+map.wikiLinks	Mercia	Mercia	fallback	en	Mercia
+map.wikiLinks	Mixtecs	Mixtecs	primary	zh	米斯特克人
+map.wikiLinks	Mixtecs	Mixtecs	fallback	en	Mixtec
+map.wikiLinks	Mon state	Mon state	primary	zh	孟族
+map.wikiLinks	Mon state	Mon state	fallback	en	Mon people
+map.wikiLinks	Nothumbria	Nothumbria	primary	zh	諾森布里亞王國
+map.wikiLinks	Nothumbria	Nothumbria	fallback	en	Northumbria
+map.wikiLinks	Ouighurs	Ouighurs	primary	zh	回鶻
+map.wikiLinks	Ouighurs	Ouighurs	fallback	en	Uyghurs
+map.wikiLinks	Pandya state	Pandya state	primary	zh	潘地亞王朝
+map.wikiLinks	Pandya state	Pandya state	fallback	en	Pandya dynasty
+map.wikiLinks	Pyu state	Pyu state	primary	zh	驃國
+map.wikiLinks	Pyu state	Pyu state	fallback	en	Pyu city-states
+map.wikiLinks	Scots	Scots	primary	zh	蘇格蘭人
+map.wikiLinks	Scots	Scots	fallback	en	Scots
+map.wikiLinks	Sinhalese kingdoms	Sinhalese kingdoms	primary	zh	僧伽羅王國
+map.wikiLinks	Sinhalese kingdoms	Sinhalese kingdoms	fallback	en	Kingdom of Kotte
+map.wikiLinks	Thule	Thule	primary	zh	圖勒文化
+map.wikiLinks	Thule	Thule	fallback	en	Thule people
+map.wikiLinks	Tupis	Tupis	primary	zh	圖皮人
+map.wikiLinks	Tupis	Tupis	fallback	en	Tupi people
+map.wikiLinks	Vallabhi	Vallabhi	primary	zh	伐臘毗
+map.wikiLinks	Vallabhi	Vallabhi	fallback	en	Vallabhi
+map.wikiLinks	Volga Bulgars	Volga Bulgars	primary	zh	伏爾加保加利亞
+map.wikiLinks	Volga Bulgars	Volga Bulgars	fallback	en	Volga Bulgaria
+map.wikiLinks	Welsh	Welsh	primary	zh	威爾斯人
+map.wikiLinks	Welsh	Welsh	fallback	en	Welsh people
+map.wikiLinks	Wessex	Wessex	primary	zh	威塞克斯王國
+map.wikiLinks	Wessex	Wessex	fallback	en	Wessex
+map.wikiLinks	Chuds	Chuds	primary	zh	楚德人
+map.wikiLinks	Chuds	Chuds	fallback	en	Chud
+map.wikiLinks	Multan	Multan	primary	zh	木爾坦
+map.wikiLinks	Multan	Multan	fallback	en	Multan
+map.wikiLinks	Arran	Arran	primary	zh	高加索阿爾巴尼亞
+map.wikiLinks	Arran	Arran	fallback	en	Caucasian Albania
+map.wikiLinks	Boethuk	Boethuk	primary	zh	貝奧圖克人
+map.wikiLinks	Boethuk	Boethuk	fallback	en	Beothuk
+map.wikiLinks	Buwayhid Emirates	Buwayhid Emirates	primary	zh	白益王朝
+map.wikiLinks	Buwayhid Emirates	Buwayhid Emirates	fallback	en	Buyid dynasty
+map.wikiLinks	Castilla	Castilla	primary	zh	卡斯蒂利亞王國
+map.wikiLinks	Castilla	Castilla	fallback	en	Kingdom of Castile
+map.wikiLinks	Castile	Castile	primary	zh	卡斯蒂利亞王國
+map.wikiLinks	Castile	Castile	fallback	en	Kingdom of Castile
+map.wikiLinks	Castille	Castille	primary	zh	卡斯蒂利亞王國
+map.wikiLinks	Castille	Castille	fallback	en	Kingdom of Castile
+map.wikiLinks	Corsica	Corsica	primary	zh	科西嘉
+map.wikiLinks	Corsica	Corsica	fallback	en	Corsica
+map.wikiLinks	Dutchy of Benevento	Dutchy of Benevento	primary	zh	貝內文托公國
+map.wikiLinks	Dutchy of Benevento	Dutchy of Benevento	fallback	en	Duchy of Benevento
+map.wikiLinks	East Java	East Java	primary	zh	東爪哇
+map.wikiLinks	East Java	East Java	fallback	en	East Java
+map.wikiLinks	Guanahatabeyes	Guanahatabeyes	primary	zh	瓜納哈塔貝人
+map.wikiLinks	Guanahatabeyes	Guanahatabeyes	fallback	en	Guanahatabey
+map.wikiLinks	Imperial Japan (Fujiwara)	Imperial Japan (Fujiwara)	primary	zh	藤原氏
+map.wikiLinks	Imperial Japan (Fujiwara)	Imperial Japan (Fujiwara)	fallback	en	Fujiwara clan
+map.wikiLinks	Islamic city-states	Islamic city-states	primary	zh	斯瓦希里海岸
+map.wikiLinks	Islamic city-states	Islamic city-states	fallback	en	Swahili coast
+map.wikiLinks	León	León	primary	zh	萊昂王國
+map.wikiLinks	León	León	fallback	en	Kingdom of León
+map.wikiLinks	Muscat	Muscat	primary	zh	馬斯喀特
+map.wikiLinks	Muscat	Muscat	fallback	en	Muscat
+map.wikiLinks	Orissa	Orissa	primary	zh	奧里薩邦
+map.wikiLinks	Orissa	Orissa	fallback	en	Odisha
+map.wikiLinks	Peshemegs	Peshemegs	primary	zh	佩切涅格人
+map.wikiLinks	Peshemegs	Peshemegs	fallback	en	Pechenegs
+map.wikiLinks	Pratiharas	Pratiharas	primary	zh	瞿折羅-普臘蒂哈拉王朝
+map.wikiLinks	Pratiharas	Pratiharas	fallback	en	Gurjara-Pratihara dynasty
+map.wikiLinks	Samis	Samis	primary	zh	薩米人
+map.wikiLinks	Samis	Samis	fallback	en	Sámi peoples
+map.wikiLinks	Senas	Senas	primary	zh	塞納王朝
+map.wikiLinks	Senas	Senas	fallback	en	Sena dynasty
+map.wikiLinks	Shirvan	Shirvan	primary	zh	希爾凡沙阿
+map.wikiLinks	Shirvan	Shirvan	fallback	en	Shirvanshah
+map.wikiLinks	Takrur	Takrur	primary	zh	塔克魯爾
+map.wikiLinks	Takrur	Takrur	fallback	en	Takrur
+map.wikiLinks	Tuareg Nomadic Tribes	Tuareg Nomadic Tribes	primary	zh	圖阿雷格人
+map.wikiLinks	Tuareg Nomadic Tribes	Tuareg Nomadic Tribes	fallback	en	Tuareg people
+map.wikiLinks	Andean states and chiefdoms	Andean states and chiefdoms	primary	zh	安第斯文明
+map.wikiLinks	Andean states and chiefdoms	Andean states and chiefdoms	fallback	en	Andean civilizations
+map.wikiLinks	Aymara kingdoms	Aymara kingdoms	primary	zh	艾馬拉王國
+map.wikiLinks	Aymara kingdoms	Aymara kingdoms	fallback	en	Aymara kingdoms
+map.wikiLinks	English territory	English territory	primary	zh	英格蘭王國
+map.wikiLinks	English territory	English territory	fallback	en	Kingdom of England
+map.wikiLinks	Granada	Granada	primary	zh	格拉納達酋長國
+map.wikiLinks	Granada	Granada	fallback	en	Emirate of Granada
+map.wikiLinks	Kashmir and Ladakh	Kashmir and Ladakh	primary	zh	克什米爾
+map.wikiLinks	Kashmir and Ladakh	Kashmir and Ladakh	fallback	en	Kashmir
+map.wikiLinks	Kediri	Kediri	primary	zh	諫義里王國
+map.wikiLinks	Kediri	Kediri	fallback	en	Kediri Kingdom
+map.wikiLinks	Shoa	Shoa	primary	zh	紹阿
+map.wikiLinks	Shoa	Shoa	fallback	en	Shewa
+map.wikiLinks	Siberians	Siberians	primary	zh	西伯利亞原住民
+map.wikiLinks	Siberians	Siberians	fallback	en	Indigenous peoples of Siberia
+map.wikiLinks	Sinhalese kingdom	Sinhalese kingdom	primary	zh	僧伽羅王國
+map.wikiLinks	Sinhalese kingdom	Sinhalese kingdom	fallback	en	Kingdom of Kotte
+map.wikiLinks	Trebizond	Trebizond	primary	zh	特拉比松帝國
+map.wikiLinks	Trebizond	Trebizond	fallback	en	Empire of Trebizond
+map.wikiLinks	Kalmar Union	Kalmar Union	primary	zh	卡爾馬聯盟
+map.wikiLinks	Kalmar Union	Kalmar Union	fallback	en	Kalmar Union
+map.wikiLinks	Adal	Adal	primary	zh	阿達爾蘇丹國
+map.wikiLinks	Adal	Adal	fallback	en	Adal Sultanate
+map.wikiLinks	Ahmadnagar	Ahmadnagar	primary	zh	艾哈邁德訥格爾蘇丹國
+map.wikiLinks	Ahmadnagar	Ahmadnagar	fallback	en	Ahmadnagar Sultanate
+map.wikiLinks	Bengal	Bengal	primary	zh	孟加拉蘇丹國
+map.wikiLinks	Bengal	Bengal	fallback	en	Bengal Sultanate
+map.wikiLinks	Bidar	Bidar	primary	zh	比達爾蘇丹國
+map.wikiLinks	Bidar	Bidar	fallback	en	Bidar Sultanate
+map.wikiLinks	Bijapur	Bijapur	primary	zh	比賈布爾蘇丹國
+map.wikiLinks	Bijapur	Bijapur	fallback	en	Bijapur Sultanate
+map.wikiLinks	Biloxi	Biloxi	primary	zh	比洛克西人
+map.wikiLinks	Biloxi	Biloxi	fallback	en	Biloxi people
+map.wikiLinks	Burmese kingdoms	Burmese kingdoms	primary	zh	緬甸君主列表
+map.wikiLinks	Burmese kingdoms	Burmese kingdoms	fallback	en	List of Burmese monarchs
+map.wikiLinks	Calusa	Calusa	primary	zh	卡盧薩人
+map.wikiLinks	Calusa	Calusa	fallback	en	Calusa
+map.wikiLinks	Catawba	Catawba	primary	zh	卡托巴人
+map.wikiLinks	Catawba	Catawba	fallback	en	Catawba people
+map.wikiLinks	Chumash	Chumash	primary	zh	丘馬什人
+map.wikiLinks	Chumash	Chumash	fallback	en	Chumash people
+map.wikiLinks	Cree	Cree	primary	zh	克里人
+map.wikiLinks	Cree	Cree	fallback	en	Cree
+map.wikiLinks	Golkonda	Golkonda	primary	zh	戈爾康達蘇丹國
+map.wikiLinks	Golkonda	Golkonda	fallback	en	Golconda Sultanate
+map.wikiLinks	Houma	Houma	primary	zh	霍馬人
+map.wikiLinks	Houma	Houma	fallback	en	Houma people
+map.wikiLinks	Karankawa	Karankawa	primary	zh	卡蘭卡瓦人
+map.wikiLinks	Karankawa	Karankawa	fallback	en	Karankawa people
+map.wikiLinks	Malacca	Malacca	primary	zh	馬六甲蘇丹國
+map.wikiLinks	Malacca	Malacca	fallback	en	Malacca Sultanate
+map.wikiLinks	Malaysian Islamic states	Malaysian Islamic states	primary	zh	馬來蘇丹國
+map.wikiLinks	Malaysian Islamic states	Malaysian Islamic states	fallback	en	Malay sultanates
+map.wikiLinks	Mi'kma'ki	Mi'kma'ki	primary	zh	米克馬克人
+map.wikiLinks	Mi'kma'ki	Mi'kma'ki	fallback	en	Miꞌkmaq
+map.wikiLinks	Mwenemutapa	Mwenemutapa	primary	zh	穆塔帕王國
+map.wikiLinks	Mwenemutapa	Mwenemutapa	fallback	en	Kingdom of Mutapa
+map.wikiLinks	Ndongo	Ndongo	primary	zh	恩東戈王國
+map.wikiLinks	Ndongo	Ndongo	fallback	en	Kingdom of Ndongo
+map.wikiLinks	Oirat Confederation	Oirat Confederation	primary	zh	瓦剌
+map.wikiLinks	Oirat Confederation	Oirat Confederation	fallback	en	Oirats
+map.wikiLinks	Patwin	Patwin	primary	zh	帕特溫人
+map.wikiLinks	Patwin	Patwin	fallback	en	Patwin
+map.wikiLinks	Pegu	Pegu	primary	zh	勃固王朝
+map.wikiLinks	Pegu	Pegu	fallback	en	Hanthawaddy Kingdom
+map.wikiLinks	Pennacook	Pennacook	primary	zh	彭納庫克人
+map.wikiLinks	Pennacook	Pennacook	fallback	en	Pennacook
+map.wikiLinks	Rajastan	Rajastan	primary	zh	拉賈斯坦邦
+map.wikiLinks	Rajastan	Rajastan	fallback	en	Rajasthan
+map.wikiLinks	Santee	Santee	primary	zh	桑蒂人
+map.wikiLinks	Santee	Santee	fallback	en	Santee Sioux
+map.wikiLinks	Scottland	Scottland	primary	zh	蘇格蘭王國
+map.wikiLinks	Scottland	Scottland	fallback	en	Kingdom of Scotland
+map.wikiLinks	Sind	Sind	primary	zh	信德
+map.wikiLinks	Sind	Sind	fallback	en	Sindh
+map.wikiLinks	Spokane	Spokane	primary	zh	斯波坎人
+map.wikiLinks	Spokane	Spokane	fallback	en	Spokane people
+map.wikiLinks	Tecuexe	Tecuexe	primary	zh	特庫埃克塞人
+map.wikiLinks	Tecuexe	Tecuexe	fallback	en	Tecuexe
+map.wikiLinks	Timucua	Timucua	primary	zh	蒂穆夸人
+map.wikiLinks	Timucua	Timucua	fallback	en	Timucua
+map.wikiLinks	Timurid Emirates	Timurid Emirates	primary	zh	帖木兒帝國
+map.wikiLinks	Timurid Emirates	Timurid Emirates	fallback	en	Timurid Empire
+map.wikiLinks	Tutelo	Tutelo	primary	zh	圖特洛人
+map.wikiLinks	Tutelo	Tutelo	fallback	en	Tutelo
+map.wikiLinks	Vijayanagara	Vijayanagara	primary	zh	毗奢耶那伽羅帝國
+map.wikiLinks	Vijayanagara	Vijayanagara	fallback	en	Vijayanagara Empire
+map.wikiLinks	Yankton	Yankton	primary	zh	揚克頓蘇族
+map.wikiLinks	Yankton	Yankton	fallback	en	Yankton Sioux Tribe
+map.wikiLinks	Delaware	Delaware	primary	zh	萊納佩人
+map.wikiLinks	Delaware	Delaware	fallback	en	Lenape
+map.wikiLinks	Aaniiih	Aaniiih	primary	zh	格羅斯文特人
+map.wikiLinks	Aaniiih	Aaniiih	fallback	en	Gros Ventre
+map.wikiLinks	Abnaki	Abnaki	primary	zh	阿貝納基人
+map.wikiLinks	Abnaki	Abnaki	fallback	en	Abenaki
+map.wikiLinks	Alabama	Alabama	primary	zh	阿拉巴馬人
+map.wikiLinks	Alabama	Alabama	fallback	en	Alabama people
+map.wikiLinks	Apalachee	Apalachee	primary	zh	阿帕拉契人
+map.wikiLinks	Apalachee	Apalachee	fallback	en	Apalachee
+map.wikiLinks	Assiniboin	Assiniboin	primary	zh	阿西尼博因人
+map.wikiLinks	Assiniboin	Assiniboin	fallback	en	Assiniboine
+map.wikiLinks	Cahitas	Cahitas	primary	zh	卡希塔人
+map.wikiLinks	Cahitas	Cahitas	fallback	en	Cahita
+map.wikiLinks	Caloosahatchee culture	Caloosahatchee culture	primary	zh	卡盧薩文化
+map.wikiLinks	Caloosahatchee culture	Caloosahatchee culture	fallback	en	Caloosahatchee culture
+map.wikiLinks	Cayuse	Cayuse	primary	zh	卡尤斯人
+map.wikiLinks	Cayuse	Cayuse	fallback	en	Cayuse people
+map.wikiLinks	Chicaksaw	Chicaksaw	primary	zh	奇克索人
+map.wikiLinks	Chicaksaw	Chicaksaw	fallback	en	Chickasaw
+map.wikiLinks	Chiricahua	Chiricahua	primary	zh	奇里卡瓦阿帕契
+map.wikiLinks	Chiricahua	Chiricahua	fallback	en	Chiricahua
+map.wikiLinks	Chukchi	Chukchi	primary	zh	楚科奇人
+map.wikiLinks	Chukchi	Chukchi	fallback	en	Chukchi people
+map.wikiLinks	Conoy	Conoy	primary	zh	皮斯卡塔韋人
+map.wikiLinks	Conoy	Conoy	fallback	en	Piscataway people
+map.wikiLinks	Costanoan	Costanoan	primary	zh	歐隆尼人
+map.wikiLinks	Costanoan	Costanoan	fallback	en	Ohlone
+map.wikiLinks	Cuba (Spain)	Cuba (Spain)	primary	zh	西屬古巴
+map.wikiLinks	Cuba (Spain)	Cuba (Spain)	fallback	en	Captaincy General of Cuba
+map.wikiLinks	Cusabo	Cusabo	primary	zh	庫薩博人
+map.wikiLinks	Cusabo	Cusabo	fallback	en	Cusabo
+map.wikiLinks	Enets	Enets	primary	zh	埃涅茨人
+map.wikiLinks	Enets	Enets	fallback	en	Enets people
+map.wikiLinks	Eyaq	Eyaq	primary	zh	埃雅克人
+map.wikiLinks	Eyaq	Eyaq	fallback	en	Eyak
+map.wikiLinks	Flathead	Flathead	primary	zh	薩利希人
+map.wikiLinks	Flathead	Flathead	fallback	en	Confederated Salish and Kootenai Tribes
+map.wikiLinks	Florence	Florence	primary	zh	佛羅倫斯共和國
+map.wikiLinks	Florence	Florence	fallback	en	Republic of Florence
+map.wikiLinks	Fox	Fox	primary	zh	梅斯夸基人
+map.wikiLinks	Fox	Fox	fallback	en	Meskwaki
+map.wikiLinks	Gros Ventre	Gros Ventre	primary	zh	格羅斯文特人
+map.wikiLinks	Gros Ventre	Gros Ventre	fallback	en	Gros Ventre
+map.wikiLinks	Jicarilla	Jicarilla	primary	zh	希卡里亞阿帕契
+map.wikiLinks	Jicarilla	Jicarilla	fallback	en	Jicarilla Apache
+map.wikiLinks	Kiowa	Kiowa	primary	zh	基奧瓦人
+map.wikiLinks	Kiowa	Kiowa	fallback	en	Kiowa
+map.wikiLinks	Lenape	Lenape	primary	zh	萊納佩人
+map.wikiLinks	Lenape	Lenape	fallback	en	Lenape
+map.wikiLinks	Mahican	Mahican	primary	zh	馬希坎人
+map.wikiLinks	Mahican	Mahican	fallback	en	Mohican
+map.wikiLinks	Miami	Miami	primary	zh	邁阿密族
+map.wikiLinks	Miami	Miami	fallback	en	Miami people
+map.wikiLinks	Mohave	Mohave	primary	zh	莫哈維人
+map.wikiLinks	Mohave	Mohave	fallback	en	Mojave people
+map.wikiLinks	Mohican	Mohican	primary	zh	馬希坎人
+map.wikiLinks	Mohican	Mohican	fallback	en	Mohican
+map.wikiLinks	Naples	Naples	primary	zh	那不勒斯王國
+map.wikiLinks	Naples	Naples	fallback	en	Kingdom of Naples
+map.wikiLinks	Naskapi Innu	Naskapi Innu	primary	zh	納斯卡皮人
+map.wikiLinks	Naskapi Innu	Naskapi Innu	fallback	en	Naskapi
+map.wikiLinks	Nganasan	Nganasan	primary	zh	恩加納桑人
+map.wikiLinks	Nganasan	Nganasan	fallback	en	Nganasan people
+map.wikiLinks	Northern Paiute	Northern Paiute	primary	zh	北派尤特人
+map.wikiLinks	Northern Paiute	Northern Paiute	fallback	en	Northern Paiute people
+map.wikiLinks	Obiwa	Obiwa	primary	zh	奧吉布瓦人
+map.wikiLinks	Obiwa	Obiwa	fallback	en	Ojibwe
+map.wikiLinks	Omaha	Omaha	primary	zh	奧馬哈族
+map.wikiLinks	Omaha	Omaha	fallback	en	Omaha people
+map.wikiLinks	Oto	Oto	primary	zh	奧托族
+map.wikiLinks	Oto	Oto	fallback	en	Otoe
+map.wikiLinks	Otomies	Otomies	primary	zh	奧托米人
+map.wikiLinks	Otomies	Otomies	fallback	en	Otomi
+map.wikiLinks	Papago	Papago	primary	zh	托霍諾奧德姆人
+map.wikiLinks	Papago	Papago	fallback	en	Tohono Oʼodham
+map.wikiLinks	Pocumtuk	Pocumtuk	primary	zh	波庫姆圖克人
+map.wikiLinks	Pocumtuk	Pocumtuk	fallback	en	Pocumtuc
+map.wikiLinks	Tepehuane	Tepehuane	primary	zh	特佩瓦人
+map.wikiLinks	Tepehuane	Tepehuane	fallback	en	Tepehuán
+map.wikiLinks	Thompson	Thompson	primary	zh	尼拉卡帕穆人
+map.wikiLinks	Thompson	Thompson	fallback	en	Nlakaʼpamux
+map.wikiLinks	Umatilla	Umatilla	primary	zh	尤馬蒂拉人
+map.wikiLinks	Umatilla	Umatilla	fallback	en	Umatilla people
+map.wikiLinks	Walapai	Walapai	primary	zh	瓦拉派人
+map.wikiLinks	Walapai	Walapai	fallback	en	Hualapai
+map.wikiLinks	Wappynger	Wappynger	primary	zh	瓦平格人
+map.wikiLinks	Wappynger	Wappynger	fallback	en	Wappinger
+map.wikiLinks	Winebago	Winebago	primary	zh	霍-丘克人
+map.wikiLinks	Winebago	Winebago	fallback	en	Ho-Chunk
+map.wikiLinks	Ava	Ava	primary	zh	阿瓦王朝
+map.wikiLinks	Ava	Ava	fallback	en	Ava Kingdom
+map.wikiLinks	Virginia	Virginia	primary	zh	維吉尼亞殖民地
+map.wikiLinks	Virginia	Virginia	fallback	en	Colony of Virginia
+map.wikiLinks	Sahtu	Sahtu	primary	zh	薩赫圖人
+map.wikiLinks	Sahtu	Sahtu	fallback	en	Sahtu
+map.wikiLinks	Assam	Assam	primary	zh	阿薩姆王國
+map.wikiLinks	Assam	Assam	fallback	en	Ahom kingdom
+map.wikiLinks	United States of America	United States of America	primary	zh	美國
+map.wikiLinks	United States of America	United States of America	fallback	en	United States
+map.wikiLinks	Vice-Royalty of New Granada	Vice-Royalty of New Granada	primary	zh	新格拉納達總督區
+map.wikiLinks	Vice-Royalty of New Granada	Vice-Royalty of New Granada	fallback	en	Viceroyalty of New Granada
+map.wikiLinks	Viceroyalty of the Río de la Plata	Viceroyalty of the Río de la Plata	primary	zh	拉普拉塔總督區
+map.wikiLinks	Viceroyalty of the Río de la Plata	Viceroyalty of the Río de la Plata	fallback	en	Viceroyalty of the Río de la Plata
+map.wikiLinks	Waldeck	Waldeck	primary	zh	瓦爾德克和皮爾蒙特
+map.wikiLinks	Waldeck	Waldeck	fallback	en	Waldeck and Pyrmont
+map.wikiLinks	Württemberg	Württemberg	primary	zh	符騰堡王國
+map.wikiLinks	Württemberg	Württemberg	fallback	en	Kingdom of Württemberg
+map.wikiLinks	Kuril Islands	Kuril Islands	primary	zh	千島群島
+map.wikiLinks	Kuril Islands	Kuril Islands	fallback	en	Kuril Islands
+map.wikiLinks	Buganda	Buganda	primary	zh	布干達王國
+map.wikiLinks	Buganda	Buganda	fallback	en	Buganda
+map.wikiLinks	Bunyoro	Bunyoro	primary	zh	布尼奧羅
+map.wikiLinks	Bunyoro	Bunyoro	fallback	en	Bunyoro
+map.wikiLinks	Sweden–Norway	Sweden–Norway	primary	zh	瑞典-挪威聯合王國
+map.wikiLinks	Sweden–Norway	Sweden–Norway	fallback	en	Sweden–Norway
+map.wikiLinks	Angola (Portugal)	Angola (Portugal)	primary	zh	葡屬安哥拉
+map.wikiLinks	Angola (Portugal)	Angola (Portugal)	fallback	en	Portuguese Angola
+map.wikiLinks	Arabia	Arabia	primary	zh	阿拉伯半島
+map.wikiLinks	Arabia	Arabia	fallback	en	Arabian Peninsula
+map.wikiLinks	Barotse	Barotse	primary	zh	巴羅策蘭
+map.wikiLinks	Barotse	Barotse	fallback	en	Barotseland
+map.wikiLinks	Borgu States	Borgu States	primary	zh	博爾古
+map.wikiLinks	Borgu States	Borgu States	fallback	en	Borgu
+map.wikiLinks	Bosnia-Herzegovina	Bosnia-Herzegovina	primary	zh	波士尼亞和赫塞哥維納
+map.wikiLinks	Bosnia-Herzegovina	Bosnia-Herzegovina	fallback	en	Bosnia and Herzegovina
+map.wikiLinks	Calabar	Calabar	primary	zh	卡拉巴爾王國
+map.wikiLinks	Calabar	Calabar	fallback	en	Kingdom of Calabar
+map.wikiLinks	Dutch Guiana	Dutch Guiana	primary	zh	荷屬圭亞那
+map.wikiLinks	Dutch Guiana	Dutch Guiana	fallback	en	Dutch Guiana
+map.wikiLinks	Futa Jalon	Futa Jalon	primary	zh	富塔賈隆伊瑪目國
+map.wikiLinks	Futa Jalon	Futa Jalon	fallback	en	Imamate of Futa Jallon
+map.wikiLinks	Futa Toro	Futa Toro	primary	zh	富塔托羅
+map.wikiLinks	Futa Toro	Futa Toro	fallback	en	Futa Toro
+map.wikiLinks	Griqualand West	Griqualand West	primary	zh	西格里夸蘭
+map.wikiLinks	Griqualand West	Griqualand West	fallback	en	Griqualand West
+map.wikiLinks	Imerina	Imerina	primary	zh	伊默里納王國
+map.wikiLinks	Imerina	Imerina	fallback	en	Merina Kingdom
+map.wikiLinks	Kuba	Kuba	primary	zh	庫巴王國
+map.wikiLinks	Kuba	Kuba	fallback	en	Kuba Kingdom
+map.wikiLinks	Natal	Natal	primary	zh	納塔爾殖民地
+map.wikiLinks	Natal	Natal	fallback	en	Colony of Natal
+map.wikiLinks	Ndebele	Ndebele	primary	zh	北恩德貝勒人
+map.wikiLinks	Ndebele	Ndebele	fallback	en	Northern Ndebele people
+map.wikiLinks	Netherlands Indies	Netherlands Indies	primary	zh	荷屬東印度
+map.wikiLinks	Netherlands Indies	Netherlands Indies	fallback	en	Dutch East Indies
+map.wikiLinks	New South Wales (UK)	New South Wales (UK)	primary	zh	新南威爾斯殖民地
+map.wikiLinks	New South Wales (UK)	New South Wales (UK)	fallback	en	Colony of New South Wales
+map.wikiLinks	Northern Territory (UK)	Northern Territory (UK)	primary	zh	北領地
+map.wikiLinks	Northern Territory (UK)	Northern Territory (UK)	fallback	en	Northern Territory
+map.wikiLinks	Orange Free State	Orange Free State	primary	zh	奧蘭治自由邦
+map.wikiLinks	Orange Free State	Orange Free State	fallback	en	Orange Free State
+map.wikiLinks	Ovimbundu	Ovimbundu	primary	zh	奧文本杜人
+map.wikiLinks	Ovimbundu	Ovimbundu	fallback	en	Ovimbundu
+map.wikiLinks	Queensland (UK)	Queensland (UK)	primary	zh	昆士蘭殖民地
+map.wikiLinks	Queensland (UK)	Queensland (UK)	fallback	en	Colony of Queensland
+map.wikiLinks	Shona	Shona	primary	zh	紹納人
+map.wikiLinks	Shona	Shona	fallback	en	Shona people
+map.wikiLinks	South Australia (UK)	South Australia (UK)	primary	zh	南澳大利亞殖民地
+map.wikiLinks	South Australia (UK)	South Australia (UK)	fallback	en	Colony of South Australia
+map.wikiLinks	Spanish Guinea	Spanish Guinea	primary	zh	西屬幾內亞
+map.wikiLinks	Spanish Guinea	Spanish Guinea	fallback	en	Spanish Guinea
+map.wikiLinks	Sultinate of Zanzibar	Sultinate of Zanzibar	primary	zh	桑給巴爾蘇丹國
+map.wikiLinks	Sultinate of Zanzibar	Sultinate of Zanzibar	fallback	en	Sultanate of Zanzibar
+map.wikiLinks	Transvaal	Transvaal	primary	zh	德蘭士瓦共和國
+map.wikiLinks	Transvaal	Transvaal	fallback	en	South African Republic
+map.wikiLinks	Trucial Oman	Trucial Oman	primary	zh	特魯西爾諸國
+map.wikiLinks	Trucial Oman	Trucial Oman	fallback	en	Trucial States
+map.wikiLinks	Victoria (UK)	Victoria (UK)	primary	zh	維多利亞殖民地
+map.wikiLinks	Victoria (UK)	Victoria (UK)	fallback	en	Colony of Victoria
+map.wikiLinks	Western Australia (UK)	Western Australia (UK)	primary	zh	西澳大利亞殖民地
+map.wikiLinks	Western Australia (UK)	Western Australia (UK)	fallback	en	Colony of Western Australia
+map.wikiLinks	Yeke	Yeke	primary	zh	耶克王國
+map.wikiLinks	Yeke	Yeke	fallback	en	Yeke Kingdom
+map.wikiLinks	Zululand	Zululand	primary	zh	祖魯王國
+map.wikiLinks	Zululand	Zululand	fallback	en	Zulu Kingdom
+map.wikiLinks	Arabia (Nejd)	Arabia (Nejd)	primary	zh	內志與哈薩酋長國
+map.wikiLinks	Arabia (Nejd)	Arabia (Nejd)	fallback	en	Emirate of Nejd and Hasa
+map.wikiLinks	British Somaliland	British Somaliland	primary	zh	英屬索馬利蘭
+map.wikiLinks	British Somaliland	British Somaliland	fallback	en	British Somaliland
+map.wikiLinks	French Equatorial Africa	French Equatorial Africa	primary	zh	法屬赤道非洲
+map.wikiLinks	French Equatorial Africa	French Equatorial Africa	fallback	en	French Equatorial Africa
+map.wikiLinks	French West Africa	French West Africa	primary	zh	法屬西非
+map.wikiLinks	French West Africa	French West Africa	fallback	en	French West Africa
+map.wikiLinks	Gold Coast	Gold Coast	primary	zh	英屬黃金海岸
+map.wikiLinks	Gold Coast	Gold Coast	fallback	en	Gold Coast (British colony)
+map.wikiLinks	Madagascar (France)	Madagascar (France)	primary	zh	法屬馬達加斯加
+map.wikiLinks	Madagascar (France)	Madagascar (France)	fallback	en	Malagasy Protectorate
+map.wikiLinks	Rio De Oro	Rio De Oro	primary	zh	黃金河
+map.wikiLinks	Rio De Oro	Rio De Oro	fallback	en	Río de Oro
+map.wikiLinks	Spanish Sahara	Spanish Sahara	primary	zh	西屬撒哈拉
+map.wikiLinks	Spanish Sahara	Spanish Sahara	fallback	en	Spanish Sahara
+map.wikiLinks	Xinjiang	Xinjiang	primary	zh	新疆
+map.wikiLinks	Xinjiang	Xinjiang	fallback	en	Xinjiang
+map.wikiLinks	Dominion of Newfoundland	Dominion of Newfoundland	primary	zh	紐芬蘭自治領
+map.wikiLinks	Dominion of Newfoundland	Dominion of Newfoundland	fallback	en	Dominion of Newfoundland
+map.wikiLinks	Far Eastern SSR	Far Eastern SSR	primary	zh	遠東共和國
+map.wikiLinks	Far Eastern SSR	Far Eastern SSR	fallback	en	Far Eastern Republic
+map.wikiLinks	French Cameroons	French Cameroons	primary	zh	法屬喀麥隆
+map.wikiLinks	French Cameroons	French Cameroons	fallback	en	French Cameroon
+map.wikiLinks	French Somaliland	French Somaliland	primary	zh	法屬索馬利蘭
+map.wikiLinks	French Somaliland	French Somaliland	fallback	en	French Somaliland
+map.wikiLinks	Hail	Hail	primary	zh	哈伊勒酋長國
+map.wikiLinks	Hail	Hail	fallback	en	Emirate of Jabal Shammar
+map.wikiLinks	Libya (IT)	Libya (IT)	primary	zh	義屬利比亞
+map.wikiLinks	Libya (IT)	Libya (IT)	fallback	en	Italian Libya
+map.wikiLinks	Manchuria	Manchuria	primary	zh	滿洲
+map.wikiLinks	Manchuria	Manchuria	fallback	en	Manchuria
+map.wikiLinks	Muscat and Oman	Muscat and Oman	primary	zh	馬斯喀特和阿曼
+map.wikiLinks	Muscat and Oman	Muscat and Oman	fallback	en	Muscat and Oman
+map.wikiLinks	Rwanda (Belgium)	Rwanda (Belgium)	primary	zh	盧安達-烏隆地
+map.wikiLinks	Rwanda (Belgium)	Rwanda (Belgium)	fallback	en	Ruanda-Urundi
+map.wikiLinks	Syria (France)	Syria (France)	primary	zh	法屬敘利亞託管地
+map.wikiLinks	Syria (France)	Syria (France)	fallback	en	Mandate for Syria and the Lebanon
+map.wikiLinks	Union of South Africa	Union of South Africa	primary	zh	南非聯邦
+map.wikiLinks	Union of South Africa	Union of South Africa	fallback	en	Union of South Africa
+map.wikiLinks	Zaire (Belgium)	Zaire (Belgium)	primary	zh	比屬剛果
+map.wikiLinks	Zaire (Belgium)	Zaire (Belgium)	fallback	en	Belgian Congo
+map.wikiLinks	Mozambique (Portugal)	Mozambique (Portugal)	primary	zh	葡屬莫三比克
+map.wikiLinks	Mozambique (Portugal)	Mozambique (Portugal)	fallback	en	Portuguese Mozambique
+map.wikiLinks	Northern Rhodesia	Northern Rhodesia	primary	zh	北羅德西亞
+map.wikiLinks	Northern Rhodesia	Northern Rhodesia	fallback	en	Northern Rhodesia
+map.wikiRules	Abyssinia[0]	Abyssinia	primary	zh	衣索比亞帝國
+map.wikiRules	Abyssinia[0]	Abyssinia	fallback	en	Ethiopian Empire
+map.wikiRules	Algeria (FR)[0]	Algeria (FR)	primary	zh	法屬阿爾及利亞
+map.wikiRules	Algeria (FR)[0]	Algeria (FR)	fallback	en	French Algeria
+map.wikiRules	Algeria (France)[0]	Algeria (France)	primary	zh	法屬阿爾及利亞
+map.wikiRules	Algeria (France)[0]	Algeria (France)	fallback	en	French Algeria
+map.wikiRules	Annam[0]	Annam	primary	zh	大瞿越
+map.wikiRules	Annam[0]	Annam	fallback	en	Đại Cồ Việt
+map.wikiRules	Annam[1]	Annam	primary	zh	安南保護國
+map.wikiRules	Annam[1]	Annam	fallback	en	Annam (French protectorate)
+map.wikiRules	Annam[2]	Annam	primary	zh	越南阮朝
+map.wikiRules	Annam[2]	Annam	fallback	en	Nguyễn dynasty
+map.wikiRules	Annam[3]	Annam	primary	zh	大越
+map.wikiRules	Annam[3]	Annam	fallback	en	Đại Việt
+map.wikiRules	Austria[0]	Austria	primary	zh	奧地利聯邦國
+map.wikiRules	Austria[0]	Austria	fallback	en	Federal State of Austria
+map.wikiRules	Austria[1]	Austria	primary	zh	奧地利第一共和國
+map.wikiRules	Austria[1]	Austria	fallback	en	First Austrian Republic
+map.wikiRules	Austria[2]	Austria	primary	zh	奧地利
+map.wikiRules	Austria[2]	Austria	fallback	en	Austria
+map.wikiRules	Austria Hungary[0]	Austria Hungary	primary	zh	奧匈帝國
+map.wikiRules	Austria Hungary[0]	Austria Hungary	fallback	en	Austria-Hungary
+map.wikiRules	Austrian Empire[0]	Austrian Empire	primary	zh	奧地利帝國
+map.wikiRules	Austrian Empire[0]	Austrian Empire	fallback	en	Austrian Empire
+map.wikiRules	Austro-Hungarian Empire[0]	Austro-Hungarian Empire	primary	zh	奧匈帝國
+map.wikiRules	Austro-Hungarian Empire[0]	Austro-Hungarian Empire	fallback	en	Austria-Hungary
+map.wikiRules	Burma[0]	Burma	primary	zh	緬甸
+map.wikiRules	Burma[0]	Burma	fallback	en	Myanmar
+map.wikiRules	Burma[1]	Burma	primary	zh	英屬緬甸
+map.wikiRules	Burma[1]	Burma	fallback	en	British rule in Burma
+map.wikiRules	Burma[2]	Burma	primary	zh	貢榜王朝
+map.wikiRules	Burma[2]	Burma	fallback	en	Konbaung dynasty
+map.wikiRules	China[0]	China	primary	zh	中華民國大陸時期
+map.wikiRules	China[0]	China	fallback	en	Republic of China (1912–1949)
+map.wikiRules	China[1]	China	primary	zh	中華人民共和國
+map.wikiRules	China[1]	China	fallback	en	China
+map.wikiRules	Cochin China[0]	Cochin China	primary	zh	法屬交趾支那
+map.wikiRules	Cochin China[0]	Cochin China	fallback	en	Cochinchina
+map.wikiRules	Congo[0]	Congo	primary	zh	剛果民主共和國
+map.wikiRules	Congo[0]	Congo	fallback	en	Democratic Republic of the Congo
+map.wikiRules	Congo[1]	Congo	primary	zh	剛果王國
+map.wikiRules	Congo[1]	Congo	fallback	en	Kingdom of Kongo
+map.wikiRules	Denmark[0]	Denmark	primary	zh	丹麥王國
+map.wikiRules	Denmark[0]	Denmark	fallback	en	Kingdom of Denmark
+map.wikiRules	Dutch Republic[0]	Dutch Republic	primary	zh	荷蘭共和國
+map.wikiRules	Dutch Republic[0]	Dutch Republic	fallback	en	Dutch Republic
+map.wikiRules	Egypt[0]	Egypt	primary	zh	埃及蘇丹國
+map.wikiRules	Egypt[0]	Egypt	fallback	en	Sultanate of Egypt
+map.wikiRules	Egypt[1]	Egypt	primary	zh	埃及王國
+map.wikiRules	Egypt[1]	Egypt	fallback	en	Kingdom of Egypt
+map.wikiRules	Egypt[2]	Egypt	primary	zh	埃及
+map.wikiRules	Egypt[2]	Egypt	fallback	en	Egypt
+map.wikiRules	Egypt[3]	Egypt	primary	zh	穆罕默德·阿里王朝
+map.wikiRules	Egypt[3]	Egypt	fallback	en	Muhammad Ali dynasty
+map.wikiRules	Egypt[4]	Egypt	primary	zh	埃及省
+map.wikiRules	Egypt[4]	Egypt	fallback	en	Egypt Eyalet
+map.wikiRules	Egypt[5]	Egypt	primary	zh	古埃及
+map.wikiRules	Egypt[5]	Egypt	fallback	en	Ancient Egypt
+map.wikiRules	Empire of Japan[0]	Empire of Japan	primary	zh	大日本帝國
+map.wikiRules	Empire of Japan[0]	Empire of Japan	fallback	en	Empire of Japan
+map.wikiRules	England[0]	England	primary	zh	英格蘭王國
+map.wikiRules	England[0]	England	fallback	en	Kingdom of England
+map.wikiRules	Ethiopia[0]	Ethiopia	primary	zh	衣索比亞
+map.wikiRules	Ethiopia[0]	Ethiopia	fallback	en	Ethiopia
+map.wikiRules	Ethiopia[1]	Ethiopia	primary	zh	衣索比亞帝國
+map.wikiRules	Ethiopia[1]	Ethiopia	fallback	en	Ethiopian Empire
+map.wikiRules	France[0]	France	primary	zh	法蘭西第一共和國
+map.wikiRules	France[0]	France	fallback	en	French First Republic
+map.wikiRules	France[1]	France	primary	zh	波旁復辟
+map.wikiRules	France[1]	France	fallback	en	Bourbon Restoration in France
+map.wikiRules	France[2]	France	primary	zh	法蘭西共和國臨時政府
+map.wikiRules	France[2]	France	fallback	en	Provisional Government of the French Republic
+map.wikiRules	France[3]	France	primary	zh	法國
+map.wikiRules	France[3]	France	fallback	en	France
+map.wikiRules	France[4]	France	primary	zh	法蘭西第三共和國
+map.wikiRules	France[4]	France	fallback	en	French Third Republic
+map.wikiRules	France[5]	France	primary	zh	法蘭西王國
+map.wikiRules	France[5]	France	fallback	en	Kingdom of France
+map.wikiRules	Germany[0]	Germany	primary	zh	納粹德國
+map.wikiRules	Germany[0]	Germany	fallback	en	Nazi Germany
+map.wikiRules	Germany[1]	Germany	primary	zh	威瑪共和國
+map.wikiRules	Germany[1]	Germany	fallback	en	Weimar Republic
+map.wikiRules	Germany[2]	Germany	primary	zh	德國
+map.wikiRules	Germany[2]	Germany	fallback	en	Germany
+map.wikiRules	Germany[3]	Germany	primary	zh	德意志帝國
+map.wikiRules	Germany[3]	Germany	fallback	en	German Empire
+map.wikiRules	Hungary[0]	Hungary	primary	zh	匈牙利
+map.wikiRules	Hungary[0]	Hungary	fallback	en	Hungary
+map.wikiRules	Hungary[1]	Hungary	primary	zh	匈牙利王國 (1920年—1946年)
+map.wikiRules	Hungary[1]	Hungary	fallback	en	Kingdom of Hungary (1920–1946)
+map.wikiRules	Hungary[2]	Hungary	primary	zh	匈牙利人民共和國
+map.wikiRules	Hungary[2]	Hungary	fallback	en	Hungarian People's Republic
+map.wikiRules	Hungary[3]	Hungary	primary	zh	匈牙利王國
+map.wikiRules	Hungary[3]	Hungary	fallback	en	Kingdom of Hungary
+map.wikiRules	Imperial Japan[0]	Imperial Japan	primary	zh	大日本帝國
+map.wikiRules	Imperial Japan[0]	Imperial Japan	fallback	en	Empire of Japan
+map.wikiRules	India[0]	India	primary	zh	印度
+map.wikiRules	India[0]	India	fallback	en	India
+map.wikiRules	India[1]	India	primary	zh	英屬印度
+map.wikiRules	India[1]	India	fallback	en	British Raj
+map.wikiRules	India[2]	India	primary	zh	英國東印度公司治下的印度
+map.wikiRules	India[2]	India	fallback	en	Company rule in India
+map.wikiRules	Iran[0]	Iran	primary	zh	伊朗
+map.wikiRules	Iran[0]	Iran	fallback	en	Iran
+map.wikiRules	Iran[1]	Iran	primary	zh	巴列維王朝
+map.wikiRules	Iran[1]	Iran	fallback	en	Pahlavi Iran
+map.wikiRules	Italy[0]	Italy	primary	zh	義大利
+map.wikiRules	Italy[0]	Italy	fallback	en	Italy
+map.wikiRules	Italy[1]	Italy	primary	zh	義大利王國
+map.wikiRules	Italy[1]	Italy	fallback	en	Kingdom of Italy
+map.wikiRules	Japan[0]	Japan	primary	zh	日本
+map.wikiRules	Japan[0]	Japan	fallback	en	Japan
+map.wikiRules	Japan[1]	Japan	primary	zh	室町時代
+map.wikiRules	Japan[1]	Japan	fallback	en	Muromachi period
+map.wikiRules	Japan[2]	Japan	primary	zh	江戶時代
+map.wikiRules	Japan[2]	Japan	fallback	en	Edo period
+map.wikiRules	Japan[3]	Japan	primary	zh	平安時代
+map.wikiRules	Japan[3]	Japan	fallback	en	Heian period
+map.wikiRules	Japan (USA)[0]	Japan (USA)	primary	zh	盟軍佔領日本
+map.wikiRules	Japan (USA)[0]	Japan (USA)	fallback	en	Occupation of Japan
+map.wikiRules	Japan (Warring States)[0]	Japan (Warring States)	primary	zh	日本戰國時代
+map.wikiRules	Japan (Warring States)[0]	Japan (Warring States)	fallback	en	Sengoku period
+map.wikiRules	Korea[0]	Korea	primary	zh	大韓帝國
+map.wikiRules	Korea[0]	Korea	fallback	en	Korean Empire
+map.wikiRules	Korea[1]	Korea	primary	zh	高麗
+map.wikiRules	Korea[1]	Korea	fallback	en	Goryeo
+map.wikiRules	Korea[2]	Korea	primary	zh	朝鮮王朝
+map.wikiRules	Korea[2]	Korea	fallback	en	Joseon
+map.wikiRules	Korea (USA)[0]	Korea (USA)	primary	zh	駐韓美國陸軍司令部軍政廳
+map.wikiRules	Korea (USA)[0]	Korea (USA)	fallback	en	United States Army Military Government in Korea
+map.wikiRules	Korea (USSR)[0]	Korea (USSR)	primary	zh	蘇聯民政廳
+map.wikiRules	Korea (USSR)[0]	Korea (USSR)	fallback	en	Soviet Civil Administration
+map.wikiRules	Korea, Democratic People's Republic of[0]	Korea, Democratic People's Republic of	primary	zh	朝鮮民主主義人民共和國
+map.wikiRules	Korea, Democratic People's Republic of[0]	Korea, Democratic People's Republic of	fallback	en	North Korea
+map.wikiRules	Korea, Republic of[0]	Korea, Republic of	primary	zh	大韓民國
+map.wikiRules	Korea, Republic of[0]	Korea, Republic of	fallback	en	South Korea
+map.wikiRules	Morocco[0]	Morocco	primary	zh	法屬摩洛哥
+map.wikiRules	Morocco[0]	Morocco	fallback	en	French protectorate in Morocco
+map.wikiRules	Morocco[1]	Morocco	primary	zh	摩洛哥
+map.wikiRules	Morocco[1]	Morocco	fallback	en	Morocco
+map.wikiRules	Morocco[2]	Morocco	primary	zh	阿拉維王朝
+map.wikiRules	Morocco[2]	Morocco	fallback	en	Alawi dynasty
+map.wikiRules	Netherlands[0]	Netherlands	primary	zh	荷蘭王國
+map.wikiRules	Netherlands[0]	Netherlands	fallback	en	Kingdom of the Netherlands
+map.wikiRules	Netherlands[1]	Netherlands	primary	zh	荷蘭共和國
+map.wikiRules	Netherlands[1]	Netherlands	fallback	en	Dutch Republic
+map.wikiRules	Norway[0]	Norway	primary	zh	挪威王國
+map.wikiRules	Norway[0]	Norway	fallback	en	Norway
+map.wikiRules	Persia[0]	Persia	primary	zh	卡扎爾王朝
+map.wikiRules	Persia[0]	Persia	fallback	en	Qajar Iran
+map.wikiRules	Persia[1]	Persia	primary	zh	薩珊王朝
+map.wikiRules	Persia[1]	Persia	fallback	en	Sasanian Empire
+map.wikiRules	Poland[0]	Poland	primary	zh	波蘭
+map.wikiRules	Poland[0]	Poland	fallback	en	Poland
+map.wikiRules	Poland[1]	Poland	primary	zh	波蘭第二共和國
+map.wikiRules	Poland[1]	Poland	fallback	en	Second Polish Republic
+map.wikiRules	Poland[2]	Poland	primary	zh	波蘭人民共和國
+map.wikiRules	Poland[2]	Poland	fallback	en	Polish People's Republic
+map.wikiRules	Poland[3]	Poland	primary	zh	波蘭立陶宛聯邦
+map.wikiRules	Poland[3]	Poland	fallback	en	Polish–Lithuanian Commonwealth
+map.wikiRules	Poland[4]	Poland	primary	zh	波蘭王國
+map.wikiRules	Poland[4]	Poland	fallback	en	Kingdom of Poland
+map.wikiRules	Portugal[0]	Portugal	primary	zh	葡萄牙第一共和國
+map.wikiRules	Portugal[0]	Portugal	fallback	en	First Portuguese Republic
+map.wikiRules	Portugal[1]	Portugal	primary	zh	葡萄牙
+map.wikiRules	Portugal[1]	Portugal	fallback	en	Portugal
+map.wikiRules	Portugal[2]	Portugal	primary	zh	新國家 (葡萄牙)
+map.wikiRules	Portugal[2]	Portugal	fallback	en	Estado Novo (Portugal)
+map.wikiRules	Portugal[3]	Portugal	primary	zh	葡萄牙王國
+map.wikiRules	Portugal[3]	Portugal	fallback	en	Kingdom of Portugal
+map.wikiRules	Prussia[0]	Prussia	primary	zh	普魯士公國
+map.wikiRules	Prussia[0]	Prussia	fallback	en	Duchy of Prussia
+map.wikiRules	Prussia[1]	Prussia	primary	zh	普魯士王國
+map.wikiRules	Prussia[1]	Prussia	fallback	en	Kingdom of Prussia
+map.wikiRules	Scotland[0]	Scotland	primary	zh	蘇格蘭王國
+map.wikiRules	Scotland[0]	Scotland	fallback	en	Kingdom of Scotland
+map.wikiRules	Shogun Japan (Kamakura)[0]	Shogun Japan (Kamakura)	primary	zh	鎌倉幕府
+map.wikiRules	Shogun Japan (Kamakura)[0]	Shogun Japan (Kamakura)	fallback	en	Kamakura shogunate
+map.wikiRules	Siam[0]	Siam	primary	zh	拉達那哥欣王國
+map.wikiRules	Siam[0]	Siam	fallback	en	Rattanakosin Kingdom
+map.wikiRules	Spain[0]	Spain	primary	zh	西班牙第二共和國
+map.wikiRules	Spain[0]	Spain	fallback	en	Second Spanish Republic
+map.wikiRules	Spain[1]	Spain	primary	zh	西班牙
+map.wikiRules	Spain[1]	Spain	fallback	en	Spain
+map.wikiRules	Spain[2]	Spain	primary	zh	佛朗哥統治時期
+map.wikiRules	Spain[2]	Spain	fallback	en	Francoist Spain
+map.wikiRules	Spain[3]	Spain	primary	zh	西班牙復辟
+map.wikiRules	Spain[3]	Spain	fallback	en	Restoration (Spain)
+map.wikiRules	Spain[4]	Spain	primary	zh	西班牙王國
+map.wikiRules	Spain[4]	Spain	fallback	en	Kingdom of Spain
+map.wikiRules	Spain[5]	Spain	primary	zh	哈布斯堡西班牙
+map.wikiRules	Spain[5]	Spain	fallback	en	Habsburg Spain
+map.wikiRules	Sweden[0]	Sweden	primary	zh	瑞典王國
+map.wikiRules	Sweden[0]	Sweden	fallback	en	Sweden
+map.wikiRules	Thailand[0]	Thailand	primary	zh	泰國
+map.wikiRules	Thailand[0]	Thailand	fallback	en	Thailand
+map.wikiRules	United Kingdom[0]	United Kingdom	primary	zh	英國
+map.wikiRules	United Kingdom[0]	United Kingdom	fallback	en	United Kingdom
+map.wikiRules	United Kingdom[1]	United Kingdom	primary	zh	大不列顛王國
+map.wikiRules	United Kingdom[1]	United Kingdom	fallback	en	Kingdom of Great Britain
+map.wikiRules	United Kingdom[2]	United Kingdom	primary	zh	大不列顛及愛爾蘭聯合王國
+map.wikiRules	United Kingdom[2]	United Kingdom	fallback	en	United Kingdom of Great Britain and Ireland
+map.wikiRules	Ryazan[0]	Ryazan	primary	zh	梁赞大公国
+map.wikiRules	Ryazan[0]	Ryazan	fallback	en	Grand Duchy of Ryazan
+map.wikiRules	Hainan[0]	Hainan	primary	zh	海南島
+map.wikiRules	Hainan[0]	Hainan	fallback	en	Hainan
+map.wikiRules	Arakan[0]	Arakan	primary	zh	若開邦
+map.wikiRules	Arakan[0]	Arakan	fallback	en	Arakan
+map.wikiRules	Kandy[0]	Kandy	primary	zh	康提王國
+map.wikiRules	Kandy[0]	Kandy	fallback	en	Kingdom of Kandy
+map.wikiRules	Algiers[0]	Algiers	primary	zh	阿爾及爾攝政國
+map.wikiRules	Algiers[0]	Algiers	fallback	en	Regency of Algiers
+map.wikiRules	Tunis[0]	Tunis	primary	zh	突尼斯攝政國
+map.wikiRules	Tunis[0]	Tunis	fallback	en	Beylik of Tunis
+map.wikiRules	Sardinia[0]	Sardinia	primary	zh	薩丁尼亞王國
+map.wikiRules	Sardinia[0]	Sardinia	fallback	en	Kingdom of Sardinia
+map.wikiRules	Sicily[0]	Sicily	primary	zh	西西里王國
+map.wikiRules	Sicily[0]	Sicily	fallback	en	Kingdom of Sicily
+map.wikiRules	Bavaria[0]	Bavaria	primary	zh	巴伐利亞選侯國
+map.wikiRules	Bavaria[0]	Bavaria	fallback	en	Electorate of Bavaria
+map.wikiRules	Saxony[0]	Saxony	primary	zh	薩克森選侯國
+map.wikiRules	Saxony[0]	Saxony	fallback	en	Electorate of Saxony

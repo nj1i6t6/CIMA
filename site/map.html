@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>CIMA 歷史疆界地圖｜Historical Borders Map</title>
+<meta name="description" content="可縮放平移的互動歷史疆界地圖，透過 53 個時間快照觀察世界政治版圖、遷徙、貿易與氣候事件的流動。">
+<meta name="keywords" content="CIMA, Civilization Myth Atlas, 文明時間線, 世界神話, 歷史地圖, 歷史疆界, world mythology, historical borders map, civilization timeline, deep time, 神話時間線">
+<meta name="author" content="蘇柏誠">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#132321">
+<meta name="application-name" content="CIMA">
+<meta name="apple-mobile-web-app-title" content="CIMA">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://cima.nj1i6t6.com/map.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://cima.nj1i6t6.com/map.html">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CIMA">
+<meta property="og:title" content="CIMA 歷史疆界地圖｜Historical Borders Map">
+<meta property="og:description" content="可縮放平移的互動歷史疆界地圖，透過 53 個時間快照觀察世界政治版圖、遷徙、貿易與氣候事件的流動。">
+<meta property="og:url" content="https://cima.nj1i6t6.com/map.html">
+<meta property="og:image" content="https://cima.nj1i6t6.com/assets/img/cima-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CIMA 歷史疆界地圖｜Historical Borders Map">
+<meta name="twitter:description" content="可縮放平移的互動歷史疆界地圖，透過 53 個時間快照觀察世界政治版圖、遷徙、貿易與氣候事件的流動。">
+<meta name="twitter:image" content="https://cima.nj1i6t6.com/assets/img/cima-og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CIMA 歷史疆界地圖｜Historical Borders Map","description":"可縮放平移的互動歷史疆界地圖，透過 53 個時間快照觀察世界政治版圖、遷徙、貿易與氣候事件的流動。","url":"https://cima.nj1i6t6.com/map.html","inLanguage":"zh-Hant","isPartOf":{"@type":"WebSite","name":"CIMA","url":"https://cima.nj1i6t6.com/"},"creator":{"@type":"Person","name":"蘇柏誠","url":"https://蘇柏誠.com/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/leaflet.css"/>
+<link rel="stylesheet" href="assets/css/base.css"/>
+<style>
+  html,body{height:100%}
+  body{display:flex;flex-direction:column;min-height:100vh}
+  .page-head{background:var(--deep);color:#e9efe8;position:relative;overflow:hidden;flex:none}
+  .page-head .wrap{padding:18px 20px 14px}
+  .page-head h1{font-family:var(--font-display);font-weight:600;font-size:clamp(22px,3.2vw,32px);letter-spacing:-.02em;margin:4px 0 4px;color:#f2f6ef}
+  .page-head p{margin:0;color:#c3cfc6;max-width:820px;font-size:14px}
+
+  .map-wrap{flex:1;display:flex;flex-direction:column;min-height:0;position:relative}
+  #map{flex:1;min-height:480px;background:var(--deep);z-index:1}
+  .leaflet-container{background:#0e1b1a;font-family:var(--font-body)}
+  .leaflet-interactive:focus{outline:none}
+  .era-card .cap{display:flex;align-items:center;gap:8px}
+  .era-card .cap b{flex:1}
+  .era-card .clp{border:0;background:transparent;cursor:pointer;color:var(--muted);font-size:14px;line-height:1;padding:2px 4px;border-radius:6px}
+  .era-card .clp:hover{background:var(--surface-2)}
+  .era-card .foldable{overflow:hidden;transition:max-height .25s ease,opacity .2s;max-height:200px;opacity:1}
+  .era-card.collapsed .foldable{max-height:0;opacity:0}
+
+  /* floating name label */
+  .maplabel{position:absolute;z-index:600;pointer-events:none;transform:translate(-50%,calc(-100% - 14px));
+    background:color-mix(in srgb,var(--deep) 92%,transparent);color:#eef3ec;border:1px solid rgba(255,255,255,.16);
+    padding:7px 11px;border-radius:10px;font-size:13px;max-width:250px;box-shadow:0 8px 22px rgba(0,0,0,.4);opacity:0;transition:opacity .1s}
+  .maplabel .nm{font-weight:600;font-size:13.5px}
+  .maplabel .en{font-family:var(--font-mono);font-size:10.5px;color:#8fb9ad;margin-left:6px;font-weight:400}
+  .maplabel .desc{display:block;margin-top:3px;font-size:11.5px;line-height:1.45;color:#c4d3ca;white-space:normal}
+  .maplabel.muted .nm{color:#9fb0a8;font-weight:500}
+  .maplabel.on{opacity:1}
+
+  /* era caption card */
+  .era-card{position:absolute;left:16px;top:16px;z-index:600;max-width:min(320px,72vw);
+    background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(6px);
+    border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow-soft)}
+  .era-card .yr{font-family:var(--font-mono);font-size:13px;color:var(--verd);font-weight:600}
+  .era-card b{font-family:var(--font-display);font-size:19px;display:block;margin:2px 0 4px}
+  .era-card p{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.55}
+  .era-card .cnt{margin-top:7px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+
+  /* control dock */
+  .dock{flex:none;background:var(--surface);border-top:1px solid var(--line);padding:12px 18px 14px;z-index:5}
+  .dock-in{max-width:1240px;margin:0 auto}
+  .slider-row{display:flex;align-items:center;gap:14px}
+  .play{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-strong);background:var(--surface-2);
+    cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;transition:.15s}
+  .play:hover{border-color:var(--verd);background:var(--surface)}
+  .play.on{background:var(--deep);color:#eef3ec;border-color:var(--deep)}
+  .stepbtn{flex:none;border:1px solid var(--line);background:transparent;border-radius:8px;width:32px;height:32px;cursor:pointer;color:var(--ink-soft)}
+  .stepbtn:hover{border-color:var(--line-strong)}
+  .track{flex:1;position:relative;height:40px;display:flex;align-items:center}
+  #slider{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:3px;background:var(--line-strong);outline:none}
+  #slider::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--verd);
+    border:2px solid var(--surface);box-shadow:0 2px 6px rgba(0,0,0,.25);cursor:pointer}
+  #slider::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--verd);border:2px solid var(--surface);cursor:pointer}
+  .ticks{position:absolute;left:0;right:0;top:30px;height:10px;pointer-events:none}
+  .ticks .tk{position:absolute;top:0;width:1px;height:5px;background:var(--line-strong)}
+  .ticks .tk.major{height:9px;background:var(--muted)}
+  .ticks .tk span{position:absolute;top:9px;left:50%;transform:translateX(-50%);font-family:var(--font-mono);font-size:9.5px;color:var(--muted);white-space:nowrap}
+  .yearbig{flex:none;min-width:120px;text-align:right;font-family:var(--font-mono);font-weight:600;font-size:17px;color:var(--ink)}
+
+  .layer-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .layer-row .lbl{font-size:12px;color:var(--muted);margin-right:2px}
+  .spd{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
+  .spd select{font-family:var(--font-body);font-size:12px;border:1px solid var(--line);border-radius:7px;padding:3px 6px;background:var(--surface)}
+
+  .leaflet-tooltip.ov-tip{background:var(--deep);color:#eef3ec;border:1px solid rgba(255,255,255,.18);
+    font-family:var(--font-body);font-size:12.5px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .leaflet-tooltip.ov-tip::before{display:none}
+  /* click/tap popup */
+  .mpop-wrap .leaflet-popup-content-wrapper{background:var(--surface);border:1px solid var(--line-strong);border-radius:12px;box-shadow:var(--shadow)}
+  .mpop-wrap .leaflet-popup-tip{background:var(--surface);border:1px solid var(--line-strong)}
+  .mpop-wrap .leaflet-popup-content{margin:12px 14px;font-family:var(--font-body)}
+  .mpop{color:var(--ink)}
+  .mpop b{font-family:var(--font-display);font-size:17px;font-weight:600}
+  .mpop .en{font-family:var(--font-mono);font-size:11px;color:var(--verd-dim)}
+  .mpop p{margin:6px 0 0;font-size:13px;line-height:1.55;color:var(--ink-soft)}
+  .mpop p.muted{color:var(--muted)}
+  .mpop a{display:inline-block;margin-top:9px;font-size:12.5px;color:var(--verd);font-weight:600;text-decoration:none}
+  .mpop a:hover{text-decoration:underline}
+  .loading{position:absolute;right:16px;top:16px;z-index:600;font-family:var(--font-mono);font-size:12px;color:#cfe;
+    background:rgba(0,0,0,.35);padding:5px 10px;border-radius:8px;opacity:0;transition:.2s}
+  .loading.on{opacity:1}
+
+  .disclaimer{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+  @media(max-width:640px){
+    body{min-height:100dvh}
+    .page-head .wrap{padding:12px 14px 10px}
+    .map-wrap{flex:none;height:46vh}
+    #map{flex:none;height:100%;min-height:0}
+    .dock{padding:9px 12px 11px}
+    /* slider gets its own full-width row; year on a line above */
+    .slider-row{flex-wrap:wrap;gap:8px}
+    .yearbig{order:-1;flex-basis:100%;text-align:left;min-width:0;font-size:15px;margin-bottom:1px}
+    .track{order:3;flex-basis:100%;height:34px}
+    .play{order:1} .stepbtn{order:2}
+    .ticks .tk span{display:none}
+    .layer-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+    .layer-row .lbl{display:none}
+    .layer-row .chip{flex:none}
+    .spd{margin-left:6px;flex:none}
+    /* era card: compact, confined to top of map, never large */
+    .era-card{left:10px;top:10px;max-width:70vw;max-height:44%;overflow:hidden;padding:9px 12px}
+    .era-card b{font-size:15px}
+    .era-card.collapsed .foldable{max-height:0}
+    .disclaimer{display:none}
+  }
+</style>
+</head>
+<body>
+<script src="assets/js/util.js"></script>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--verd-bright)">03 · Historical borders</div>
+    <h1>歷史疆界地圖</h1>
+    <p>拉動下方時間拉桿，在 53 個快照間切換世界政治版圖，從前 12.3 萬年到 2010 年。可縮放平移、按播放看疆界流動，並疊加人群遷徙與貿易路線。</p>
+  </div>
+</header>
+
+<div class="map-wrap">
+  <div id="map"></div>
+  <div class="era-card" id="eraCard">
+    <div class="cap">
+      <div class="yr" id="eraYr">—</div>
+      <button class="clp" id="eraClp" title="收合／展開" aria-label="收合">▾</button>
+    </div>
+    <b id="eraLab" style="font-family:var(--font-display);font-size:19px;display:block;margin:2px 0 4px">載入中…</b>
+    <div class="foldable">
+      <p id="eraNote"></p>
+      <div class="cnt" id="eraCnt"></div>
+    </div>
+  </div>
+  <div class="maplabel" id="mlabel"></div>
+  <div class="loading" id="loading">載入疆界…</div>
+</div>
+
+<div class="dock">
+  <div class="dock-in">
+    <div class="slider-row">
+      <button class="play" id="play" title="播放/暫停">▶</button>
+      <button class="stepbtn" id="prev" title="上一個">‹</button>
+      <div class="track">
+        <input type="range" id="slider" min="0" max="52" step="1" value="8"/>
+        <div class="ticks" id="ticks"></div>
+      </div>
+      <button class="stepbtn" id="next" title="下一個">›</button>
+      <div class="yearbig" id="yearbig">—</div>
+    </div>
+    <div class="layer-row">
+      <span class="lbl">疊加層：</span>
+      <button class="chip" data-l="migrations">人群遷徙</button>
+      <button class="chip" data-l="trade">貿易路線</button>
+      <button class="chip" data-l="tech">技術傳播</button>
+      <button class="chip" data-l="climate">氣候事件</button>
+      <div class="spd">
+        速度
+        <select id="speed">
+          <option value="1600">慢</option>
+          <option value="1000" selected>中</option>
+          <option value="550">快</option>
+        </select>
+      </div>
+    </div>
+    <p class="disclaimer" id="disc"></p>
+  </div>
+</div>
+
+<script src="assets/js/leaflet.js"></script>
+<script src="assets/js/map.js"></script>
+<script>
+  // move page-head below the injected nav
+  buildNav('map');
+  buildFooter();
+</script>
+</body>
+</html>

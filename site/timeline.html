@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>CIMA 文明並行時間線｜Civilization Timeline</title>
+<meta name="description" content="九大地域文明、政體與大事件並排呈現，從人類深時間延伸到近現代，觀察文明如何同時發展、碰撞與轉型。">
+<meta name="keywords" content="CIMA, Civilization Myth Atlas, 文明時間線, 世界神話, 歷史地圖, 歷史疆界, world mythology, historical borders map, civilization timeline, deep time, 神話時間線">
+<meta name="author" content="蘇柏誠">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#132321">
+<meta name="application-name" content="CIMA">
+<meta name="apple-mobile-web-app-title" content="CIMA">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://cima.nj1i6t6.com/timeline.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://cima.nj1i6t6.com/timeline.html">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CIMA">
+<meta property="og:title" content="CIMA 文明並行時間線｜Civilization Timeline">
+<meta property="og:description" content="九大地域文明、政體與大事件並排呈現，從人類深時間延伸到近現代，觀察文明如何同時發展、碰撞與轉型。">
+<meta property="og:url" content="https://cima.nj1i6t6.com/timeline.html">
+<meta property="og:image" content="https://cima.nj1i6t6.com/assets/img/cima-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CIMA 文明並行時間線｜Civilization Timeline">
+<meta name="twitter:description" content="九大地域文明、政體與大事件並排呈現，從人類深時間延伸到近現代，觀察文明如何同時發展、碰撞與轉型。">
+<meta name="twitter:image" content="https://cima.nj1i6t6.com/assets/img/cima-og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CIMA 文明並行時間線｜Civilization Timeline","description":"九大地域文明、政體與大事件並排呈現，從人類深時間延伸到近現代，觀察文明如何同時發展、碰撞與轉型。","url":"https://cima.nj1i6t6.com/timeline.html","inLanguage":"zh-Hant","isPartOf":{"@type":"WebSite","name":"CIMA","url":"https://cima.nj1i6t6.com/"},"creator":{"@type":"Person","name":"蘇柏誠","url":"https://蘇柏誠.com/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css"/>
+<style>
+  .page-head{background:var(--deep);color:#e9efe8;position:relative;overflow:hidden}
+  .page-head::before{content:"";position:absolute;inset:0;opacity:.45;
+    background:radial-gradient(65% 100% at 88% 0%,rgba(67,179,155,.20),transparent 60%)}
+  .page-head .wrap{padding:26px 20px 20px}
+  .page-head h1{font-family:var(--font-display);font-weight:600;font-size:clamp(26px,4vw,40px);letter-spacing:-.025em;margin:6px 0 6px;color:#f2f6ef}
+  .page-head p{margin:0;color:#c3cfc6;max-width:760px;font-size:15px}
+
+  .toolbar{position:sticky;top:52px;z-index:30;background:color-mix(in srgb,var(--paper) 92%,transparent);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .toolbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 20px}
+  .toolbar .grp{display:flex;gap:6px;align-items:center}
+  .toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 3px}
+  .toolbar label.note{margin-left:auto}
+
+  /* ---------- timeline frame ---------- */
+  .tl-frame{position:relative;margin:16px auto;max-width:var(--maxw);padding:0 20px}
+  .tl-inner{position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow-soft)}
+  .tl-labels{position:absolute;left:0;top:0;width:118px;z-index:12;pointer-events:none}
+  .tl-labels .lab{position:absolute;left:0;width:118px;padding:0 10px;font-size:12px;line-height:1.15;
+    color:var(--ink-soft);display:flex;flex-direction:column;justify-content:center;
+    background:linear-gradient(90deg,var(--surface) 74%,transparent);pointer-events:none}
+  .tl-labels .lab b{font-weight:600;font-size:12.5px}
+  .tl-labels .lab .dot{width:8px;height:8px;border-radius:2px;margin-bottom:3px}
+  .tl-labels .lab.deep b{color:var(--verd)}
+
+  .tl-scroll{position:relative;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none}
+  .tl-scroll.drag{cursor:grabbing}
+  .tl-stage{position:absolute;left:0;top:0;will-change:transform}
+
+  .tl-axis{position:absolute;left:0;top:0;height:34px;z-index:8;pointer-events:none}
+  .tl-axis .t{position:absolute;top:0;height:100%}
+  .tl-axis .t i{position:absolute;left:0;top:20px;bottom:0;width:1px;background:var(--line)}
+  .tl-axis .t span{position:absolute;top:5px;left:4px;font-family:var(--font-mono);font-size:10.5px;color:var(--muted);white-space:nowrap}
+  .tl-seam{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--bronze);z-index:7;opacity:.7}
+  .tl-seam span{position:absolute;top:34px;left:5px;font-family:var(--font-mono);font-size:10px;color:var(--bronze);white-space:nowrap;transform:rotate(0)}
+
+  .tl-epoch{position:absolute;top:34px;height:18px;z-index:6;pointer-events:none;border-left:1px solid var(--line-soft)}
+  .tl-epoch span{position:absolute;left:5px;top:1px;font-size:10px;color:var(--muted);white-space:nowrap;font-family:var(--font-mono)}
+  .tl-lane{position:absolute;left:0;z-index:4}
+  .tl-lane.alt{background:rgba(24,22,17,.022)}
+
+  .bar{position:absolute;height:13px;border-radius:4px;cursor:pointer;overflow:hidden;z-index:6;
+    font-size:10px;line-height:13px;color:#fff;white-space:nowrap;padding:0 6px;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:filter .12s,transform .12s}
+  .bar:hover{filter:brightness(1.12);transform:translateY(-1px);z-index:20}
+  .bar.open{opacity:.6;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3),0 0 0 2px var(--ink)}
+  .bar .fade{position:absolute;right:0;top:0;bottom:0;width:14px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.18))}
+
+  .dmark{position:absolute;z-index:9;pointer-events:none}
+  .dmark i{position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--rust);opacity:.55}
+  .dmark b{position:absolute;top:0;left:3px;font-size:10px;color:var(--rust);font-family:var(--font-mono);white-space:nowrap;font-weight:600;background:color-mix(in srgb,var(--surface) 80%,transparent);padding:0 3px;border-radius:3px}
+  .dmark.clim i{background:var(--slate)} .dmark.clim b{color:var(--slate)}
+  .dmark.tech i{background:var(--bronze)} .dmark.tech b{color:var(--bronze)}
+  .dmark.idea i{background:var(--verd)} .dmark.idea b{color:var(--verd)}
+
+  .dtev{position:absolute;z-index:9;cursor:pointer}
+  .dtev .stem{position:absolute;left:0;top:0;width:1.5px;height:26px;background:var(--verd)}
+  .dtev .dot{position:absolute;left:-3.5px;top:24px;width:9px;height:9px;border-radius:50%;background:var(--verd);box-shadow:0 0 0 3px rgba(47,143,122,.16)}
+  .dtev .lab{position:absolute;left:6px;top:-2px;font-size:10.5px;color:var(--ink-soft);white-space:nowrap;max-width:120px}
+  .dtev .lab .yr{display:block;font-family:var(--font-mono);font-size:9.5px;color:var(--bronze)}
+  .dtev:hover .dot{transform:scale(1.25)}
+
+  /* overlay containers must not swallow clicks meant for bars */
+  .mkbox,.deepbox,.epbox,.evbox,.tl-axis,.epbox{pointer-events:none}
+  .dtev,.dmark b,.evmark{pointer-events:auto}
+
+  /* big events layer */
+  .evmark{position:absolute;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);
+    border:1.5px solid var(--surface);border-radius:2px;cursor:pointer;z-index:11;transition:transform .1s}
+  .evmark:hover{transform:translate(-50%,-50%) rotate(45deg) scale(1.5);z-index:30}
+  .evmark.k-war{background:var(--rust)} .evmark.k-politics{background:var(--verd)}
+  .evmark.k-religion{background:var(--bronze)} .evmark.k-culture{background:var(--slate)}
+  .evmark.k-science{background:var(--violet)} .evmark.k-collapse{background:#7a2b1f}
+  .evmark.k-treaty{background:#4f9d78} .evmark.k-disaster{background:#c46a4a}
+  .evmark.k-migration{background:#9a6bb0}
+  .evtip{position:fixed;z-index:90;pointer-events:none;background:var(--deep);color:#eef3ec;
+    border:1px solid rgba(255,255,255,.16);padding:6px 10px;border-radius:8px;font-size:12.5px;max-width:240px;
+    box-shadow:0 8px 24px rgba(0,0,0,.3);opacity:0;transition:opacity .1s}
+  .evtip.on{opacity:1} .evtip b{display:block;font-size:13px;margin-bottom:1px}
+  .evtip .yr{font-family:var(--font-mono);font-size:11px;color:var(--verd-bright)}
+
+  .tl-hint{text-align:center;color:var(--muted);font-size:12px;margin:10px 0 0}
+
+  /* ---------- floating detail popover ---------- */
+  .popcard{position:fixed;z-index:85;width:300px;max-width:88vw;background:var(--surface);
+    border:1px solid var(--line-strong);border-radius:14px;box-shadow:var(--shadow);
+    padding:15px 16px 14px;opacity:0;transform:translateY(5px) scale(.98);pointer-events:none;transition:.13s ease}
+  .popcard.on{opacity:1;transform:none;pointer-events:auto}
+  .popcard .x{position:absolute;right:8px;top:5px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--muted);line-height:1;padding:2px 5px;border-radius:6px}
+  .popcard .x:hover{background:var(--surface-2)}
+  .popcard .kick{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--verd)}
+  .popcard h3{font-family:var(--font-display);font-weight:600;font-size:20px;margin:5px 0 3px;letter-spacing:-.01em;padding-right:22px}
+  .popcard .yr{font-family:var(--font-mono);font-size:12.5px;color:var(--bronze);margin-bottom:9px}
+  .popcard .body{font-size:13.5px;line-height:1.6;color:var(--ink-soft)}
+  .popcard .meta{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .popcard .tag{font-size:11.5px;background:var(--surface-2);border:1px solid var(--line-soft);border-radius:999px;padding:3px 9px;color:var(--ink-soft)}
+  .popcard .wl{margin-left:auto;display:inline-flex;gap:5px;align-items:center;font-size:12.5px;color:var(--verd);font-weight:600;text-decoration:none}
+  .popcard .wl:hover{text-decoration:underline}
+
+  .legend{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0 0;font-size:12px;color:var(--muted)}
+  .legend .it{display:flex;gap:6px;align-items:center}
+  .legend .sw{width:14px;height:4px;border-radius:2px}
+
+  @media(max-width:640px){
+    .toolbar{top:0} .toolbar .wrap{padding:8px 14px}
+    .tl-frame{padding:0 10px}
+    .tl-labels,.tl-labels .lab{width:92px}
+    .tl-labels .lab b{font-size:11px}
+  }
+</style>
+</head>
+<body>
+<script src="assets/js/util.js"></script>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="eyebrow">01 · Parallel timeline</div>
+    <h1>文明並行時間線</h1>
+    <p>左段是壓縮的深時間（對數尺度），從人族分化到農業起源；右段是線性的歷史，九大地域的政體在同一條軸上並排。拖曳平移，滾輪縮放，點條目看細節。</p>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="grp">
+      <button class="btn mini" id="zoomOut">−</button>
+      <button class="btn mini" id="zoomIn">＋</button>
+      <button class="btn mini" id="reset">重置</button>
+    </div>
+    <div class="sep"></div>
+    <div class="grp" id="jumps"></div>
+    <div class="sep"></div>
+    <div class="grp">
+      <button class="chip on" data-ov="events" id="tgEvents">大事件</button>
+      <button class="chip on" data-ov="markers" id="tgMark">氣候·轉折</button>
+      <button class="chip on" data-ov="deeptime" id="tgDeep">深時間</button>
+      <button class="chip on" data-ov="epochs" id="tgEpoch">分期</button>
+    </div>
+    <label class="note tick" id="posread"></label>
+  </div>
+</div>
+
+<div class="tl-frame">
+  <div class="tl-inner" id="tlInner">
+    <div class="tl-scroll" id="tlScroll">
+      <div class="tl-stage" id="tlStage"></div>
+    </div>
+    <div class="tl-labels" id="tlLabels"></div>
+  </div>
+  <div class="legend">
+    <span class="it"><span class="sw" style="background:var(--verd)"></span>興衰·政治</span>
+    <span class="it"><span class="sw" style="background:var(--rust)"></span>戰爭</span>
+    <span class="it"><span class="sw" style="background:var(--bronze)"></span>宗教</span>
+    <span class="it"><span class="sw" style="background:var(--slate)"></span>文化</span>
+    <span class="it"><span class="sw" style="background:var(--violet)"></span>科技</span>
+    <span class="it"><span class="sw" style="background:#7a2b1f"></span>崩潰</span>
+    <span class="it"><span class="sw" style="background:var(--verd);border-radius:50%"></span>深時間事件</span>
+  </div>
+  <p class="tl-hint">拖曳平移 · 滾輪縮放 · 菱形＝大事件、色條＝政體，皆可點看細節 · 手機用左右按鈕與 ＋／−</p>
+</div>
+<div class="evtip" id="evtip"></div>
+
+<div class="popcard" id="popcard">
+  <button class="x" id="popX" aria-label="關閉">×</button>
+  <div id="popBody"></div>
+</div>
+
+<script src="assets/js/timeline.js"></script>
+
+</body>
+</html>

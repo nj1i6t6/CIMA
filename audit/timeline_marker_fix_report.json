@@ -1,0 +1,12 @@
+{
+  "changed": "timeline markers climate/turning-point band cleanup",
+  "removed_marker_titles": [
+    "黑死病"
+  ],
+  "added_markers": [
+    "古代晚期小冰期",
+    "中世紀弱寒期"
+  ],
+  "layout_change": "marker labels now use rows inside the deep-time band rather than below it, avoiding overlap with the West Asia/Mesopotamia lane",
+  "unchanged": "big events layer remains unchanged, so Black Death is still available as a Europe-lane event"
+}
